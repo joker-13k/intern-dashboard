@@ -1,43 +1,43 @@
 {
- "updated": "2026-12-21 00:30",
+ "updated": "2026-12-21 04:44",
  "sources": {
   "성균관대": {
    "ok": true,
    "count": 20,
    "fails": 0,
-   "checked": "2026-12-21 00:30",
-   "last_ok": "2026-12-21 00:30",
+   "checked": "2026-12-21 04:44",
+   "last_ok": "2026-12-21 04:44",
    "error": ""
   },
   "네카페·공기업/금융공기업": {
    "ok": true,
    "count": 1,
    "fails": 0,
-   "checked": "2026-12-21 00:30",
-   "last_ok": "2026-12-21 00:30",
+   "checked": "2026-12-21 04:44",
+   "last_ok": "2026-12-21 04:44",
    "error": ""
   },
   "네카페·금융권 인턴": {
    "ok": true,
    "count": 50,
    "fails": 0,
-   "checked": "2026-12-21 00:30",
-   "last_ok": "2026-12-21 00:30",
+   "checked": "2026-12-21 04:44",
+   "last_ok": "2026-12-21 04:44",
    "error": ""
   },
   "네카페·컨설팅 RA": {
    "ok": true,
    "count": 50,
    "fails": 0,
-   "checked": "2026-12-21 00:30",
-   "last_ok": "2026-12-21 00:30",
+   "checked": "2026-12-21 04:44",
+   "last_ok": "2026-12-21 04:44",
    "error": ""
   },
   "금융투자협회": {
    "ok": false,
    "count": 0,
-   "fails": 53,
-   "checked": "2026-12-21 00:30",
+   "fails": 54,
+   "checked": "2026-12-21 04:44",
    "last_ok": "2026-11-27 22:25",
    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.kofia.or.kr', port=443): Max retries exceeded with url: /brd/m_96/list.do?page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.kofia.or.kr', p"
   },
@@ -45,60 +45,125 @@
    "ok": true,
    "count": 44,
    "fails": 0,
-   "checked": "2026-12-21 00:30",
-   "last_ok": "2026-12-21 00:30",
+   "checked": "2026-12-21 04:44",
+   "last_ok": "2026-12-21 04:44",
    "error": ""
   },
   "연세대 MBA": {
    "ok": true,
    "count": 30,
    "fails": 0,
-   "checked": "2026-12-21 00:30",
-   "last_ok": "2026-12-21 00:30",
+   "checked": "2026-12-21 04:44",
+   "last_ok": "2026-12-21 04:44",
    "error": ""
   },
   "커리어점프": {
    "ok": true,
    "count": 15,
    "fails": 0,
-   "checked": "2026-12-21 00:30",
-   "last_ok": "2026-12-21 00:30",
+   "checked": "2026-12-21 04:44",
+   "last_ok": "2026-12-21 04:44",
    "error": ""
   },
   "인디스워크": {
+   "ok": true,
+   "count": 50,
+   "fails": 0,
+   "checked": "2026-12-21 04:44",
+   "last_ok": "2026-12-21 04:44",
+   "error": ""
+  },
+  "잡코리아": {
    "ok": false,
    "count": 0,
    "fails": 1,
-   "checked": "2026-12-21 00:30",
-   "last_ok": "2026-12-20 18:52",
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://inthiswork.com/wp-json/wp/v2/tags?include=191700171,191700173,191700175,191700178,191700185,191700186,191700187,191700190,191700191,1917"
-  },
-  "잡코리아": {
-   "ok": true,
-   "count": 40,
-   "fails": 0,
-   "checked": "2026-12-21 00:30",
+   "checked": "2026-12-21 04:44",
    "last_ok": "2026-12-21 00:30",
-   "error": ""
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Theme/TemplateMainGnoList/entry-level-internship?rlistTab=0&rOrderTab=1&bpart_no=0&jobFilter=1"
   },
   "사람인": {
    "ok": true,
    "count": 20,
    "fails": 0,
-   "checked": "2026-12-21 00:30",
-   "last_ok": "2026-12-21 00:30",
+   "checked": "2026-12-21 04:44",
+   "last_ok": "2026-12-21 04:44",
    "error": ""
   },
   "직행": {
    "ok": false,
    "count": 0,
-   "fails": 18,
-   "checked": "2026-12-21 00:30",
+   "fails": 19,
+   "checked": "2026-12-21 04:44",
    "last_ok": "2026-12-16 10:49",
    "error": "RuntimeError: 공고 목록은 한 번에 50건, 1,000번째까지만 조회할 수 있습니다."
   }
  },
  "jobs": [
+  {
+   "uid": "saramin:55863682",
+   "source": "사람인",
+   "title": "[네이버웹툰] 캐릭터 AI 모델 기획 및 테스트 (체험형 인턴)",
+   "company": "네이버웹툰(유)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55863682",
+   "deadline": "",
+   "posted": "",
+   "tags": [
+    "AI(인공지능)",
+    "트렌드분석",
+    "시장조사",
+    "캐릭터디자인"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-21 00:30",
+   "last_seen": "2026-12-21 04:44"
+  },
+  {
+   "uid": "saramin:55863680",
+   "source": "사람인",
+   "title": "[네이버웹툰] Cuts 그로스 마케팅 지원 (체험형 인턴)",
+   "company": "네이버웹툰(유)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55863680",
+   "deadline": "",
+   "posted": "",
+   "tags": [
+    "프로모션기획",
+    "SNS",
+    "콘텐츠기획",
+    "콘텐츠마케팅",
+    "마케팅기획"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-21 00:30",
+   "last_seen": "2026-12-21 04:44"
+  },
+  {
+   "uid": "saramin:55863671",
+   "source": "사람인",
+   "title": "Marketing Intern (Korea - Seoul)",
+   "company": "케이스티파이(유)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55863671",
+   "deadline": "2026-12-31",
+   "posted": "",
+   "tags": [
+    "시장조사",
+    "트렌드분석",
+    "마케팅기획",
+    "콘텐츠마케팅",
+    "시각디자인"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-21 00:30",
+   "last_seen": "2026-12-21 04:44"
+  },
   {
    "uid": "jobkorea:50563009",
    "source": "잡코리아",
@@ -214,71 +279,6 @@
    "last_seen": "2026-12-21 00:30"
   },
   {
-   "uid": "saramin:55863682",
-   "source": "사람인",
-   "title": "[네이버웹툰] 캐릭터 AI 모델 기획 및 테스트 (체험형 인턴)",
-   "company": "네이버웹툰(유)",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55863682",
-   "deadline": "",
-   "posted": "",
-   "tags": [
-    "AI(인공지능)",
-    "트렌드분석",
-    "시장조사",
-    "캐릭터디자인"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-21 00:30",
-   "last_seen": "2026-12-21 00:30"
-  },
-  {
-   "uid": "saramin:55863680",
-   "source": "사람인",
-   "title": "[네이버웹툰] Cuts 그로스 마케팅 지원 (체험형 인턴)",
-   "company": "네이버웹툰(유)",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55863680",
-   "deadline": "",
-   "posted": "",
-   "tags": [
-    "프로모션기획",
-    "SNS",
-    "콘텐츠기획",
-    "콘텐츠마케팅",
-    "마케팅기획"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-21 00:30",
-   "last_seen": "2026-12-21 00:30"
-  },
-  {
-   "uid": "saramin:55863671",
-   "source": "사람인",
-   "title": "Marketing Intern (Korea - Seoul)",
-   "company": "케이스티파이(유)",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55863671",
-   "deadline": "2026-12-31",
-   "posted": "",
-   "tags": [
-    "시장조사",
-    "트렌드분석",
-    "마케팅기획",
-    "콘텐츠마케팅",
-    "시각디자인"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-21 00:30",
-   "last_seen": "2026-12-21 00:30"
-  },
-  {
    "uid": "inthiswork:435200",
    "source": "인디스워크",
    "title": "Eaton｜UPS Service Engineer",
@@ -296,7 +296,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-20 18:52",
-   "last_seen": "2026-12-20 18:52"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:435195",
@@ -314,7 +314,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-20 18:52",
-   "last_seen": "2026-12-20 18:52"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:434287",
@@ -335,7 +335,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-20 18:52",
-   "last_seen": "2026-12-20 18:52"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:434285",
@@ -356,7 +356,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-20 18:52",
-   "last_seen": "2026-12-20 18:52"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:434281",
@@ -375,7 +375,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-20 12:17",
-   "last_seen": "2026-12-20 18:52"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:432480",
@@ -395,7 +395,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-20 12:17",
-   "last_seen": "2026-12-20 18:52"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:432473",
@@ -417,7 +417,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-20 07:43",
-   "last_seen": "2026-12-20 18:52"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:432469",
@@ -437,7 +437,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-20 07:43",
-   "last_seen": "2026-12-20 18:52"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:432464",
@@ -457,7 +457,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-20 07:43",
-   "last_seen": "2026-12-20 18:52"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:432461",
@@ -478,7 +478,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-20 07:43",
-   "last_seen": "2026-12-20 18:52"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:432459",
@@ -498,7 +498,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-20 07:43",
-   "last_seen": "2026-12-20 18:52"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:432457",
@@ -519,7 +519,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-20 07:43",
-   "last_seen": "2026-12-20 18:52"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:432452",
@@ -538,7 +538,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-20 07:43",
-   "last_seen": "2026-12-20 18:52"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:432449",
@@ -557,7 +557,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-20 07:43",
-   "last_seen": "2026-12-20 18:52"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:432447",
@@ -575,7 +575,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-20 07:43",
-   "last_seen": "2026-12-20 18:52"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:432445",
@@ -596,7 +596,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-20 07:43",
-   "last_seen": "2026-12-20 18:52"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:432443",
@@ -616,7 +616,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-20 07:43",
-   "last_seen": "2026-12-20 18:52"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:432439",
@@ -635,7 +635,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-20 07:43",
-   "last_seen": "2026-12-20 18:52"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:432435",
@@ -654,7 +654,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-20 07:43",
-   "last_seen": "2026-12-20 18:52"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:432431",
@@ -674,7 +674,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-20 07:43",
-   "last_seen": "2026-12-20 18:52"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:432427",
@@ -693,7 +693,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-20 07:43",
-   "last_seen": "2026-12-20 18:52"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:432425",
@@ -713,7 +713,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-20 07:43",
-   "last_seen": "2026-12-20 18:52"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "jobkorea:50569185",
@@ -805,7 +805,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-19 16:20",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:432261",
@@ -1481,7 +1481,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-19 09:59",
-   "last_seen": "2026-12-20 18:52"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:432421",
@@ -1501,7 +1501,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-19 09:59",
-   "last_seen": "2026-12-20 18:52"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:432419",
@@ -1520,7 +1520,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-19 09:59",
-   "last_seen": "2026-12-20 18:52"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:432416",
@@ -1539,7 +1539,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-19 09:59",
-   "last_seen": "2026-12-20 18:52"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:432413",
@@ -1559,7 +1559,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-19 09:59",
-   "last_seen": "2026-12-20 18:52"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:432410",
@@ -1578,7 +1578,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-19 09:59",
-   "last_seen": "2026-12-20 18:52"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:432407",
@@ -1597,7 +1597,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-19 09:59",
-   "last_seen": "2026-12-20 18:52"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:432403",
@@ -1617,7 +1617,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-19 09:59",
-   "last_seen": "2026-12-20 18:52"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:432401",
@@ -1636,7 +1636,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-19 09:59",
-   "last_seen": "2026-12-20 18:52"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:432398",
@@ -1656,7 +1656,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-19 09:59",
-   "last_seen": "2026-12-20 18:52"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:432396",
@@ -1676,7 +1676,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-19 09:59",
-   "last_seen": "2026-12-20 18:52"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:432391",
@@ -1696,7 +1696,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-19 09:59",
-   "last_seen": "2026-12-20 18:52"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:432389",
@@ -1716,7 +1716,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-19 09:59",
-   "last_seen": "2026-12-20 18:52"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:432385",
@@ -1738,7 +1738,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-19 09:59",
-   "last_seen": "2026-12-20 18:52"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:432381",
@@ -1756,7 +1756,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-19 09:59",
-   "last_seen": "2026-12-20 18:52"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:432379",
@@ -1776,7 +1776,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-19 09:59",
-   "last_seen": "2026-12-20 18:52"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:432377",
@@ -1797,7 +1797,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-19 09:59",
-   "last_seen": "2026-12-20 18:52"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:432371",
@@ -1817,7 +1817,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-19 09:59",
-   "last_seen": "2026-12-20 18:52"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:432369",
@@ -1837,7 +1837,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-19 09:59",
-   "last_seen": "2026-12-20 18:52"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:432367",
@@ -1858,7 +1858,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-19 09:59",
-   "last_seen": "2026-12-20 18:52"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:432365",
@@ -1877,7 +1877,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-19 09:59",
-   "last_seen": "2026-12-20 18:52"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:432361",
@@ -1898,7 +1898,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-19 09:59",
-   "last_seen": "2026-12-20 18:52"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:432355",
@@ -1917,7 +1917,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-19 09:59",
-   "last_seen": "2026-12-20 18:52"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:432352",
@@ -1938,7 +1938,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-19 09:59",
-   "last_seen": "2026-12-20 18:52"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:432350",
@@ -1958,7 +1958,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-19 09:59",
-   "last_seen": "2026-12-20 18:52"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:432345",
@@ -1976,7 +1976,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-19 09:59",
-   "last_seen": "2026-12-20 18:52"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:432343",
@@ -1998,7 +1998,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-19 09:59",
-   "last_seen": "2026-12-20 18:52"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:432341",
@@ -2018,7 +2018,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-19 09:59",
-   "last_seen": "2026-12-20 18:52"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:432339",
@@ -3829,7 +3829,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-18 23:37",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "linkareer:372331",
@@ -3850,7 +3850,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-18 23:37",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "linkareer:372329",
@@ -3872,7 +3872,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-18 23:37",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "linkareer:372328",
@@ -3888,7 +3888,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-18 23:37",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "linkareer:372327",
@@ -3906,7 +3906,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-18 23:37",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "linkareer:372314",
@@ -3925,7 +3925,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-18 23:37",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "linkareer:372295",
@@ -3947,7 +3947,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-18 23:37",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "jobkorea:50567475",
@@ -4191,7 +4191,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-18 16:39",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver23690164:3338389",
@@ -4207,7 +4207,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-18 16:39",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:432146",
@@ -4382,7 +4382,7 @@
    "source": "성균관대",
    "title": "[당근] Sales & Account Manager (인턴)",
    "company": "당근",
-   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=hpqIpft15Pby7Fr9Aznmx20BvfN0sz6EKjuVl0PKqSN&modalChk=Y",
+   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=fQ5kDx0e7tFuFilBWmJ3swyvQshC845DxSZjm239hOt&modalChk=Y",
    "deadline": "2026-12-27",
    "posted": "",
    "tags": [
@@ -4393,14 +4393,14 @@
    ],
    "intern": true,
    "first_seen": "2026-12-18 16:39",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "skku:165791",
    "source": "성균관대",
    "title": "[올거나이즈] Sales Manager Internship (6개월 / 정규직 전환형)",
    "company": "올거나이즈",
-   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=hpqIpft15Pby7Fr9AznmwyvNziDZfe7dWZMx5HOFLv0&modalChk=Y",
+   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=fQ5kDx0e7tFuFilBWmJ3szMyby4mepUo6DmsoMcK607&modalChk=Y",
    "deadline": "2027-01-03",
    "posted": "",
    "tags": [
@@ -4412,7 +4412,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-18 16:39",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "linkareer:372281",
@@ -4428,7 +4428,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-18 16:39",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "linkareer:372274",
@@ -4448,7 +4448,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-18 16:39",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "linkareer:372272",
@@ -4466,7 +4466,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-18 16:39",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "linkareer:372260",
@@ -4485,7 +4485,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-18 16:39",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "linkareer:372234",
@@ -4503,7 +4503,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-18 16:39",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "linkareer:372218",
@@ -4521,7 +4521,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-18 16:39",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "linkareer:372215",
@@ -4539,7 +4539,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-18 16:39",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "linkareer:372214",
@@ -4557,7 +4557,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-18 16:39",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "linkareer:372212",
@@ -4578,7 +4578,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-18 16:39",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "linkareer:372211",
@@ -4596,7 +4596,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-18 16:39",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "linkareer:372204",
@@ -4612,7 +4612,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-18 16:39",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "linkareer:372203",
@@ -4630,7 +4630,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-18 16:39",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "linkareer:372199",
@@ -4646,7 +4646,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-18 16:39",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "linkareer:372196",
@@ -4664,7 +4664,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-18 16:39",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "linkareer:372193",
@@ -4680,7 +4680,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-18 16:39",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "linkareer:372192",
@@ -4703,7 +4703,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-18 16:39",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "linkareer:372165",
@@ -4719,7 +4719,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-18 16:39",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "linkareer:372018",
@@ -4741,7 +4741,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-18 16:39",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "linkareer:372016",
@@ -4757,7 +4757,117 @@
    ],
    "intern": true,
    "first_seen": "2026-12-18 16:39",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
+  },
+  {
+   "uid": "saramin:55875726",
+   "source": "사람인",
+   "title": "(주) 창원공장 기능직 채용연계형 인턴 채용",
+   "company": "효성중공업(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55875726",
+   "deadline": "",
+   "posted": "",
+   "tags": [
+    "전기설계",
+    "전기제어",
+    "도면해독",
+    "변압기",
+    "전기기사"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-18 16:39",
+   "last_seen": "2026-12-21 04:44"
+  },
+  {
+   "uid": "saramin:55875027",
+   "source": "사람인",
+   "title": "2026년도 제4차 청년인턴 채용 모집 공고",
+   "company": "한국직업능력연구원",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55875027",
+   "deadline": "2027-01-05",
+   "posted": "",
+   "tags": [
+    "사무직",
+    "문서작성",
+    "사무보조",
+    "사무행정",
+    "서류관리"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-18 16:39",
+   "last_seen": "2026-12-21 04:44"
+  },
+  {
+   "uid": "saramin:55874277",
+   "source": "사람인",
+   "title": "일본 퍼포먼스&amp;콘텐츠 마케터 인턴(전환형)",
+   "company": "(주)더퓨어랩",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55874277",
+   "deadline": "2026-12-31",
+   "posted": "",
+   "tags": [
+    "매출관리",
+    "트렌드분석",
+    "퍼포먼스마케팅",
+    "데이터분석",
+    "기획"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-18 16:39",
+   "last_seen": "2026-12-21 04:44"
+  },
+  {
+   "uid": "saramin:55874245",
+   "source": "사람인",
+   "title": "쇼피 AMD(인턴)",
+   "company": "(주)더퓨어랩",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55874245",
+   "deadline": "2026-12-31",
+   "posted": "",
+   "tags": [
+    "매출관리",
+    "콘텐츠기획",
+    "광고캠페인",
+    "상세페이지",
+    "리서치"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-18 16:39",
+   "last_seen": "2026-12-21 04:44"
+  },
+  {
+   "uid": "saramin:55874204",
+   "source": "사람인",
+   "title": "아마존 AMD(인턴)",
+   "company": "(주)더퓨어랩",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55874204",
+   "deadline": "2026-12-31",
+   "posted": "",
+   "tags": [
+    "판매전략",
+    "프로모션기획",
+    "콘텐츠기획",
+    "전략기획",
+    "데이터분석"
+   ],
+   "categories": [
+    "전략기획"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-18 16:39",
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "jobkorea:50564731",
@@ -4908,116 +5018,6 @@
     "기타"
    ],
    "intern": false,
-   "first_seen": "2026-12-18 16:39",
-   "last_seen": "2026-12-21 00:30"
-  },
-  {
-   "uid": "saramin:55875726",
-   "source": "사람인",
-   "title": "(주) 창원공장 기능직 채용연계형 인턴 채용",
-   "company": "효성중공업(주)",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55875726",
-   "deadline": "",
-   "posted": "",
-   "tags": [
-    "전기설계",
-    "전기제어",
-    "도면해독",
-    "변압기",
-    "전기기사"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-18 16:39",
-   "last_seen": "2026-12-21 00:30"
-  },
-  {
-   "uid": "saramin:55875027",
-   "source": "사람인",
-   "title": "2026년도 제4차 청년인턴 채용 모집 공고",
-   "company": "한국직업능력연구원",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55875027",
-   "deadline": "2027-01-05",
-   "posted": "",
-   "tags": [
-    "사무직",
-    "문서작성",
-    "사무보조",
-    "사무행정",
-    "서류관리"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-18 16:39",
-   "last_seen": "2026-12-21 00:30"
-  },
-  {
-   "uid": "saramin:55874277",
-   "source": "사람인",
-   "title": "일본 퍼포먼스&amp;콘텐츠 마케터 인턴(전환형)",
-   "company": "(주)더퓨어랩",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55874277",
-   "deadline": "2026-12-31",
-   "posted": "",
-   "tags": [
-    "매출관리",
-    "트렌드분석",
-    "퍼포먼스마케팅",
-    "데이터분석",
-    "기획"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-18 16:39",
-   "last_seen": "2026-12-21 00:30"
-  },
-  {
-   "uid": "saramin:55874245",
-   "source": "사람인",
-   "title": "쇼피 AMD(인턴)",
-   "company": "(주)더퓨어랩",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55874245",
-   "deadline": "2026-12-31",
-   "posted": "",
-   "tags": [
-    "매출관리",
-    "콘텐츠기획",
-    "광고캠페인",
-    "상세페이지",
-    "리서치"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-18 16:39",
-   "last_seen": "2026-12-21 00:30"
-  },
-  {
-   "uid": "saramin:55874204",
-   "source": "사람인",
-   "title": "아마존 AMD(인턴)",
-   "company": "(주)더퓨어랩",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55874204",
-   "deadline": "2026-12-31",
-   "posted": "",
-   "tags": [
-    "판매전략",
-    "프로모션기획",
-    "콘텐츠기획",
-    "전략기획",
-    "데이터분석"
-   ],
-   "categories": [
-    "전략기획"
-   ],
-   "intern": true,
    "first_seen": "2026-12-18 16:39",
    "last_seen": "2026-12-21 00:30"
   },
@@ -5502,7 +5502,7 @@
    "source": "성균관대",
    "title": "[미국인턴/조지아] Linkstar Solution Corporation 물류코디네이터 인턴 채용",
    "company": "Linkstar",
-   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=hpqIpft15Pby7Fr9Aznmx0WJuo1DfRlhlj2Jr8vrZin&modalChk=Y",
+   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=fQ5kDx0e7tFuFilBWmJ3sx8hC2cXfmN6q58v6ngQFfQ&modalChk=Y",
    "deadline": "상시",
    "posted": "",
    "tags": [
@@ -5513,14 +5513,14 @@
    ],
    "intern": true,
    "first_seen": "2026-12-18 10:10",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "skku:165785",
    "source": "성균관대",
    "title": "[더파운더즈] 인턴 2건",
    "company": "주식회사 더파운더즈",
-   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=hpqIpft15Pby7Fr9AznmwxJnH9ePGaDz7zwQshCltm1&modalChk=Y",
+   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=fQ5kDx0e7tFuFilBWmJ3syHyRGpvLSxRrfe5F0eQ4RK&modalChk=Y",
    "deadline": "상시",
    "posted": "",
    "tags": [
@@ -5531,7 +5531,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-18 10:10",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "linkareer:372133",
@@ -5549,7 +5549,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-18 10:10",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "jobkorea:50559482",
@@ -6675,7 +6675,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-18 02:32",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "linkareer:372060",
@@ -6695,7 +6695,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-18 02:32",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "linkareer:372058",
@@ -6713,7 +6713,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-18 02:32",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "linkareer:372056",
@@ -6731,7 +6731,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-18 02:32",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "linkareer:372051",
@@ -6749,7 +6749,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-18 02:32",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "linkareer:372049",
@@ -6767,7 +6767,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-18 02:32",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "linkareer:372042",
@@ -6786,7 +6786,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-18 02:32",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "jobkorea:50559291",
@@ -6954,7 +6954,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-17 19:44",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver18633550:70854",
@@ -6970,7 +6970,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-17 19:44",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver18633550:70853",
@@ -6986,7 +6986,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-17 19:44",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:430231",
@@ -7467,7 +7467,7 @@
    "source": "성균관대",
    "title": "[신세계인터내셔날] 국내패션Sales팀 인턴 채용",
    "company": "(주)신세계인터내셔날",
-   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=hpqIpft15Pby7Fr9AznmwwJ6ZkCaZrfqLazxdIctXMU&modalChk=Y",
+   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=fQ5kDx0e7tFuFilBWmJ3swuLgKExa13nOYociqqIwKZ&modalChk=Y",
    "deadline": "2026-12-31",
    "posted": "",
    "tags": [
@@ -7478,14 +7478,14 @@
    ],
    "intern": true,
    "first_seen": "2026-12-17 19:44",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "skku:165777",
    "source": "성균관대",
    "title": "[UBS 증권] Global Banking 인턴 채용",
    "company": "UBS 증권",
-   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=hpqIpft15Pby7Fr9Aznmx1wPWAiExEBcT7JrvYjDV4A&modalChk=Y",
+   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=fQ5kDx0e7tFuFilBWmJ3t0P64ALDmrfKQrtefvS5ORN&modalChk=Y",
    "deadline": "2026-12-23",
    "posted": "",
    "tags": [
@@ -7496,7 +7496,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-17 19:44",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "linkareer:371987",
@@ -7517,7 +7517,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-17 19:44",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "linkareer:371956",
@@ -7533,7 +7533,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-17 19:44",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "linkareer:371954",
@@ -7551,7 +7551,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-17 19:44",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "linkareer:371947",
@@ -7569,7 +7569,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-17 19:44",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "linkareer:371941",
@@ -7585,7 +7585,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-17 19:44",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "linkareer:371923",
@@ -7601,26 +7601,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-17 19:44",
-   "last_seen": "2026-12-21 00:30"
-  },
-  {
-   "uid": "jobkorea:50558100",
-   "source": "잡코리아",
-   "title": "[신입]제조장비직(Maint), Equipment Solution (인천 송도)",
-   "company": "앰코테크놀로지코리아㈜",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50558100",
-   "deadline": "",
-   "posted": "",
-   "tags": [
-    "회사내규에 따름",
-    "유지보수, 품질보증, 유지보수, 자동제어, 검증, Equipment Solution, 품질테스트, 공정개발, 기술지원"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-17 19:44",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "saramin:55868727",
@@ -7642,7 +7623,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-17 19:44",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "saramin:55866288",
@@ -7663,7 +7644,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-17 19:44",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "saramin:55866225",
@@ -7685,7 +7666,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-17 19:44",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "saramin:55866163",
@@ -7707,7 +7688,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-17 19:44",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "saramin:55866156",
@@ -7728,7 +7709,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-17 19:44",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "saramin:55865997",
@@ -7747,7 +7728,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-17 19:44",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "saramin:55865743",
@@ -7767,7 +7748,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-17 19:44",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "saramin:55865504",
@@ -7789,7 +7770,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-17 19:44",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "saramin:55865359",
@@ -7811,7 +7792,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-17 19:44",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "saramin:55865053",
@@ -7832,7 +7813,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-17 19:44",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "saramin:55864234",
@@ -7853,6 +7834,25 @@
     "기타"
    ],
    "intern": true,
+   "first_seen": "2026-12-17 19:44",
+   "last_seen": "2026-12-21 04:44"
+  },
+  {
+   "uid": "jobkorea:50558100",
+   "source": "잡코리아",
+   "title": "[신입]제조장비직(Maint), Equipment Solution (인천 송도)",
+   "company": "앰코테크놀로지코리아㈜",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50558100",
+   "deadline": "",
+   "posted": "",
+   "tags": [
+    "회사내규에 따름",
+    "유지보수, 품질보증, 유지보수, 자동제어, 검증, Equipment Solution, 품질테스트, 공정개발, 기술지원"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
    "first_seen": "2026-12-17 19:44",
    "last_seen": "2026-12-21 00:30"
   },
@@ -8429,7 +8429,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-17 11:09",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:431774",
@@ -9442,7 +9442,7 @@
    "source": "성균관대",
    "title": "[GC녹십자] 2027년 상반기 채용전제형 인턴 및 1Q 경력직 채용",
    "company": "(주)녹십자",
-   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=hpqIpft15Pby7Fr9AznmwwYARtO6aKMjd0S6dB8PuCr&modalChk=Y",
+   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=fQ5kDx0e7tFuFilBWmJ3t2bYI67jybOXb9woF8bE24s&modalChk=Y",
    "deadline": "2027-01-03",
    "posted": "",
    "tags": [
@@ -9455,14 +9455,14 @@
    ],
    "intern": true,
    "first_seen": "2026-12-17 11:09",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "skku:165772",
    "source": "성균관대",
    "title": "[셀리맥스] 미국 마케팅 인턴 채용",
    "company": "셀리맥스",
-   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=hpqIpft15Pby7Fr9Aznmx0Ls3TeEAtVOg4VdpDaOU94&modalChk=Y",
+   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=fQ5kDx0e7tFuFilBWmJ3sxoSwfBB0UoQ13sbFOxEDAF&modalChk=Y",
    "deadline": "상시",
    "posted": "",
    "tags": [
@@ -9473,14 +9473,14 @@
    ],
    "intern": true,
    "first_seen": "2026-12-17 11:09",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "skku:165771",
    "source": "성균관대",
    "title": "[(주)에버영코리아] 대학생 인턴(주 20시간 · 6개월) 채용공고",
    "company": "(주)에버영코리아",
-   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=hpqIpft15Pby7Fr9Aznmwy4XYTGdZ1pVgkWA88u0iIW&modalChk=Y",
+   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=fQ5kDx0e7tFuFilBWmJ3svygMz8mNmVFyjRzOQ8dQHX&modalChk=Y",
    "deadline": "2026-12-23",
    "posted": "",
    "tags": [
@@ -9491,14 +9491,14 @@
    ],
    "intern": true,
    "first_seen": "2026-12-17 11:09",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "skku:165769",
    "source": "성균관대",
    "title": "[(주)위동해운] 채용연계형 인턴 모집공고",
    "company": "(주)위동해운",
-   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=hpqIpft15Pby7Fr9Aznmwz8BSJQ0QkUKowrP47c9J4l&modalChk=Y",
+   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=fQ5kDx0e7tFuFilBWmJ3sxIjIddcIoDRqDMKXrzq8CC&modalChk=Y",
    "deadline": "2026-12-29",
    "posted": "",
    "tags": [
@@ -9509,7 +9509,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-17 11:09",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "yonsei:55549",
@@ -9527,7 +9527,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-17 11:09",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "saramin:55865110",
@@ -9549,7 +9549,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-17 11:09",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "jobkorea:50555175",
@@ -9879,7 +9879,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-17 06:59",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "linkareer:371695",
@@ -9898,7 +9898,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-17 06:59",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "linkareer:371756",
@@ -9951,7 +9951,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-16 22:05",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:430040",
@@ -10952,7 +10952,7 @@
    "source": "성균관대",
    "title": "[도슨트프로코리아] Growth Intern 채용공고",
    "company": "도슨트프로코리아",
-   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=hpqIpft15Pby7Fr9Aznmx3cAfM6pv7bNKlU2LBlTZtJ&modalChk=Y",
+   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=fQ5kDx0e7tFuFilBWmJ3syfFNHPMIDj1gfBq19Zo7pl&modalChk=Y",
    "deadline": "상시",
    "posted": "",
    "tags": [
@@ -10963,14 +10963,14 @@
    ],
    "intern": true,
    "first_seen": "2026-12-16 22:05",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "skku:165755",
    "source": "성균관대",
    "title": "[Liberty Labs] RA Intern 채용",
    "company": "Liberty Labs",
-   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=hpqIpft15Pby7Fr9Aznmx2g7THYHJMAiea8fYciWdxu&modalChk=Y",
+   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=fQ5kDx0e7tFuFilBWmJ3t3K5buJtxDZiN1ELRyoRyZT&modalChk=Y",
    "deadline": "2026-12-24",
    "posted": "",
    "tags": [
@@ -10982,7 +10982,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-16 22:05",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "yonsei:55547",
@@ -11000,7 +11000,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-16 22:05",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "yonsei:55544",
@@ -11018,7 +11018,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-16 22:05",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "jobkorea:50550397",
@@ -13669,7 +13669,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-16 10:49",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver18633550:70846",
@@ -13685,7 +13685,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-16 10:49",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver18633550:70845",
@@ -13701,7 +13701,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-16 10:49",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "zighang:7d661c66-cb56-4de1-9dff-a748a203949e",
@@ -14500,7 +14500,7 @@
    "source": "성균관대",
    "title": "[디노티시아] 인사팀 채용연계형 인턴 채용 공고",
    "company": "디노티시아",
-   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=hpqIpft15Pby7Fr9AznmwwFzm4ukdrHFzpusTg086fB&modalChk=Y",
+   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=fQ5kDx0e7tFuFilBWmJ3sxEYb4gtf8VcUpgWZEkxVv4&modalChk=Y",
    "deadline": "상시",
    "posted": "",
    "tags": [
@@ -14512,14 +14512,14 @@
    ],
    "intern": true,
    "first_seen": "2026-12-16 10:49",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "skku:165745",
    "source": "성균관대",
    "title": "[MBC연합캠프] 2027년 겨울 영어캠프 인턴 모집",
    "company": "MBC연합캠프",
-   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=hpqIpft15Pby7Fr9Aznmx0HygpMYQJ1eRZG74RLzYiE&modalChk=Y",
+   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=fQ5kDx0e7tFuFilBWmJ3swaIQWCDdDVJ5ibGxMGMobJ&modalChk=Y",
    "deadline": "2026-12-21",
    "posted": "",
    "tags": [
@@ -14530,7 +14530,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-16 10:49",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "yonsei:55541",
@@ -14548,7 +14548,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-16 10:49",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "jobkorea:50546520",
@@ -15648,7 +15648,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-15 13:21",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "zighang:9a54347b-8bab-4ccd-9b3c-8842c410b2e9",
@@ -18190,7 +18190,7 @@
    "source": "성균관대",
    "title": "[뷰티셀렉션(바이오던스)] 'CEO Office RA 인턴' 채용",
    "company": "바이오던스",
-   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=hpqIpft15Pby7Fr9AznmwyLcCxWRc5NRNHdmDWmvTs2&modalChk=Y",
+   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=fQ5kDx0e7tFuFilBWmJ3syyXgHqobt8yFDUmxnGl946&modalChk=Y",
    "deadline": "상시",
    "posted": "",
    "tags": [
@@ -18201,14 +18201,14 @@
    ],
    "intern": true,
    "first_seen": "2026-12-15 13:21",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "skku:165732",
    "source": "성균관대",
    "title": "[삼일회계법인] AX Node 팀 프로젝트 인턴 채용",
    "company": "삼일회계법인",
-   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=hpqIpft15Pby7Fr9Aznmx2qiV87vwbOrEzKBXAz8ARd&modalChk=Y",
+   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=fQ5kDx0e7tFuFilBWmJ3sz1vwn5EYgtVfautpk5LST3&modalChk=Y",
    "deadline": "2027-01-22",
    "posted": "",
    "tags": [
@@ -18219,14 +18219,14 @@
    ],
    "intern": true,
    "first_seen": "2026-12-15 13:21",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "skku:165729",
    "source": "성균관대",
    "title": "[삼일회계법인] 글로벌 섹터(Global Sector) 업무 인턴 채용",
    "company": "삼일회계법인",
-   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=hpqIpft15Pby7Fr9Aznmwy4K1jdrbv9erWrshMpqT3L&modalChk=Y",
+   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=fQ5kDx0e7tFuFilBWmJ3t2L7UnfzOAoUtOY5228FEot&modalChk=Y",
    "deadline": "2026-12-24",
    "posted": "",
    "tags": [
@@ -18237,14 +18237,14 @@
    ],
    "intern": true,
    "first_seen": "2026-12-15 13:21",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "skku:165726",
    "source": "성균관대",
    "title": "[이노서스] 미용의료기기 전임상·임상연구원 인턴(채용전환형) 채용",
    "company": "이노서스",
-   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=hpqIpft15Pby7Fr9Aznmx1zb5sTMZffTiqKnaiHQRGj&modalChk=Y",
+   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=fQ5kDx0e7tFuFilBWmJ3t1YuX1aWq46jspSUvVfxs9A&modalChk=Y",
    "deadline": "상시",
    "posted": "",
    "tags": [
@@ -18256,7 +18256,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-15 13:21",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "yonsei:55539",
@@ -18274,7 +18274,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-15 13:21",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "jobkorea:50539015",
@@ -19668,7 +19668,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-14 15:00",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver18633550:70842",
@@ -19684,7 +19684,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-14 15:00",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:430774",
@@ -24151,7 +24151,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-14 00:23",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "jobkorea:50530780",
@@ -27329,7 +27329,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-12 02:30",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "zighang:7b55a001-76cd-4f2f-832f-ca5b11d7b92c",
@@ -30238,7 +30238,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-12 02:30",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "jobkorea:50524104",
@@ -32934,7 +32934,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-11 09:59",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "zighang:a970bba5-81de-4b9b-a67b-c029ba7f8310",
@@ -34603,7 +34603,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-10 15:02",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver23690164:3335331",
@@ -34619,7 +34619,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-10 15:02",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver18633550:70832",
@@ -34635,7 +34635,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-10 15:02",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver18633550:70829",
@@ -34651,7 +34651,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-10 15:02",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:429760",
@@ -37902,7 +37902,7 @@
    "source": "성균관대",
    "title": "[아티스트 세무회계 임성효 세무사사무소] 브랜딩 마케팅 담당자 모집 (3개월 인턴)",
    "company": "아티스트 세무회계 임성효 세무사사무소",
-   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=UdzWxp2B3X33mzNA9rwOlrauHdT94jZ2vsxA6ERgS69&modalChk=Y",
+   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=5qbnnoMOjG0GuKNTlwwyMepZvoDVDuKAts62ykGsJ2J&modalChk=Y",
    "deadline": "상시",
    "posted": "",
    "tags": [
@@ -37913,7 +37913,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-10 15:02",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "skku:165675",
@@ -38170,7 +38170,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-09 23:06",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver23690164:3334826",
@@ -38186,7 +38186,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-09 23:06",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver18633550:70828",
@@ -38202,7 +38202,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-09 23:06",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver18633550:70827",
@@ -38218,7 +38218,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-09 23:06",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "careerjump:334",
@@ -38236,7 +38236,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-09 23:06",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "zighang:a753f383-6ae5-4afb-9e71-10b743e09c71",
@@ -40272,7 +40272,7 @@
    "source": "성균관대",
    "title": "[Good Molecules(ADO House)] 글로벌 마케팅 인턴",
    "company": "Good Molecules",
-   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=UdzWxp2B3X33mzNA9rwOlpL1zDXzofsg20caFkwsiml&modalChk=Y",
+   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=5qbnnoMOjG0GuKNTlwwyMZSJXP6azjpNS4HOQVK0qKZ&modalChk=Y",
    "deadline": "2027-01-22",
    "posted": "",
    "tags": [
@@ -40283,7 +40283,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-09 23:06",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "yonsei:55533",
@@ -40301,7 +40301,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-09 23:06",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "skku:165654",
@@ -44056,7 +44056,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-08 21:43",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver18633550:70824",
@@ -44072,7 +44072,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-08 21:43",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "zighang:37ae9501-0f90-409b-980b-c79ed241468e",
@@ -51591,7 +51591,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver18633550:70817",
@@ -51607,7 +51607,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver18633550:70814",
@@ -51623,7 +51623,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "zighang:725d2d0d-1134-4acb-9a9e-3529f7e82316",
@@ -53826,7 +53826,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "yonsei:55525",
@@ -53844,7 +53844,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "linkareer:369467",
@@ -55230,7 +55230,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-07 10:41",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "zighang:6ededf03-ba2c-4229-9af0-b45d4a98e1db",
@@ -64052,7 +64052,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-04 16:03",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver23690164:3332822",
@@ -64068,7 +64068,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-04 16:03",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver23690164:3332791",
@@ -64084,7 +64084,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-04 16:03",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver23690164:3332705",
@@ -64100,7 +64100,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-04 16:03",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver23690164:3332676",
@@ -64117,7 +64117,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-04 16:03",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "zighang:c7e1450f-5a17-47e9-ad72-823351f35f5c",
@@ -65931,7 +65931,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-04 16:03",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:426658",
@@ -66976,7 +66976,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-04 16:03",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "yonsei:55522",
@@ -66994,7 +66994,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-04 16:03",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "yonsei:55521",
@@ -67012,7 +67012,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-04 16:03",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "skku:165599",
@@ -67605,7 +67605,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-03 18:44",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "zighang:6dd9e847-a907-43c0-a7f8-8301721db3f7",
@@ -70014,7 +70014,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-03 18:44",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "yonsei:55512",
@@ -70032,7 +70032,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-03 18:44",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "skku:165573",
@@ -70968,7 +70968,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-02 16:29",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "zighang:72556282-333c-4cf8-bf3c-dd310f613747",
@@ -72749,7 +72749,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-02 16:29",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "yonsei:55509",
@@ -72767,7 +72767,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-02 16:29",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "skku:165555",
@@ -73440,7 +73440,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-01 18:12",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver23690164:3330908",
@@ -73456,7 +73456,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-01 18:12",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver23690164:3330901",
@@ -73472,7 +73472,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-01 18:12",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver23690164:3330889",
@@ -73488,7 +73488,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-01 18:12",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver23690164:3330880",
@@ -73504,7 +73504,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-01 18:12",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver18633550:70797",
@@ -73520,7 +73520,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-01 18:12",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver18633550:70795",
@@ -73536,7 +73536,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-01 18:12",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver18633550:70794",
@@ -73552,7 +73552,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-01 18:12",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "zighang:2aa5e124-7816-4c85-8ae9-4090f61ce8dc",
@@ -76156,7 +76156,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-01 18:12",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "yonsei:55484",
@@ -76174,7 +76174,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-01 18:12",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "yonsei:55481",
@@ -76192,7 +76192,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-01 18:12",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "jobkorea:50463203",
@@ -77261,7 +77261,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-01 03:05",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver18633550:70792",
@@ -77277,7 +77277,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-01 03:05",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:425538",
@@ -79477,7 +79477,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-30 14:45",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver23690164:3330520",
@@ -79493,7 +79493,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-30 14:45",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver18633550:70791",
@@ -79509,7 +79509,7 @@
    ],
    "intern": false,
    "first_seen": "2026-11-30 14:45",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "zighang:e0e524e9-167e-48ea-93b4-4ffb278fb4b6",
@@ -83979,7 +83979,7 @@
    ],
    "intern": false,
    "first_seen": "2026-11-28 14:55",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver18633550:70786",
@@ -83995,7 +83995,7 @@
    ],
    "intern": false,
    "first_seen": "2026-11-28 14:55",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "zighang:d72e9ba4-b9e9-4f54-83b9-d61124573b71",
@@ -86748,7 +86748,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-27 22:25",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver18633550:70785",
@@ -86764,7 +86764,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-27 22:25",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver18633550:70784",
@@ -86780,7 +86780,7 @@
    ],
    "intern": false,
    "first_seen": "2026-11-27 22:25",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "zighang:1cf24b7b-8810-4eca-b94c-87a2b0bcca23",
@@ -88496,7 +88496,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-27 12:54",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver18633550:70782",
@@ -88512,7 +88512,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-27 12:54",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "zighang:49d73df5-af90-49cc-9b28-ada8e2606cd6",
@@ -91352,7 +91352,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-26 19:20",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver23690164:3329381",
@@ -91369,7 +91369,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-26 19:20",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver18633550:70781",
@@ -91385,7 +91385,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-26 19:20",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "inthiswork:424714",
@@ -93478,7 +93478,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-26 19:20",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "yonsei:55467",
@@ -93496,7 +93496,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-26 19:20",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "yonsei:55466",
@@ -93514,7 +93514,7 @@
    ],
    "intern": false,
    "first_seen": "2026-11-26 19:20",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "jobkorea:50437007",
@@ -93725,7 +93725,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-26 10:27",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver18633550:70776",
@@ -93741,7 +93741,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-26 10:27",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "zighang:969d0ae7-26a4-421f-b635-8d0483025d16",
@@ -96365,7 +96365,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-26 01:39",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver23690164:3329004",
@@ -96381,7 +96381,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-25 13:45",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver23690164:3329001",
@@ -96397,7 +96397,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-25 13:45",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver18633550:70774",
@@ -96413,7 +96413,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-25 13:45",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "kofia:43284",
@@ -98418,7 +98418,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-24 20:55",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver18633550:70771",
@@ -98434,7 +98434,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-24 20:55",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "kofia:43277",
@@ -98470,7 +98470,7 @@
    ],
    "intern": false,
    "first_seen": "2026-11-24 20:55",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "skku:165407",
@@ -98524,7 +98524,7 @@
    ],
    "intern": false,
    "first_seen": "2026-11-24 10:28",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver23690164:3327947",
@@ -98540,7 +98540,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-23 22:56",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver18633550:70767",
@@ -98556,7 +98556,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-23 22:56",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver18633550:70766",
@@ -98572,7 +98572,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-23 22:56",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver18633550:70765",
@@ -98588,7 +98588,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-23 22:56",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver18633550:70764",
@@ -98605,7 +98605,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-23 22:56",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver18633550:70763",
@@ -98621,7 +98621,7 @@
    ],
    "intern": false,
    "first_seen": "2026-11-23 22:56",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver18633550:70762",
@@ -98637,7 +98637,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-23 22:56",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver18633550:70761",
@@ -98655,7 +98655,7 @@
    ],
    "intern": false,
    "first_seen": "2026-11-23 22:56",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "kofia:43249",
@@ -98689,7 +98689,7 @@
    ],
    "intern": false,
    "first_seen": "2026-11-23 11:08",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "jobkorea:50412029",
@@ -98724,7 +98724,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-21 18:05",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver23690164:3327326",
@@ -98740,7 +98740,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-21 18:05",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver23690164:3327325",
@@ -98756,7 +98756,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-21 18:05",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver18633550:70756",
@@ -98772,7 +98772,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-21 18:05",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver18633550:70753",
@@ -98788,7 +98788,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-20 18:33",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "kofia:43232",
@@ -98840,7 +98840,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-20 10:36",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "kofia:43215",
@@ -98874,7 +98874,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-20 03:47",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver23690164:3326627",
@@ -98891,7 +98891,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-19 18:46",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver18633550:70750",
@@ -98907,7 +98907,7 @@
    ],
    "intern": false,
    "first_seen": "2026-11-19 18:46",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver18633550:70749",
@@ -98925,7 +98925,7 @@
    ],
    "intern": false,
    "first_seen": "2026-11-19 18:46",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver18633550:70748",
@@ -98941,7 +98941,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-19 18:46",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver18633550:70747",
@@ -98958,7 +98958,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-19 18:46",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "kofia:43200",
@@ -98994,7 +98994,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-19 18:46",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "yonsei:55447",
@@ -99012,7 +99012,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-19 18:46",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver23690164:3326594",
@@ -99028,7 +99028,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-19 10:37",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver23690164:3326582",
@@ -99044,7 +99044,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-19 10:37",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver18633550:70745",
@@ -99060,7 +99060,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-19 10:37",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "yonsei:55446",
@@ -99078,7 +99078,7 @@
    ],
    "intern": false,
    "first_seen": "2026-11-19 10:37",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver18633550:70744",
@@ -99110,7 +99110,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-18 18:38",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver23690164:3326231",
@@ -99126,7 +99126,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-18 18:38",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver18633550:70743",
@@ -99210,7 +99210,7 @@
    ],
    "intern": false,
    "first_seen": "2026-11-18 18:38",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "yonsei:55440",
@@ -99228,7 +99228,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-18 18:38",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver18633550:70738",
@@ -99309,7 +99309,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-17 15:42",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver23690164:3325836",
@@ -99325,7 +99325,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-17 15:42",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver23690164:3325725",
@@ -99342,7 +99342,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-17 15:42",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver18633550:70730",
@@ -99442,7 +99442,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-17 15:42",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "yonsei:55436",
@@ -99460,7 +99460,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-17 15:42",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver18633550:70726",
@@ -99581,7 +99581,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-14 17:16",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver23690164:3324450",
@@ -99597,7 +99597,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-14 17:16",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver18633550:70721",
@@ -99731,7 +99731,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-12 20:07",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver23690164:3324159",
@@ -99747,7 +99747,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-12 20:07",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "naver23690164:3321424",
@@ -99829,7 +99829,7 @@
    ],
    "intern": false,
    "first_seen": "2026-11-12 20:07",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "careerjump:330",
@@ -99847,7 +99847,7 @@
    ],
    "intern": false,
    "first_seen": "2026-11-12 20:07",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "careerjump:328",
@@ -99865,7 +99865,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-12 20:07",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "careerjump:327",
@@ -99883,7 +99883,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-12 20:07",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "careerjump:326",
@@ -99901,7 +99901,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-12 20:07",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "careerjump:325",
@@ -99919,7 +99919,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-12 20:07",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "careerjump:324",
@@ -99937,7 +99937,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-12 20:07",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "careerjump:323",
@@ -99955,7 +99955,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-12 20:07",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "careerjump:322",
@@ -99973,7 +99973,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-12 20:07",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "careerjump:321",
@@ -99991,7 +99991,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-12 20:07",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "careerjump:320",
@@ -100009,7 +100009,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-12 20:07",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "careerjump:319",
@@ -100027,7 +100027,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-12 20:07",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "careerjump:318",
@@ -100045,7 +100045,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-12 20:07",
-   "last_seen": "2026-12-21 00:30"
+   "last_seen": "2026-12-21 04:44"
   },
   {
    "uid": "careerjump:315",
