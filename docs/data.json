@@ -1,59 +1,59 @@
 {
- "updated": "2026-12-25 08:52",
+ "updated": "2026-12-25 13:15",
  "sources": {
   "성균관대": {
    "ok": true,
    "count": 20,
    "fails": 0,
-   "checked": "2026-12-25 08:52",
-   "last_ok": "2026-12-25 08:52",
+   "checked": "2026-12-25 13:15",
+   "last_ok": "2026-12-25 13:15",
    "error": ""
   },
   "네카페·공기업/금융공기업": {
    "ok": true,
    "count": 1,
    "fails": 0,
-   "checked": "2026-12-25 08:52",
-   "last_ok": "2026-12-25 08:52",
+   "checked": "2026-12-25 13:15",
+   "last_ok": "2026-12-25 13:15",
    "error": ""
   },
   "네카페·금융권 인턴": {
    "ok": true,
    "count": 50,
    "fails": 0,
-   "checked": "2026-12-25 08:52",
-   "last_ok": "2026-12-25 08:52",
+   "checked": "2026-12-25 13:15",
+   "last_ok": "2026-12-25 13:15",
    "error": ""
   },
   "네카페·컨설팅 RA": {
    "ok": true,
    "count": 50,
    "fails": 0,
-   "checked": "2026-12-25 08:52",
-   "last_ok": "2026-12-25 08:52",
+   "checked": "2026-12-25 13:15",
+   "last_ok": "2026-12-25 13:15",
    "error": ""
   },
   "금융투자협회": {
    "ok": false,
    "count": 0,
-   "fails": 2,
-   "checked": "2026-12-25 08:52",
+   "fails": 3,
+   "checked": "2026-12-25 13:15",
    "last_ok": "2026-12-24 22:06",
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.kofia.or.kr', port=443): Max retries exceeded with url: /brd/m_96/list.do?page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.kofia.or.kr', p"
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.kofia.or.kr', port=443): Max retries exceeded with url: /brd/m_96/list.do?page=2 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.kofia.or.kr', p"
   },
   "링커리어": {
    "ok": true,
    "count": 44,
    "fails": 0,
-   "checked": "2026-12-25 08:52",
-   "last_ok": "2026-12-25 08:52",
+   "checked": "2026-12-25 13:15",
+   "last_ok": "2026-12-25 13:15",
    "error": ""
   },
   "연세대 MBA": {
    "ok": false,
    "count": 0,
-   "fails": 2,
-   "checked": "2026-12-25 08:52",
+   "fails": 3,
+   "checked": "2026-12-25 13:15",
    "last_ok": "2026-12-24 22:06",
    "error": "ConnectTimeout: HTTPSConnectionPool(host='mba.yonsei.ac.kr', port=443): Max retries exceeded with url: /mba/career/recruitment.do?article.offset=0&articleLimit=30 (Caused by ConnectTimeoutError(<HTTPS"
   },
@@ -61,44 +61,409 @@
    "ok": true,
    "count": 0,
    "fails": 0,
-   "checked": "2026-12-25 08:52",
-   "last_ok": "2026-12-25 08:52",
+   "checked": "2026-12-25 13:15",
+   "last_ok": "2026-12-25 13:15",
    "error": ""
   },
   "인디스워크": {
    "ok": true,
    "count": 50,
    "fails": 0,
-   "checked": "2026-12-25 08:52",
-   "last_ok": "2026-12-25 08:52",
+   "checked": "2026-12-25 13:15",
+   "last_ok": "2026-12-25 13:15",
    "error": ""
   },
   "잡코리아": {
    "ok": true,
    "count": 40,
    "fails": 0,
-   "checked": "2026-12-25 08:52",
-   "last_ok": "2026-12-25 08:52",
+   "checked": "2026-12-25 13:15",
+   "last_ok": "2026-12-25 13:15",
    "error": ""
   },
   "사람인": {
    "ok": true,
    "count": 20,
    "fails": 0,
-   "checked": "2026-12-25 08:52",
-   "last_ok": "2026-12-25 08:52",
+   "checked": "2026-12-25 13:15",
+   "last_ok": "2026-12-25 13:15",
    "error": ""
   },
   "직행": {
    "ok": false,
    "count": 0,
-   "fails": 34,
-   "checked": "2026-12-25 08:52",
+   "fails": 35,
+   "checked": "2026-12-25 13:15",
    "last_ok": "2026-12-16 10:49",
    "error": "RuntimeError: 공고 목록은 한 번에 50건, 1,000번째까지만 조회할 수 있습니다."
   }
  },
  "jobs": [
+  {
+   "uid": "inthiswork:436431",
+   "source": "인디스워크",
+   "title": "톤28｜규제 검토·기술 문서 및 시장조사 인턴 (RA/연구 기획)",
+   "company": "톤28",
+   "url": "https://inthiswork.com/archives/436431",
+   "deadline": "",
+   "posted": "2026-12-23",
+   "tags": [
+    "리서치컨설팅",
+    "사무지원행정",
+    "스타트업",
+    "채용시마감"
+   ],
+   "categories": [
+    "전략기획"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-25 13:15",
+   "last_seen": "2026-12-25 13:15"
+  },
+  {
+   "uid": "inthiswork:436426",
+   "source": "인디스워크",
+   "title": "(주)오알켐｜인사총무팀 신입 채용",
+   "company": "(주)오알켐",
+   "url": "https://inthiswork.com/archives/436426",
+   "deadline": "",
+   "posted": "2026-12-23",
+   "tags": [
+    "HR인사",
+    "사무지원행정",
+    "채용시마감"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-25 13:15",
+   "last_seen": "2026-12-25 13:15"
+  },
+  {
+   "uid": "inthiswork:436424",
+   "source": "인디스워크",
+   "title": "코넥티브 주식회사｜의료 AI 영상 분석 플랫폼 풀스택 개발자",
+   "company": "코넥티브 주식회사",
+   "url": "https://inthiswork.com/archives/436424",
+   "deadline": "",
+   "posted": "2026-12-23",
+   "tags": [
+    "IT개발",
+    "스타트업",
+    "채용시마감"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-25 13:15",
+   "last_seen": "2026-12-25 13:15"
+  },
+  {
+   "uid": "inthiswork:436421",
+   "source": "인디스워크",
+   "title": "한국평가데이터｜[DB(부동산 정보 등)가공 및 통계분석] 계약직원 채용",
+   "company": "한국평가데이터",
+   "url": "https://inthiswork.com/archives/436421",
+   "deadline": "",
+   "posted": "2026-12-23",
+   "tags": [
+    "데이터분석",
+    "금융투자",
+    "채용시마감"
+   ],
+   "categories": [
+    "금융권"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-25 13:15",
+   "last_seen": "2026-12-25 13:15"
+  },
+  {
+   "uid": "inthiswork:436419",
+   "source": "인디스워크",
+   "title": "마녀공장｜북미 그로스 마케팅 체험형 인턴",
+   "company": "마녀공장",
+   "url": "https://inthiswork.com/archives/436419",
+   "deadline": "",
+   "posted": "2026-12-23",
+   "tags": [
+    "마케팅홍보",
+    "스타트업",
+    "채용시마감"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-25 13:15",
+   "last_seen": "2026-12-25 13:15"
+  },
+  {
+   "uid": "inthiswork:436417",
+   "source": "인디스워크",
+   "title": "FuriosaAI｜Technical Program Manager (Junior)",
+   "company": "FuriosaAI",
+   "url": "https://inthiswork.com/archives/436417",
+   "deadline": "",
+   "posted": "2026-12-23",
+   "tags": [
+    "반도체",
+    "IT개발",
+    "전기전자",
+    "채용시마감"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-25 13:15",
+   "last_seen": "2026-12-25 13:15"
+  },
+  {
+   "uid": "inthiswork:436415",
+   "source": "인디스워크",
+   "title": "뤼튼테크놀로지스｜Brand Marketer 인턴",
+   "company": "뤼튼테크놀로지스",
+   "url": "https://inthiswork.com/archives/436415",
+   "deadline": "",
+   "posted": "2026-12-23",
+   "tags": [
+    "마케팅홍보",
+    "스타트업",
+    "채용시마감"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-25 13:15",
+   "last_seen": "2026-12-25 13:15"
+  },
+  {
+   "uid": "inthiswork:436413",
+   "source": "인디스워크",
+   "title": "카고컨테이너｜CS 담당자 (팻/캠핑/라이프스타일) 신입/경력",
+   "company": "카고컨테이너",
+   "url": "https://inthiswork.com/archives/436413",
+   "deadline": "",
+   "posted": "2026-12-23",
+   "tags": [
+    "CSCX",
+    "스타트업",
+    "채용시마감"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-25 13:15",
+   "last_seen": "2026-12-25 13:15"
+  },
+  {
+   "uid": "inthiswork:436411",
+   "source": "인디스워크",
+   "title": "헥토큐앤엠｜RPG장르 게임QA 담당자 채용 (신입 프리랜서)",
+   "company": "헥토큐앤엠",
+   "url": "https://inthiswork.com/archives/436411",
+   "deadline": "",
+   "posted": "2026-12-23",
+   "tags": [
+    "게임",
+    "스타트업",
+    "채용시마감"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-25 13:15",
+   "last_seen": "2026-12-25 13:15"
+  },
+  {
+   "uid": "inthiswork:436408",
+   "source": "인디스워크",
+   "title": "메리츠증권｜리서치센터 RA(Research Assistant) 채용",
+   "company": "메리츠증권",
+   "url": "https://inthiswork.com/archives/436408",
+   "deadline": "",
+   "posted": "2026-12-23",
+   "tags": [
+    "리서치컨설팅",
+    "금융투자",
+    "외국계"
+   ],
+   "categories": [
+    "금융권",
+    "전략기획"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-25 13:15",
+   "last_seen": "2026-12-25 13:15"
+  },
+  {
+   "uid": "inthiswork:436393",
+   "source": "인디스워크",
+   "title": "제2026-4회 IBS 융합과학 연구클러스터 연구직 채용",
+   "company": "",
+   "url": "https://inthiswork.com/archives/436393",
+   "deadline": "",
+   "posted": "2026-12-23",
+   "tags": [
+    "기계",
+    "화학재료",
+    "전기전자"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-25 13:15",
+   "last_seen": "2026-12-25 13:15"
+  },
+  {
+   "uid": "inthiswork:436388",
+   "source": "인디스워크",
+   "title": "충남경제진흥원｜2026년 제9차 직원(정규직) 공개채용",
+   "company": "충남경제진흥원",
+   "url": "https://inthiswork.com/archives/436388",
+   "deadline": "",
+   "posted": "2026-12-23",
+   "tags": [
+    "사무지원행정",
+    "재무회계"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-25 13:15",
+   "last_seen": "2026-12-25 13:15"
+  },
+  {
+   "uid": "inthiswork:436383",
+   "source": "인디스워크",
+   "title": "한국원자력연구원｜2027년 상반기 석박사후연수생 공개채용",
+   "company": "한국원자력연구원",
+   "url": "https://inthiswork.com/archives/436383",
+   "deadline": "",
+   "posted": "2026-12-23",
+   "tags": [
+    "반도체",
+    "공공기관",
+    "공채",
+    "기계",
+    "IT개발",
+    "화학재료",
+    "환경안전",
+    "전기전자",
+    "제약바이오"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-25 13:15",
+   "last_seen": "2026-12-25 13:15"
+  },
+  {
+   "uid": "inthiswork:436379",
+   "source": "인디스워크",
+   "title": "한샘서비스｜[27년 신입 공개채용] 한샘 홈테크 엔지니어 1기",
+   "company": "한샘서비스",
+   "url": "https://inthiswork.com/archives/436379",
+   "deadline": "",
+   "posted": "2026-12-23",
+   "tags": [
+    "건설토목"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-25 13:15",
+   "last_seen": "2026-12-25 13:15"
+  },
+  {
+   "uid": "inthiswork:436374",
+   "source": "인디스워크",
+   "title": "코스메카코리아｜영업관리 담당자 모집",
+   "company": "코스메카코리아",
+   "url": "https://inthiswork.com/archives/436374",
+   "deadline": "",
+   "posted": "2026-12-23",
+   "tags": [
+    "영업"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-25 13:15",
+   "last_seen": "2026-12-25 13:15"
+  },
+  {
+   "uid": "inthiswork:436370",
+   "source": "인디스워크",
+   "title": "더존비즈온｜[ERP컨설팅] ERP(Amaranth 10) 구축 컨설턴트 인턴 채용",
+   "company": "더존비즈온",
+   "url": "https://inthiswork.com/archives/436370",
+   "deadline": "",
+   "posted": "2026-12-23",
+   "tags": [
+    "사무지원행정",
+    "스타트업",
+    "영업",
+    "재무회계"
+   ],
+   "categories": [
+    "전략기획"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-25 13:15",
+   "last_seen": "2026-12-25 13:15"
+  },
+  {
+   "uid": "inthiswork:436368",
+   "source": "인디스워크",
+   "title": "더파운더즈｜[SCM] 품질팀 QA 단기인턴",
+   "company": "더파운더즈",
+   "url": "https://inthiswork.com/archives/436368",
+   "deadline": "",
+   "posted": "2026-12-23",
+   "tags": [
+    "물류무역구매",
+    "스타트업",
+    "채용시마감"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-25 13:15",
+   "last_seen": "2026-12-25 13:15"
+  },
+  {
+   "uid": "inthiswork:436366",
+   "source": "인디스워크",
+   "title": "라라스윗｜SCM 인턴 (채용전환형)",
+   "company": "라라스윗",
+   "url": "https://inthiswork.com/archives/436366",
+   "deadline": "",
+   "posted": "2026-12-23",
+   "tags": [
+    "물류무역구매",
+    "스타트업",
+    "채용시마감"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-25 13:15",
+   "last_seen": "2026-12-25 13:15"
+  },
   {
    "uid": "inthiswork:436709",
    "source": "인디스워크",
@@ -719,7 +1084,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-25 04:44",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "inthiswork:436928",
@@ -1749,7 +2114,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-25 04:44",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "linkareer:373653",
@@ -1767,7 +2132,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-25 04:44",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "linkareer:373651",
@@ -1785,7 +2150,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-25 04:44",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "linkareer:373650",
@@ -1803,7 +2168,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-25 04:44",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "linkareer:373649",
@@ -1821,7 +2186,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-25 04:44",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "linkareer:373646",
@@ -1839,7 +2204,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-25 04:44",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "linkareer:373642",
@@ -1857,7 +2222,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-25 04:44",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "linkareer:373641",
@@ -1875,7 +2240,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-25 04:44",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "linkareer:373640",
@@ -1893,7 +2258,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-25 04:44",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "linkareer:373639",
@@ -1911,7 +2276,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-25 04:44",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "linkareer:373638",
@@ -1929,7 +2294,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-25 04:44",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "jobkorea:50590423",
@@ -1948,7 +2313,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-25 04:44",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "jobkorea:50594436",
@@ -1967,7 +2332,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-25 04:44",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver23690164:3340416",
@@ -1984,7 +2349,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver23690164:3340413",
@@ -2000,7 +2365,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver18633550:70873",
@@ -2017,7 +2382,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "kofia:43690",
@@ -2037,6 +2402,634 @@
    "intern": true,
    "first_seen": "2026-12-24 22:06",
    "last_seen": "2026-12-24 22:06"
+  },
+  {
+   "uid": "inthiswork:436534",
+   "source": "인디스워크",
+   "title": "EY한영｜컨설팅부문 산업 리서치 인턴",
+   "company": "EY한영",
+   "url": "https://inthiswork.com/archives/436534",
+   "deadline": "",
+   "posted": "2026-12-23",
+   "tags": [
+    "리서치컨설팅",
+    "외국계"
+   ],
+   "categories": [
+    "전략기획"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-24 22:06",
+   "last_seen": "2026-12-25 13:15"
+  },
+  {
+   "uid": "inthiswork:436530",
+   "source": "인디스워크",
+   "title": "티케이엘리베이터코리아｜[경원(화성)/경남] 서비스영업 신입/경력 채용",
+   "company": "티케이엘리베이터코리아",
+   "url": "https://inthiswork.com/archives/436530",
+   "deadline": "",
+   "posted": "2026-12-23",
+   "tags": [
+    "영업"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-24 22:06",
+   "last_seen": "2026-12-25 13:15"
+  },
+  {
+   "uid": "inthiswork:436526",
+   "source": "인디스워크",
+   "title": "주식회사 테크로스｜엔지니어 채용",
+   "company": "주식회사 테크로스",
+   "url": "https://inthiswork.com/archives/436526",
+   "deadline": "",
+   "posted": "2026-12-23",
+   "tags": [
+    "전기전자"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-24 22:06",
+   "last_seen": "2026-12-25 13:15"
+  },
+  {
+   "uid": "inthiswork:436521",
+   "source": "인디스워크",
+   "title": "유라｜MES 개발 담당자 채용(신입/경력)",
+   "company": "유라",
+   "url": "https://inthiswork.com/archives/436521",
+   "deadline": "",
+   "posted": "2026-12-23",
+   "tags": [
+    "IT개발"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-24 22:06",
+   "last_seen": "2026-12-25 13:15"
+  },
+  {
+   "uid": "inthiswork:436516",
+   "source": "인디스워크",
+   "title": "(주)드림텍｜2027년 1분기 상시채용",
+   "company": "(주)드림텍",
+   "url": "https://inthiswork.com/archives/436516",
+   "deadline": "",
+   "posted": "2026-12-23",
+   "tags": [
+    "물류무역구매",
+    "반도체",
+    "기계",
+    "IT개발",
+    "전기전자"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-24 22:06",
+   "last_seen": "2026-12-25 13:15"
+  },
+  {
+   "uid": "inthiswork:436513",
+   "source": "인디스워크",
+   "title": "대한항공｜2027년 항공우주인턴 모집",
+   "company": "대한항공",
+   "url": "https://inthiswork.com/archives/436513",
+   "deadline": "",
+   "posted": "2026-12-23",
+   "tags": [
+    "기계",
+    "전기전자"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-24 22:06",
+   "last_seen": "2026-12-25 13:15"
+  },
+  {
+   "uid": "inthiswork:436509",
+   "source": "인디스워크",
+   "title": "대한해운(주)｜신입·경력직원 채용",
+   "company": "대한해운(주)",
+   "url": "https://inthiswork.com/archives/436509",
+   "deadline": "",
+   "posted": "2026-12-23",
+   "tags": [
+    "영업"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-24 22:06",
+   "last_seen": "2026-12-25 13:15"
+  },
+  {
+   "uid": "inthiswork:436505",
+   "source": "인디스워크",
+   "title": "한국교육과정평가원｜2027년 제1차 사무원(4급) 채용 공고",
+   "company": "한국교육과정평가원",
+   "url": "https://inthiswork.com/archives/436505",
+   "deadline": "",
+   "posted": "2026-12-23",
+   "tags": [
+    "IT개발",
+    "사무지원행정"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-24 22:06",
+   "last_seen": "2026-12-25 13:15"
+  },
+  {
+   "uid": "inthiswork:436503",
+   "source": "인디스워크",
+   "title": "무신사｜Commerce PM Assistant (아르바이트)",
+   "company": "무신사",
+   "url": "https://inthiswork.com/archives/436503",
+   "deadline": "",
+   "posted": "2026-12-23",
+   "tags": [
+    "스타트업",
+    "채용시마감",
+    "MD커머스"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-24 22:06",
+   "last_seen": "2026-12-25 13:15"
+  },
+  {
+   "uid": "inthiswork:436501",
+   "source": "인디스워크",
+   "title": "번개장터｜[인턴] Growth Manager",
+   "company": "번개장터",
+   "url": "https://inthiswork.com/archives/436501",
+   "deadline": "",
+   "posted": "2026-12-23",
+   "tags": [
+    "마케팅홍보",
+    "스타트업",
+    "채용시마감"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-24 22:06",
+   "last_seen": "2026-12-25 13:15"
+  },
+  {
+   "uid": "inthiswork:436497",
+   "source": "인디스워크",
+   "title": "한국원자력통제기술원｜2027년도 정규직 채용(연구직)",
+   "company": "한국원자력통제기술원",
+   "url": "https://inthiswork.com/archives/436497",
+   "deadline": "",
+   "posted": "2026-12-23",
+   "tags": [
+    "공공기관",
+    "기계",
+    "전기전자"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-24 22:06",
+   "last_seen": "2026-12-25 13:15"
+  },
+  {
+   "uid": "inthiswork:436494",
+   "source": "인디스워크",
+   "title": "삼천리｜2027년 대졸 신입사원모집",
+   "company": "삼천리",
+   "url": "https://inthiswork.com/archives/436494",
+   "deadline": "",
+   "posted": "2026-12-23",
+   "tags": [
+    "재무회계"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-24 22:06",
+   "last_seen": "2026-12-25 13:15"
+  },
+  {
+   "uid": "inthiswork:436491",
+   "source": "인디스워크",
+   "title": "바이오노트｜[기술 계약직/경력무관] FIA & ELISA팀 연구보조 인재채용_12월",
+   "company": "바이오노트",
+   "url": "https://inthiswork.com/archives/436491",
+   "deadline": "",
+   "posted": "2026-12-23",
+   "tags": [
+    "스타트업",
+    "제약바이오"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-24 22:06",
+   "last_seen": "2026-12-25 13:15"
+  },
+  {
+   "uid": "inthiswork:436486",
+   "source": "인디스워크",
+   "title": "한국정보인증｜[채용전제형 인턴] 웹 서비스 개발 부문(~12/28,09:00)",
+   "company": "한국정보인증",
+   "url": "https://inthiswork.com/archives/436486",
+   "deadline": "",
+   "posted": "2026-12-23",
+   "tags": [
+    "IT개발"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-24 22:06",
+   "last_seen": "2026-12-25 13:15"
+  },
+  {
+   "uid": "inthiswork:436481",
+   "source": "인디스워크",
+   "title": "한국정보인증｜[채용전제형 인턴] 서비스 기획 부문(~12/28,09:00)",
+   "company": "한국정보인증",
+   "url": "https://inthiswork.com/archives/436481",
+   "deadline": "",
+   "posted": "2026-12-23",
+   "tags": [
+    "PM서비스기획"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-24 22:06",
+   "last_seen": "2026-12-25 13:15"
+  },
+  {
+   "uid": "inthiswork:436477",
+   "source": "인디스워크",
+   "title": "KOSTECH｜2027 상반기 채용공고-SG",
+   "company": "KOSTECH",
+   "url": "https://inthiswork.com/archives/436477",
+   "deadline": "",
+   "posted": "2026-12-23",
+   "tags": [
+    "기계",
+    "영업",
+    "전기전자"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-24 22:06",
+   "last_seen": "2026-12-25 13:15"
+  },
+  {
+   "uid": "inthiswork:436475",
+   "source": "인디스워크",
+   "title": "셀리맥스｜중국 마케팅 파트타이머",
+   "company": "셀리맥스",
+   "url": "https://inthiswork.com/archives/436475",
+   "deadline": "",
+   "posted": "2026-12-23",
+   "tags": [
+    "마케팅홍보",
+    "스타트업",
+    "해외사업",
+    "외국인채용",
+    "채용시마감"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-24 22:06",
+   "last_seen": "2026-12-25 13:15"
+  },
+  {
+   "uid": "inthiswork:436471",
+   "source": "인디스워크",
+   "title": "뽀득｜CS 단기 사무 보조 아르바이트 모집",
+   "company": "뽀득",
+   "url": "https://inthiswork.com/archives/436471",
+   "deadline": "",
+   "posted": "2026-12-23",
+   "tags": [
+    "CSCX",
+    "스타트업",
+    "채용시마감"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-24 22:06",
+   "last_seen": "2026-12-25 13:15"
+  },
+  {
+   "uid": "inthiswork:436468",
+   "source": "인디스워크",
+   "title": "SCOR｜Technical Accountant Intern",
+   "company": "SCOR",
+   "url": "https://inthiswork.com/archives/436468",
+   "deadline": "",
+   "posted": "2026-12-23",
+   "tags": [
+    "재무회계",
+    "채용시마감"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-24 22:06",
+   "last_seen": "2026-12-25 13:15"
+  },
+  {
+   "uid": "inthiswork:436466",
+   "source": "인디스워크",
+   "title": "Cisco｜FY27 Sales Intern (Korea)",
+   "company": "Cisco",
+   "url": "https://inthiswork.com/archives/436466",
+   "deadline": "",
+   "posted": "2026-12-23",
+   "tags": [
+    "영업",
+    "외국계",
+    "채용시마감"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-24 22:06",
+   "last_seen": "2026-12-25 13:15"
+  },
+  {
+   "uid": "inthiswork:436464",
+   "source": "인디스워크",
+   "title": "Cisco｜FY27 Technical Sales Intern (Korea)",
+   "company": "Cisco",
+   "url": "https://inthiswork.com/archives/436464",
+   "deadline": "",
+   "posted": "2026-12-23",
+   "tags": [
+    "영업",
+    "외국계",
+    "채용시마감"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-24 22:06",
+   "last_seen": "2026-12-25 13:15"
+  },
+  {
+   "uid": "inthiswork:436462",
+   "source": "인디스워크",
+   "title": "EY한영｜감사부문 감사지원팀 CoE ADC_Audit 인턴 채용",
+   "company": "EY한영",
+   "url": "https://inthiswork.com/archives/436462",
+   "deadline": "",
+   "posted": "2026-12-23",
+   "tags": [
+    "외국계",
+    "재무회계"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-24 22:06",
+   "last_seen": "2026-12-25 13:15"
+  },
+  {
+   "uid": "inthiswork:436460",
+   "source": "인디스워크",
+   "title": "LINE Investment Technologies｜System Trading Engineer",
+   "company": "LINE Investment Technologies",
+   "url": "https://inthiswork.com/archives/436460",
+   "deadline": "",
+   "posted": "2026-12-23",
+   "tags": [
+    "대기업",
+    "IT개발",
+    "채용시마감"
+   ],
+   "categories": [
+    "금융권"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-24 22:06",
+   "last_seen": "2026-12-25 13:15"
+  },
+  {
+   "uid": "inthiswork:436458",
+   "source": "인디스워크",
+   "title": "뤼튼테크놀로지스｜Growth Marketer 인턴",
+   "company": "뤼튼테크놀로지스",
+   "url": "https://inthiswork.com/archives/436458",
+   "deadline": "",
+   "posted": "2026-12-23",
+   "tags": [
+    "마케팅홍보",
+    "스타트업",
+    "채용시마감"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-24 22:06",
+   "last_seen": "2026-12-25 13:15"
+  },
+  {
+   "uid": "inthiswork:436455",
+   "source": "인디스워크",
+   "title": "glluga｜[서울] 일본 Contents PD(신입·인턴)",
+   "company": "glluga",
+   "url": "https://inthiswork.com/archives/436455",
+   "deadline": "",
+   "posted": "2026-12-23",
+   "tags": [
+    "해외사업",
+    "채용시마감",
+    "콘텐츠미디어"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-24 22:06",
+   "last_seen": "2026-12-25 13:15"
+  },
+  {
+   "uid": "inthiswork:436450",
+   "source": "인디스워크",
+   "title": "과학기술인공제회｜2027년 신입직원 채용",
+   "company": "과학기술인공제회",
+   "url": "https://inthiswork.com/archives/436450",
+   "deadline": "",
+   "posted": "2026-12-23",
+   "tags": [
+    "대기업",
+    "공공기관",
+    "공채",
+    "IT개발",
+    "사무지원행정",
+    "재무회계"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-24 22:06",
+   "last_seen": "2026-12-25 13:15"
+  },
+  {
+   "uid": "inthiswork:436446",
+   "source": "인디스워크",
+   "title": "에티버스｜HPE 영업/프리세일즈 지원 담당자 (신입/경력)",
+   "company": "에티버스",
+   "url": "https://inthiswork.com/archives/436446",
+   "deadline": "",
+   "posted": "2026-12-23",
+   "tags": [
+    "스타트업",
+    "영업"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-24 22:06",
+   "last_seen": "2026-12-25 13:15"
+  },
+  {
+   "uid": "inthiswork:436443",
+   "source": "인디스워크",
+   "title": "동아오츠카｜마케팅전략실 비서 채용 (인턴)",
+   "company": "동아오츠카",
+   "url": "https://inthiswork.com/archives/436443",
+   "deadline": "",
+   "posted": "2026-12-23",
+   "tags": [
+    "마케팅홍보",
+    "외국계",
+    "전략기획",
+    "채용시마감"
+   ],
+   "categories": [
+    "전략기획"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-24 22:06",
+   "last_seen": "2026-12-25 13:15"
+  },
+  {
+   "uid": "inthiswork:436441",
+   "source": "인디스워크",
+   "title": "이삼오구｜품질관리팀 물류센터 입고검사 담당자",
+   "company": "이삼오구",
+   "url": "https://inthiswork.com/archives/436441",
+   "deadline": "",
+   "posted": "2026-12-23",
+   "tags": [
+    "물류무역구매",
+    "채용시마감"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-24 22:06",
+   "last_seen": "2026-12-25 13:15"
+  },
+  {
+   "uid": "inthiswork:436437",
+   "source": "인디스워크",
+   "title": "달바글로벌｜[d’Alba Signature] 백화점 팝업스토어 판매 아르바이트 모집 (현대백화점 미아점)",
+   "company": "달바글로벌",
+   "url": "https://inthiswork.com/archives/436437",
+   "deadline": "",
+   "posted": "2026-12-23",
+   "tags": [
+    "스타트업",
+    "영업",
+    "채용시마감"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-24 22:06",
+   "last_seen": "2026-12-25 13:15"
+  },
+  {
+   "uid": "inthiswork:436435",
+   "source": "인디스워크",
+   "title": "톤28｜제형 연구·실험 지원 인턴 (R&D)",
+   "company": "톤28",
+   "url": "https://inthiswork.com/archives/436435",
+   "deadline": "",
+   "posted": "2026-12-23",
+   "tags": [
+    "스타트업",
+    "화학재료",
+    "제약바이오",
+    "채용시마감"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-24 22:06",
+   "last_seen": "2026-12-25 13:15"
+  },
+  {
+   "uid": "inthiswork:436433",
+   "source": "인디스워크",
+   "title": "톤28｜AI Builder(AI 빌더)",
+   "company": "톤28",
+   "url": "https://inthiswork.com/archives/436433",
+   "deadline": "",
+   "posted": "2026-12-23",
+   "tags": [
+    "디자인",
+    "리서치컨설팅",
+    "스타트업",
+    "채용시마감"
+   ],
+   "categories": [
+    "전략기획"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-24 22:06",
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "inthiswork:436604",
@@ -2405,25 +3398,6 @@
    "last_seen": "2026-12-25 08:52"
   },
   {
-   "uid": "inthiswork:436534",
-   "source": "인디스워크",
-   "title": "EY한영｜컨설팅부문 산업 리서치 인턴",
-   "company": "EY한영",
-   "url": "https://inthiswork.com/archives/436534",
-   "deadline": "",
-   "posted": "2026-12-23",
-   "tags": [
-    "리서치컨설팅",
-    "외국계"
-   ],
-   "categories": [
-    "전략기획"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-25 08:52"
-  },
-  {
    "uid": "kofia:43677",
    "source": "금융투자협회",
    "title": "[메리츠대체투자운용(주)] 투자운용본부 채용공고 (인턴, 사원, 대리급 ~27.01.03)",
@@ -2442,620 +3416,11 @@
    "last_seen": "2026-12-24 22:06"
   },
   {
-   "uid": "inthiswork:436530",
-   "source": "인디스워크",
-   "title": "티케이엘리베이터코리아｜[경원(화성)/경남] 서비스영업 신입/경력 채용",
-   "company": "티케이엘리베이터코리아",
-   "url": "https://inthiswork.com/archives/436530",
-   "deadline": "",
-   "posted": "2026-12-23",
-   "tags": [
-    "영업"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-24 22:06"
-  },
-  {
-   "uid": "inthiswork:436526",
-   "source": "인디스워크",
-   "title": "주식회사 테크로스｜엔지니어 채용",
-   "company": "주식회사 테크로스",
-   "url": "https://inthiswork.com/archives/436526",
-   "deadline": "",
-   "posted": "2026-12-23",
-   "tags": [
-    "전기전자"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-24 22:06"
-  },
-  {
-   "uid": "inthiswork:436521",
-   "source": "인디스워크",
-   "title": "유라｜MES 개발 담당자 채용(신입/경력)",
-   "company": "유라",
-   "url": "https://inthiswork.com/archives/436521",
-   "deadline": "",
-   "posted": "2026-12-23",
-   "tags": [
-    "IT개발"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-24 22:06"
-  },
-  {
-   "uid": "inthiswork:436516",
-   "source": "인디스워크",
-   "title": "(주)드림텍｜2027년 1분기 상시채용",
-   "company": "(주)드림텍",
-   "url": "https://inthiswork.com/archives/436516",
-   "deadline": "",
-   "posted": "2026-12-23",
-   "tags": [
-    "물류무역구매",
-    "반도체",
-    "기계",
-    "IT개발",
-    "전기전자"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-24 22:06"
-  },
-  {
-   "uid": "inthiswork:436513",
-   "source": "인디스워크",
-   "title": "대한항공｜2027년 항공우주인턴 모집",
-   "company": "대한항공",
-   "url": "https://inthiswork.com/archives/436513",
-   "deadline": "",
-   "posted": "2026-12-23",
-   "tags": [
-    "기계",
-    "전기전자"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-24 22:06"
-  },
-  {
-   "uid": "inthiswork:436509",
-   "source": "인디스워크",
-   "title": "대한해운(주)｜신입·경력직원 채용",
-   "company": "대한해운(주)",
-   "url": "https://inthiswork.com/archives/436509",
-   "deadline": "",
-   "posted": "2026-12-23",
-   "tags": [
-    "영업"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-24 22:06"
-  },
-  {
-   "uid": "inthiswork:436505",
-   "source": "인디스워크",
-   "title": "한국교육과정평가원｜2027년 제1차 사무원(4급) 채용 공고",
-   "company": "한국교육과정평가원",
-   "url": "https://inthiswork.com/archives/436505",
-   "deadline": "",
-   "posted": "2026-12-23",
-   "tags": [
-    "IT개발",
-    "사무지원행정"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-24 22:06"
-  },
-  {
-   "uid": "inthiswork:436503",
-   "source": "인디스워크",
-   "title": "무신사｜Commerce PM Assistant (아르바이트)",
-   "company": "무신사",
-   "url": "https://inthiswork.com/archives/436503",
-   "deadline": "",
-   "posted": "2026-12-23",
-   "tags": [
-    "스타트업",
-    "채용시마감",
-    "MD커머스"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-24 22:06"
-  },
-  {
-   "uid": "inthiswork:436501",
-   "source": "인디스워크",
-   "title": "번개장터｜[인턴] Growth Manager",
-   "company": "번개장터",
-   "url": "https://inthiswork.com/archives/436501",
-   "deadline": "",
-   "posted": "2026-12-23",
-   "tags": [
-    "마케팅홍보",
-    "스타트업",
-    "채용시마감"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-24 22:06"
-  },
-  {
-   "uid": "inthiswork:436497",
-   "source": "인디스워크",
-   "title": "한국원자력통제기술원｜2027년도 정규직 채용(연구직)",
-   "company": "한국원자력통제기술원",
-   "url": "https://inthiswork.com/archives/436497",
-   "deadline": "",
-   "posted": "2026-12-23",
-   "tags": [
-    "공공기관",
-    "기계",
-    "전기전자"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-24 22:06"
-  },
-  {
-   "uid": "inthiswork:436494",
-   "source": "인디스워크",
-   "title": "삼천리｜2027년 대졸 신입사원모집",
-   "company": "삼천리",
-   "url": "https://inthiswork.com/archives/436494",
-   "deadline": "",
-   "posted": "2026-12-23",
-   "tags": [
-    "재무회계"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-24 22:06"
-  },
-  {
-   "uid": "inthiswork:436491",
-   "source": "인디스워크",
-   "title": "바이오노트｜[기술 계약직/경력무관] FIA & ELISA팀 연구보조 인재채용_12월",
-   "company": "바이오노트",
-   "url": "https://inthiswork.com/archives/436491",
-   "deadline": "",
-   "posted": "2026-12-23",
-   "tags": [
-    "스타트업",
-    "제약바이오"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-24 22:06"
-  },
-  {
-   "uid": "inthiswork:436486",
-   "source": "인디스워크",
-   "title": "한국정보인증｜[채용전제형 인턴] 웹 서비스 개발 부문(~12/28,09:00)",
-   "company": "한국정보인증",
-   "url": "https://inthiswork.com/archives/436486",
-   "deadline": "",
-   "posted": "2026-12-23",
-   "tags": [
-    "IT개발"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-24 22:06"
-  },
-  {
-   "uid": "inthiswork:436481",
-   "source": "인디스워크",
-   "title": "한국정보인증｜[채용전제형 인턴] 서비스 기획 부문(~12/28,09:00)",
-   "company": "한국정보인증",
-   "url": "https://inthiswork.com/archives/436481",
-   "deadline": "",
-   "posted": "2026-12-23",
-   "tags": [
-    "PM서비스기획"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-24 22:06"
-  },
-  {
-   "uid": "inthiswork:436477",
-   "source": "인디스워크",
-   "title": "KOSTECH｜2027 상반기 채용공고-SG",
-   "company": "KOSTECH",
-   "url": "https://inthiswork.com/archives/436477",
-   "deadline": "",
-   "posted": "2026-12-23",
-   "tags": [
-    "기계",
-    "영업",
-    "전기전자"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-24 22:06"
-  },
-  {
-   "uid": "inthiswork:436475",
-   "source": "인디스워크",
-   "title": "셀리맥스｜중국 마케팅 파트타이머",
-   "company": "셀리맥스",
-   "url": "https://inthiswork.com/archives/436475",
-   "deadline": "",
-   "posted": "2026-12-23",
-   "tags": [
-    "마케팅홍보",
-    "스타트업",
-    "해외사업",
-    "외국인채용",
-    "채용시마감"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-24 22:06"
-  },
-  {
-   "uid": "inthiswork:436471",
-   "source": "인디스워크",
-   "title": "뽀득｜CS 단기 사무 보조 아르바이트 모집",
-   "company": "뽀득",
-   "url": "https://inthiswork.com/archives/436471",
-   "deadline": "",
-   "posted": "2026-12-23",
-   "tags": [
-    "CSCX",
-    "스타트업",
-    "채용시마감"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-24 22:06"
-  },
-  {
-   "uid": "inthiswork:436468",
-   "source": "인디스워크",
-   "title": "SCOR｜Technical Accountant Intern",
-   "company": "SCOR",
-   "url": "https://inthiswork.com/archives/436468",
-   "deadline": "",
-   "posted": "2026-12-23",
-   "tags": [
-    "재무회계",
-    "채용시마감"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-24 22:06"
-  },
-  {
-   "uid": "inthiswork:436466",
-   "source": "인디스워크",
-   "title": "Cisco｜FY27 Sales Intern (Korea)",
-   "company": "Cisco",
-   "url": "https://inthiswork.com/archives/436466",
-   "deadline": "",
-   "posted": "2026-12-23",
-   "tags": [
-    "영업",
-    "외국계",
-    "채용시마감"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-24 22:06"
-  },
-  {
-   "uid": "inthiswork:436464",
-   "source": "인디스워크",
-   "title": "Cisco｜FY27 Technical Sales Intern (Korea)",
-   "company": "Cisco",
-   "url": "https://inthiswork.com/archives/436464",
-   "deadline": "",
-   "posted": "2026-12-23",
-   "tags": [
-    "영업",
-    "외국계",
-    "채용시마감"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-24 22:06"
-  },
-  {
-   "uid": "inthiswork:436462",
-   "source": "인디스워크",
-   "title": "EY한영｜감사부문 감사지원팀 CoE ADC_Audit 인턴 채용",
-   "company": "EY한영",
-   "url": "https://inthiswork.com/archives/436462",
-   "deadline": "",
-   "posted": "2026-12-23",
-   "tags": [
-    "외국계",
-    "재무회계"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-24 22:06"
-  },
-  {
-   "uid": "inthiswork:436460",
-   "source": "인디스워크",
-   "title": "LINE Investment Technologies｜System Trading Engineer",
-   "company": "LINE Investment Technologies",
-   "url": "https://inthiswork.com/archives/436460",
-   "deadline": "",
-   "posted": "2026-12-23",
-   "tags": [
-    "대기업",
-    "IT개발",
-    "채용시마감"
-   ],
-   "categories": [
-    "금융권"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-24 22:06"
-  },
-  {
-   "uid": "inthiswork:436458",
-   "source": "인디스워크",
-   "title": "뤼튼테크놀로지스｜Growth Marketer 인턴",
-   "company": "뤼튼테크놀로지스",
-   "url": "https://inthiswork.com/archives/436458",
-   "deadline": "",
-   "posted": "2026-12-23",
-   "tags": [
-    "마케팅홍보",
-    "스타트업",
-    "채용시마감"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-24 22:06"
-  },
-  {
-   "uid": "inthiswork:436455",
-   "source": "인디스워크",
-   "title": "glluga｜[서울] 일본 Contents PD(신입·인턴)",
-   "company": "glluga",
-   "url": "https://inthiswork.com/archives/436455",
-   "deadline": "",
-   "posted": "2026-12-23",
-   "tags": [
-    "해외사업",
-    "채용시마감",
-    "콘텐츠미디어"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-24 22:06"
-  },
-  {
-   "uid": "inthiswork:436450",
-   "source": "인디스워크",
-   "title": "과학기술인공제회｜2027년 신입직원 채용",
-   "company": "과학기술인공제회",
-   "url": "https://inthiswork.com/archives/436450",
-   "deadline": "",
-   "posted": "2026-12-23",
-   "tags": [
-    "대기업",
-    "공공기관",
-    "공채",
-    "IT개발",
-    "사무지원행정",
-    "재무회계"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-24 22:06"
-  },
-  {
-   "uid": "inthiswork:436446",
-   "source": "인디스워크",
-   "title": "에티버스｜HPE 영업/프리세일즈 지원 담당자 (신입/경력)",
-   "company": "에티버스",
-   "url": "https://inthiswork.com/archives/436446",
-   "deadline": "",
-   "posted": "2026-12-23",
-   "tags": [
-    "스타트업",
-    "영업"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-24 22:06"
-  },
-  {
-   "uid": "inthiswork:436443",
-   "source": "인디스워크",
-   "title": "동아오츠카｜마케팅전략실 비서 채용 (인턴)",
-   "company": "동아오츠카",
-   "url": "https://inthiswork.com/archives/436443",
-   "deadline": "",
-   "posted": "2026-12-23",
-   "tags": [
-    "마케팅홍보",
-    "외국계",
-    "전략기획",
-    "채용시마감"
-   ],
-   "categories": [
-    "전략기획"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-24 22:06"
-  },
-  {
-   "uid": "inthiswork:436441",
-   "source": "인디스워크",
-   "title": "이삼오구｜품질관리팀 물류센터 입고검사 담당자",
-   "company": "이삼오구",
-   "url": "https://inthiswork.com/archives/436441",
-   "deadline": "",
-   "posted": "2026-12-23",
-   "tags": [
-    "물류무역구매",
-    "채용시마감"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-24 22:06"
-  },
-  {
-   "uid": "inthiswork:436437",
-   "source": "인디스워크",
-   "title": "달바글로벌｜[d’Alba Signature] 백화점 팝업스토어 판매 아르바이트 모집 (현대백화점 미아점)",
-   "company": "달바글로벌",
-   "url": "https://inthiswork.com/archives/436437",
-   "deadline": "",
-   "posted": "2026-12-23",
-   "tags": [
-    "스타트업",
-    "영업",
-    "채용시마감"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-24 22:06"
-  },
-  {
-   "uid": "inthiswork:436435",
-   "source": "인디스워크",
-   "title": "톤28｜제형 연구·실험 지원 인턴 (R&D)",
-   "company": "톤28",
-   "url": "https://inthiswork.com/archives/436435",
-   "deadline": "",
-   "posted": "2026-12-23",
-   "tags": [
-    "스타트업",
-    "화학재료",
-    "제약바이오",
-    "채용시마감"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-24 22:06"
-  },
-  {
-   "uid": "inthiswork:436433",
-   "source": "인디스워크",
-   "title": "톤28｜AI Builder(AI 빌더)",
-   "company": "톤28",
-   "url": "https://inthiswork.com/archives/436433",
-   "deadline": "",
-   "posted": "2026-12-23",
-   "tags": [
-    "디자인",
-    "리서치컨설팅",
-    "스타트업",
-    "채용시마감"
-   ],
-   "categories": [
-    "전략기획"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-24 22:06"
-  },
-  {
    "uid": "skku:165890",
    "source": "성균관대",
    "title": "[미국인턴] 현기차 1차 협력사 [SEOYON E-HWA] 생산기술, 생산관리, 설비보전 인턴 채용 (~01,24)",
    "company": "SEOYON E-HWA",
-   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=kAwrIBAHloCbMAMbZGzEzS9KuTLJ4Yidp88YE0YFwBk&modalChk=Y",
+   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=r2AGwiEPgfuxzyT1k2HMWxTvSrPrtw1eTJe8MXgG3MD&modalChk=Y",
    "deadline": "2027-01-24",
    "posted": "",
    "tags": [
@@ -3066,14 +3431,14 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "skku:165888",
    "source": "성균관대",
    "title": "[대성그룹(대성홀딩스)] 채용공고",
    "company": "대성그룹",
-   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=kAwrIBAHloCbMAMbZGzEzWQusLkPSkC0E1yPneMGctM&modalChk=Y",
+   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=r2AGwiEPgfuxzyT1k2HMWtxCSlhFkszFyXV2X8H1JKi&modalChk=Y",
    "deadline": "상시",
    "posted": "",
    "tags": [
@@ -3085,7 +3450,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "linkareer:373624",
@@ -3103,7 +3468,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "linkareer:373622",
@@ -3122,7 +3487,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "linkareer:373609",
@@ -3140,7 +3505,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "linkareer:373570",
@@ -3158,7 +3523,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "linkareer:373540",
@@ -3176,7 +3541,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "linkareer:373534",
@@ -3196,7 +3561,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "linkareer:373532",
@@ -3215,7 +3580,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "linkareer:373529",
@@ -3233,7 +3598,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "linkareer:373519",
@@ -3249,7 +3614,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "linkareer:373510",
@@ -3265,7 +3630,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "linkareer:373508",
@@ -3281,7 +3646,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "linkareer:373505",
@@ -3297,7 +3662,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "linkareer:373501",
@@ -3315,7 +3680,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "linkareer:373493",
@@ -3331,7 +3696,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "linkareer:373489",
@@ -3349,7 +3714,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "linkareer:373467",
@@ -3367,7 +3732,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "linkareer:373463",
@@ -3383,7 +3748,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "linkareer:373436",
@@ -3401,7 +3766,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "jobkorea:50590605",
@@ -3420,7 +3785,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "jobkorea:50597540",
@@ -3439,7 +3804,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "jobkorea:50597487",
@@ -3458,7 +3823,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "jobkorea:50597301",
@@ -3477,7 +3842,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "jobkorea:50596150",
@@ -3496,7 +3861,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "jobkorea:50574564",
@@ -3515,7 +3880,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "jobkorea:50596202",
@@ -3534,7 +3899,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "jobkorea:50595856",
@@ -3553,7 +3918,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "jobkorea:50595810",
@@ -3572,7 +3937,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "jobkorea:50593296",
@@ -3591,7 +3956,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "jobkorea:50594874",
@@ -3610,7 +3975,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "jobkorea:50594846",
@@ -3629,7 +3994,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "jobkorea:50594706",
@@ -3648,7 +4013,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "jobkorea:50594676",
@@ -3667,7 +4032,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "jobkorea:50594658",
@@ -3686,7 +4051,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "jobkorea:50594616",
@@ -3705,7 +4070,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "jobkorea:50594476",
@@ -3724,7 +4089,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "jobkorea:50594462",
@@ -3743,7 +4108,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "saramin:55924049",
@@ -3765,7 +4130,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "saramin:55923586",
@@ -3787,7 +4152,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "saramin:55923479",
@@ -3809,7 +4174,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "saramin:55923272",
@@ -3831,7 +4196,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "saramin:55919355",
@@ -3853,7 +4218,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver23690164:3340323",
@@ -3869,7 +4234,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 13:36",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "inthiswork:436093",
@@ -4038,7 +4403,7 @@
    "source": "성균관대",
    "title": "[코딧] 4개 포지션 채용 연계형 인턴 공고",
    "company": "코딧",
-   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=kAwrIBAHloCbMAMbZGzEzVvTQ765F3GQU6mrlBB2xlf&modalChk=Y",
+   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=r2AGwiEPgfuxzyT1k2HMWzodq3jDBrRNi2dlXxemiXk&modalChk=Y",
    "deadline": "상시",
    "posted": "",
    "tags": [
@@ -4049,14 +4414,14 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 13:36",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "skku:165883",
    "source": "성균관대",
    "title": "[헤일리온] Digital Commerce 인턴",
    "company": "헤일리온",
-   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=kAwrIBAHloCbMAMbZGzEzUTCW1MHRLg5uxaohT1Ebna&modalChk=Y",
+   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=r2AGwiEPgfuxzyT1k2HMWv7Vjjx2ad5iGj910riYOVb&modalChk=Y",
    "deadline": "상시",
    "posted": "",
    "tags": [
@@ -4067,14 +4432,14 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 13:36",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "skku:165880",
    "source": "성균관대",
    "title": "[BNH인베스트먼트] 2027년 1월 인턴 모집",
    "company": "BNH인베스트먼트",
-   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=kAwrIBAHloCbMAMbZGzEzWYzaC0raIjSElkU2cYXCvl&modalChk=Y",
+   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=r2AGwiEPgfuxzyT1k2HMWtJvZEJcUmOhbjqLWvSlTW6&modalChk=Y",
    "deadline": "상시",
    "posted": "",
    "tags": [
@@ -4085,14 +4450,14 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 13:36",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "skku:165874",
    "source": "성균관대",
    "title": "[SK이노베이션] AI로 교육의 다음 장면을 만들 HRD 인턴 모집",
    "company": "SK이노베이션(주)",
-   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=kAwrIBAHloCbMAMbZGzEzUe14d5KSyUcpqFBO9pBI9s&modalChk=Y",
+   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=r2AGwiEPgfuxzyT1k2HMX0Pdz9RJY1V85rcIKHHz1On&modalChk=Y",
    "deadline": "2027-01-05",
    "posted": "",
    "tags": [
@@ -4103,14 +4468,14 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 13:36",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "skku:165872",
    "source": "성균관대",
    "title": "[헤일리온] Digital Commerce Intern",
    "company": "헤일리온",
-   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=kAwrIBAHloCbMAMbZGzEzU4Jmkg6HVBzcvhTAM2JR0n&modalChk=Y",
+   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=r2AGwiEPgfuxzyT1k2HMWuKVv26BzLHoPIPKz0ebYUo&modalChk=Y",
    "deadline": "상시",
    "posted": "",
    "tags": [
@@ -4121,7 +4486,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 13:36",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "linkareer:373453",
@@ -4139,7 +4504,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 13:36",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "linkareer:373433",
@@ -4155,7 +4520,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 13:36",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "linkareer:373430",
@@ -4173,7 +4538,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 13:36",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "linkareer:373417",
@@ -4191,7 +4556,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 13:36",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "linkareer:373414",
@@ -4209,7 +4574,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 13:36",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "linkareer:373401",
@@ -4227,7 +4592,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 13:36",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "linkareer:373397",
@@ -4245,7 +4610,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 13:36",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "linkareer:373392",
@@ -4263,7 +4628,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 13:36",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "linkareer:373385",
@@ -4282,7 +4647,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 13:36",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "linkareer:373380",
@@ -4301,7 +4666,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 13:36",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "linkareer:373379",
@@ -4320,7 +4685,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 13:36",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "jobkorea:50593709",
@@ -4339,7 +4704,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-24 13:36",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "jobkorea:50588474",
@@ -4358,7 +4723,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-24 13:36",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "jobkorea:50591944",
@@ -4370,14 +4735,14 @@
    "posted": "",
    "tags": [
     "250~300만원(월)",
-    "학원운영, 입시학원, 일반학원, 교육상담, 입시학원, 교육행정, 교육기획, 영어, 영어, 일반학원, 초등학교, 교육진행, 초등학교, 학생관리, "
+    "영어, 일반학원, 영어, 교육상담, 입시학원, 학원운영, 일반학원, 학생관리"
    ],
    "categories": [
     "기타"
    ],
    "intern": false,
    "first_seen": "2026-12-24 13:36",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "jobkorea:50591927",
@@ -4396,7 +4761,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-24 13:36",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "jobkorea:50591874",
@@ -4415,7 +4780,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-24 13:36",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "jobkorea:50594055",
@@ -4434,7 +4799,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-24 13:36",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "jobkorea:50593780",
@@ -4453,7 +4818,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-24 13:36",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "jobkorea:50593693",
@@ -4472,7 +4837,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-24 13:36",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "saramin:55919388",
@@ -4492,7 +4857,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 13:36",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "saramin:55919312",
@@ -4514,7 +4879,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 13:36",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "saramin:55919311",
@@ -4536,7 +4901,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 13:36",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "linkareer:373368",
@@ -4866,7 +5231,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 07:29",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "saramin:55915438",
@@ -4888,7 +5253,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 07:29",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "saramin:55915196",
@@ -4906,7 +5271,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 07:29",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "saramin:55915177",
@@ -4928,7 +5293,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 07:29",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "saramin:55915158",
@@ -4950,7 +5315,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 07:29",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "saramin:55915144",
@@ -4972,7 +5337,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 07:29",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "saramin:55915127",
@@ -4994,7 +5359,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 07:29",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "saramin:55915049",
@@ -5016,7 +5381,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 07:29",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "saramin:55914750",
@@ -5038,7 +5403,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 07:29",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "linkareer:373299",
@@ -5330,7 +5695,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-23 17:12",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver23690164:3340054",
@@ -5346,7 +5711,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-23 17:12",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver23690164:3340027",
@@ -5362,7 +5727,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-23 17:12",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver23690164:3340014",
@@ -5378,7 +5743,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-23 17:12",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver23690164:3339998",
@@ -5394,14 +5759,14 @@
    ],
    "intern": true,
    "first_seen": "2026-12-23 17:12",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "skku:165860",
    "source": "성균관대",
    "title": "[JTI코리아] 2027년 상반기 JTI Korea Traineeship 모집 (~1/4)",
    "company": "JTI코리아",
-   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=kAwrIBAHloCbMAMbZGzEzRvIGJfnycE0ipEsBUxX5Ol&modalChk=Y",
+   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=r2AGwiEPgfuxzyT1k2HMWvaZJZXlShBwnpmmROvc7D4&modalChk=Y",
    "deadline": "2027-01-04",
    "posted": "",
    "tags": [
@@ -5412,14 +5777,14 @@
    ],
    "intern": true,
    "first_seen": "2026-12-23 17:12",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "skku:165859",
    "source": "성균관대",
    "title": "[클래스101] 채용연계형 인턴 비즈니스 빌더(BD)",
    "company": "클래스101",
-   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=kAwrIBAHloCbMAMbZGzEzTgVzKyyrj72hiWQOrxVkOg&modalChk=Y",
+   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=r2AGwiEPgfuxzyT1k2HMWxDwidDjJfgHoqvrVBoWDVA&modalChk=Y",
    "deadline": "상시",
    "posted": "",
    "tags": [
@@ -5431,7 +5796,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-23 17:12",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "jobkorea:50584846",
@@ -5450,7 +5815,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-23 17:12",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "jobkorea:50588598",
@@ -5469,7 +5834,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-23 17:12",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "jobkorea:50588283",
@@ -5488,7 +5853,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-23 17:12",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "saramin:55913337",
@@ -5510,7 +5875,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-23 17:12",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "saramin:55913178",
@@ -5532,7 +5897,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-23 17:12",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "saramin:55912830",
@@ -5554,7 +5919,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-23 17:12",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "saramin:55912831",
@@ -5575,7 +5940,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-23 17:12",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "yonsei:55572",
@@ -7127,7 +7492,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-23 09:06",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "jobkorea:50584419",
@@ -8376,7 +8741,7 @@
    "source": "성균관대",
    "title": "[SNOW] EPIK 템플릿 콘텐츠 기획/운영 체험형 인턴 모집 공고",
    "company": "SNOW",
-   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=kAwrIBAHloCbMAMbZGzEzQKGYKSGCCsgfJPvKbpbCtx&modalChk=Y",
+   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=r2AGwiEPgfuxzyT1k2HMWzduH8yAnDxBvq8V60RZrOe&modalChk=Y",
    "deadline": "2027-01-04",
    "posted": "",
    "tags": [
@@ -8387,14 +8752,14 @@
    ],
    "intern": true,
    "first_seen": "2026-12-22 19:57",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "skku:165845",
    "source": "성균관대",
    "title": "[서울물재생시설공단] 2027년 상반기 체험형 청년인턴 채용 (~12/31)",
    "company": "서울물재생시설공단",
-   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=kAwrIBAHloCbMAMbZGzEzVoscC8q5gxFPKxmfjXh5JH&modalChk=Y",
+   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=r2AGwiEPgfuxzyT1k2HMWw6p4oF8WiCywYjDhPKBBr3&modalChk=Y",
    "deadline": "2026-12-31",
    "posted": "",
    "tags": [
@@ -8405,14 +8770,14 @@
    ],
    "intern": true,
    "first_seen": "2026-12-22 19:57",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "skku:165844",
    "source": "성균관대",
    "title": "[넷마블] 2027 채용전환형 인턴십 #2 (경영지원) 채용공고",
    "company": "넷마블(주)",
-   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=kAwrIBAHloCbMAMbZGzEzRHClskeZHTTJXmcZaobvXA&modalChk=Y",
+   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=r2AGwiEPgfuxzyT1k2HMWzymgXvDaEycL52q78o9zi8&modalChk=Y",
    "deadline": "2026-12-28",
    "posted": "",
    "tags": [
@@ -8423,14 +8788,14 @@
    ],
    "intern": true,
    "first_seen": "2026-12-22 19:57",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "skku:165842",
    "source": "성균관대",
    "title": "[미국 오하이오주 경제개발공사 한국사무소] 단기인턴채용",
    "company": "GBP",
-   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=kAwrIBAHloCbMAMbZGzEzVykJY8Zya1HDMO1QbKA9J9&modalChk=Y",
+   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=r2AGwiEPgfuxzyT1k2HMWtth5SayhkwpS9bBLUsJ3WJ&modalChk=Y",
    "deadline": "2027-01-08",
    "posted": "",
    "tags": [
@@ -8441,7 +8806,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-22 19:57",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "jobkorea:50584038",
@@ -8460,7 +8825,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-22 19:57",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "jobkorea:50570667",
@@ -8479,7 +8844,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-22 19:57",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "jobkorea:50532742",
@@ -8498,7 +8863,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-22 19:57",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "yonsei:55571",
@@ -10783,7 +11148,7 @@
    "source": "성균관대",
    "title": "[에이엠씨알] 2027년 어패럴 디자이너·MD 인턴십",
    "company": "에이엠씨알",
-   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=kAwrIBAHloCbMAMbZGzEzUxpCrlDgdqWVdgzmGWdrzr&modalChk=Y",
+   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=r2AGwiEPgfuxzyT1k2HMWwkFKtIfN5otNYArhPnKW04&modalChk=Y",
    "deadline": "2027-01-31",
    "posted": "",
    "tags": [
@@ -10794,14 +11159,14 @@
    ],
    "intern": true,
    "first_seen": "2026-12-22 11:58",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "skku:165838",
    "source": "성균관대",
    "title": "[키움캐피탈] 신입사원 공개채용",
    "company": "키움캐피탈 주식회사",
-   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=kAwrIBAHloCbMAMbZGzEzSZGN2R3ce7OVUmHlyxO6kN&modalChk=Y",
+   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=r2AGwiEPgfuxzyT1k2HMWvBHInUCPLczFyMYTYJlt11&modalChk=Y",
    "deadline": "2027-01-03",
    "posted": "",
    "tags": [
@@ -10814,14 +11179,14 @@
    ],
    "intern": true,
    "first_seen": "2026-12-22 11:58",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "skku:165837",
    "source": "성균관대",
    "title": "[Abib] VMD 디자이너 (채용연계형 인턴)",
    "company": "포컴퍼니",
-   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=kAwrIBAHloCbMAMbZGzEzSj6NXRJnI185slY1cXerT6&modalChk=Y",
+   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=r2AGwiEPgfuxzyT1k2HMWwi1juPyzDLk3OpEpqkbl83&modalChk=Y",
    "deadline": "2026-12-27",
    "posted": "",
    "tags": [
@@ -10832,14 +11197,14 @@
    ],
    "intern": true,
    "first_seen": "2026-12-22 11:58",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "skku:165836",
    "source": "성균관대",
    "title": "[Abib] 제품개발자 (채용연계형 인턴)",
    "company": "포컴퍼니",
-   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=kAwrIBAHloCbMAMbZGzEzPjMoMJzydHDmaqAg9FLWqg&modalChk=Y",
+   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=r2AGwiEPgfuxzyT1k2HMWt8wlM0MJJGLi1TbGpDf4Hv&modalChk=Y",
    "deadline": "2026-12-27",
    "posted": "",
    "tags": [
@@ -10850,14 +11215,14 @@
    ],
    "intern": true,
    "first_seen": "2026-12-22 11:58",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "skku:165824",
    "source": "성균관대",
    "title": "[스타트럭코리아] BBM & SPV Team 인턴 (12M) 채용",
    "company": "스타트럭코리아",
-   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=kAwrIBAHloCbMAMbZGzEzTfWZSODtiymiroNJzlJ0Ay&modalChk=Y",
+   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=r2AGwiEPgfuxzyT1k2HMWz8T7y9fLWDnpQSTPAwiU4n&modalChk=Y",
    "deadline": "상시",
    "posted": "",
    "tags": [
@@ -10868,14 +11233,14 @@
    ],
    "intern": true,
    "first_seen": "2026-12-22 11:58",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "skku:165823",
    "source": "성균관대",
    "title": "[알라미] Product Operation 인턴 채용",
    "company": "딜라이트룸",
-   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=kAwrIBAHloCbMAMbZGzEzTZkPnVID9XXDULBAtDHEsK&modalChk=Y",
+   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=r2AGwiEPgfuxzyT1k2HMWv5AQenof4n88P3dSWwm56k&modalChk=Y",
    "deadline": "2027-01-03",
    "posted": "",
    "tags": [
@@ -10886,7 +11251,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-22 11:58",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "linkareer:372803",
@@ -11085,7 +11450,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-21 20:27",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver23690164:3339350",
@@ -11101,7 +11466,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-21 20:27",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver23690164:3339340",
@@ -11118,7 +11483,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-21 20:27",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver18633550:70865",
@@ -11134,14 +11499,14 @@
    ],
    "intern": false,
    "first_seen": "2026-12-21 20:27",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "skku:165816",
    "source": "성균관대",
    "title": "[슈피겐 미국법인] 27년 상반기 인턴사원 채용 (~01/15)",
    "company": "슈피겐 미국법인",
-   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=kAwrIBAHloCbMAMbZGzEzQoQ1zvYouZDjzp8M3uH8E4&modalChk=Y",
+   "url": "https://job.skku.edu/Recruit/RecruitView.aspx?rcdx=r2AGwiEPgfuxzyT1k2HMWt5He7vxHPt11QFz7LM0P3w&modalChk=Y",
    "deadline": "2027-01-15",
    "posted": "",
    "tags": [
@@ -11152,7 +11517,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-21 20:27",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "jobkorea:50573267",
@@ -11171,7 +11536,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-21 20:27",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "jobkorea:50460645",
@@ -12428,7 +12793,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-21 12:39",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "inthiswork:435609",
@@ -12863,7 +13228,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-21 12:39",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "jobkorea:50571111",
@@ -12882,7 +13247,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-21 12:39",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "jobkorea:50572228",
@@ -14643,7 +15008,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-19 16:20",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "inthiswork:432261",
@@ -17918,7 +18283,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-18 16:39",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver23690164:3338389",
@@ -17934,7 +18299,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-18 16:39",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "inthiswork:432146",
@@ -19225,7 +19590,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-18 10:10",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "skku:165786",
@@ -20610,7 +20975,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-17 19:44",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver18633550:70854",
@@ -20626,7 +20991,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-17 19:44",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver18633550:70853",
@@ -20642,7 +21007,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-17 19:44",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "inthiswork:430231",
@@ -22016,7 +22381,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-17 11:09",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "inthiswork:431774",
@@ -23429,7 +23794,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-17 06:59",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "linkareer:371695",
@@ -23501,7 +23866,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-16 22:05",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "inthiswork:430040",
@@ -24514,7 +24879,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-16 22:05",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "yonsei:55547",
@@ -27107,7 +27472,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-16 10:49",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver18633550:70846",
@@ -27123,7 +27488,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-16 10:49",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver18633550:70845",
@@ -27139,7 +27504,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-16 10:49",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "zighang:7d661c66-cb56-4de1-9dff-a748a203949e",
@@ -28850,7 +29215,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-15 13:21",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "zighang:9a54347b-8bab-4ccd-9b3c-8842c410b2e9",
@@ -32781,7 +33146,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-14 15:00",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver18633550:70842",
@@ -32797,7 +33162,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-14 15:00",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "inthiswork:430774",
@@ -34892,7 +35257,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-14 15:00",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "skku:165710",
@@ -37152,7 +37517,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-14 00:23",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "jobkorea:50530780",
@@ -40292,7 +40657,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-12 02:30",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "zighang:7b55a001-76cd-4f2f-832f-ca5b11d7b92c",
@@ -45764,7 +46129,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-11 09:59",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "zighang:a970bba5-81de-4b9b-a67b-c029ba7f8310",
@@ -47323,7 +47688,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-10 15:02",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver23690164:3335331",
@@ -47339,7 +47704,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-10 15:02",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver18633550:70832",
@@ -47355,7 +47720,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-10 15:02",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver18633550:70829",
@@ -47371,7 +47736,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-10 15:02",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "inthiswork:429760",
@@ -50840,7 +51205,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-09 23:06",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver23690164:3334826",
@@ -50856,7 +51221,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-09 23:06",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver18633550:70828",
@@ -50872,7 +51237,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-09 23:06",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver18633550:70827",
@@ -50888,7 +51253,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-09 23:06",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "careerjump:334",
@@ -52951,7 +53316,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-09 23:06",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "yonsei:55533",
@@ -56344,7 +56709,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-08 21:43",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver18633550:70824",
@@ -56360,7 +56725,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-08 21:43",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "zighang:37ae9501-0f90-409b-980b-c79ed241468e",
@@ -63749,7 +64114,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver18633550:70817",
@@ -63765,7 +64130,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver18633550:70814",
@@ -63781,7 +64146,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "zighang:725d2d0d-1134-4acb-9a9e-3529f7e82316",
@@ -67351,7 +67716,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-07 10:41",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "zighang:6ededf03-ba2c-4229-9af0-b45d4a98e1db",
@@ -76091,7 +76456,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-04 16:03",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver23690164:3332822",
@@ -76107,7 +76472,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-04 16:03",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver23690164:3332791",
@@ -76123,7 +76488,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-04 16:03",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver23690164:3332705",
@@ -76139,7 +76504,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-04 16:03",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver23690164:3332676",
@@ -76156,7 +76521,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-04 16:03",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "zighang:c7e1450f-5a17-47e9-ad72-823351f35f5c",
@@ -79626,7 +79991,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-03 18:44",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "zighang:6dd9e847-a907-43c0-a7f8-8301721db3f7",
@@ -81530,7 +81895,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-02 16:29",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "zighang:72556282-333c-4cf8-bf3c-dd310f613747",
@@ -83311,7 +83676,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-02 16:29",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "yonsei:55509",
@@ -83419,7 +83784,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-01 18:12",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver23690164:3330908",
@@ -83435,7 +83800,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-01 18:12",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver23690164:3330901",
@@ -83451,7 +83816,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-01 18:12",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver23690164:3330889",
@@ -83467,7 +83832,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-01 18:12",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver23690164:3330880",
@@ -83483,7 +83848,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-01 18:12",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver18633550:70797",
@@ -83499,7 +83864,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-01 18:12",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver18633550:70795",
@@ -83515,7 +83880,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-01 18:12",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver18633550:70794",
@@ -83531,7 +83896,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-01 18:12",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "zighang:2aa5e124-7816-4c85-8ae9-4090f61ce8dc",
@@ -85562,7 +85927,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-01 03:05",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver18633550:70792",
@@ -85578,7 +85943,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-01 03:05",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "zighang:e8b03de8-2b3f-4d71-b2d3-1b87acd73481",
@@ -86775,7 +87140,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-30 14:45",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver23690164:3330520",
@@ -86791,7 +87156,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-30 14:45",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver18633550:70791",
@@ -86807,7 +87172,7 @@
    ],
    "intern": false,
    "first_seen": "2026-11-30 14:45",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "zighang:e0e524e9-167e-48ea-93b4-4ffb278fb4b6",
@@ -89470,7 +89835,7 @@
    ],
    "intern": false,
    "first_seen": "2026-11-28 14:55",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver18633550:70786",
@@ -89486,7 +89851,7 @@
    ],
    "intern": false,
    "first_seen": "2026-11-28 14:55",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "zighang:d72e9ba4-b9e9-4f54-83b9-d61124573b71",
@@ -92087,7 +92452,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-27 22:25",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver18633550:70785",
@@ -92103,7 +92468,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-27 22:25",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver18633550:70784",
@@ -92119,7 +92484,7 @@
    ],
    "intern": false,
    "first_seen": "2026-11-27 22:25",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "zighang:1cf24b7b-8810-4eca-b94c-87a2b0bcca23",
@@ -93511,7 +93876,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-27 12:54",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver18633550:70782",
@@ -93527,7 +93892,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-27 12:54",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "zighang:49d73df5-af90-49cc-9b28-ada8e2606cd6",
@@ -95860,7 +96225,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-26 19:20",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver23690164:3329381",
@@ -95877,7 +96242,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-26 19:20",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver18633550:70781",
@@ -95893,7 +96258,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-26 19:20",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "zighang:2eacad89-7ad8-4b79-89aa-c93712ecf37c",
@@ -97324,7 +97689,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-26 10:27",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver18633550:70776",
@@ -97340,7 +97705,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-26 10:27",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "zighang:969d0ae7-26a4-421f-b635-8d0483025d16",
@@ -99926,7 +100291,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-25 13:45",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver23690164:3329001",
@@ -99942,7 +100307,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-25 13:45",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver18633550:70774",
@@ -99958,7 +100323,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-25 13:45",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "zighang:e54a1e7c-07d9-4630-8d9b-24e1b47aa7a9",
@@ -101889,7 +102254,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-24 20:55",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver18633550:70771",
@@ -101905,7 +102270,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-24 20:55",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "yonsei:55459",
@@ -101957,7 +102322,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-23 22:56",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver18633550:70767",
@@ -101973,7 +102338,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-23 22:56",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver18633550:70766",
@@ -101989,7 +102354,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-23 22:56",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver18633550:70765",
@@ -102005,7 +102370,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-23 22:56",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver18633550:70764",
@@ -102022,7 +102387,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-23 22:56",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver18633550:70763",
@@ -102038,7 +102403,7 @@
    ],
    "intern": false,
    "first_seen": "2026-11-23 22:56",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver18633550:70762",
@@ -102054,7 +102419,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-23 22:56",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver18633550:70761",
@@ -102072,7 +102437,7 @@
    ],
    "intern": false,
    "first_seen": "2026-11-23 22:56",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver18633550:70760",
@@ -102088,7 +102453,7 @@
    ],
    "intern": false,
    "first_seen": "2026-11-23 11:08",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "jobkorea:50412029",
@@ -102123,7 +102488,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-21 18:05",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver23690164:3327326",
@@ -102139,7 +102504,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-21 18:05",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver23690164:3327325",
@@ -102155,7 +102520,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-21 18:05",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver18633550:70756",
@@ -102171,7 +102536,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-21 18:05",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver18633550:70753",
@@ -102187,7 +102552,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-20 18:33",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver23690164:3327008",
@@ -102203,7 +102568,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-20 10:36",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver18633550:70752",
@@ -102219,7 +102584,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-20 03:47",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver18633550:70750",
@@ -102235,7 +102600,7 @@
    ],
    "intern": false,
    "first_seen": "2026-11-19 18:46",
-   "last_seen": "2026-12-25 08:52"
+   "last_seen": "2026-12-25 13:15"
   },
   {
    "uid": "naver18633550:70749",
