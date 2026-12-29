@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29 13:06",
+ "updated": "2026-12-29 23:25",
  "sources": {
   "성균관대": {
    "ok": false,
    "count": 0,
-   "fails": 14,
-   "checked": "2026-12-29 13:06",
+   "fails": 15,
+   "checked": "2026-12-29 23:25",
    "last_ok": "2026-12-25 21:56",
    "error": "ConnectTimeout: HTTPSConnectionPool(host='job.skku.edu', port=443): Max retries exceeded with url: /Recruit/RecruitInternList.aspx (Caused by ConnectTimeoutError(<HTTPSConnection(host='job.skku.edu', "
   },
@@ -13,31 +13,31 @@
    "ok": true,
    "count": 1,
    "fails": 0,
-   "checked": "2026-12-29 13:06",
-   "last_ok": "2026-12-29 13:06",
+   "checked": "2026-12-29 23:25",
+   "last_ok": "2026-12-29 23:25",
    "error": ""
   },
   "네카페·금융권 인턴": {
    "ok": true,
    "count": 50,
    "fails": 0,
-   "checked": "2026-12-29 13:06",
-   "last_ok": "2026-12-29 13:06",
+   "checked": "2026-12-29 23:25",
+   "last_ok": "2026-12-29 23:25",
    "error": ""
   },
   "네카페·컨설팅 RA": {
    "ok": true,
    "count": 50,
    "fails": 0,
-   "checked": "2026-12-29 13:06",
-   "last_ok": "2026-12-29 13:06",
+   "checked": "2026-12-29 23:25",
+   "last_ok": "2026-12-29 23:25",
    "error": ""
   },
   "금융투자협회": {
    "ok": false,
    "count": 0,
-   "fails": 1,
-   "checked": "2026-12-29 13:06",
+   "fails": 2,
+   "checked": "2026-12-29 23:25",
    "last_ok": "2026-12-29 05:32",
    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.kofia.or.kr', port=443): Max retries exceeded with url: /brd/m_96/list.do?page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.kofia.or.kr', p"
   },
@@ -45,15 +45,15 @@
    "ok": true,
    "count": 44,
    "fails": 0,
-   "checked": "2026-12-29 13:06",
-   "last_ok": "2026-12-29 13:06",
+   "checked": "2026-12-29 23:25",
+   "last_ok": "2026-12-29 23:25",
    "error": ""
   },
   "연세대 MBA": {
    "ok": false,
    "count": 0,
-   "fails": 18,
-   "checked": "2026-12-29 13:06",
+   "fails": 19,
+   "checked": "2026-12-29 23:25",
    "last_ok": "2026-12-24 22:06",
    "error": "ConnectTimeout: HTTPSConnectionPool(host='mba.yonsei.ac.kr', port=443): Max retries exceeded with url: /mba/career/recruitment.do?article.offset=0&articleLimit=30 (Caused by ConnectTimeoutError(<HTTPS"
   },
@@ -61,44 +61,2194 @@
    "ok": true,
    "count": 0,
    "fails": 0,
-   "checked": "2026-12-29 13:06",
-   "last_ok": "2026-12-29 13:06",
+   "checked": "2026-12-29 23:25",
+   "last_ok": "2026-12-29 23:25",
    "error": ""
   },
   "인디스워크": {
    "ok": true,
    "count": 50,
    "fails": 0,
-   "checked": "2026-12-29 13:06",
-   "last_ok": "2026-12-29 13:06",
+   "checked": "2026-12-29 23:25",
+   "last_ok": "2026-12-29 23:25",
    "error": ""
   },
   "잡코리아": {
-   "ok": false,
-   "count": 0,
-   "fails": 1,
-   "checked": "2026-12-29 13:06",
-   "last_ok": "2026-12-29 05:32",
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Theme/TemplateMainGnoList/entry-level-internship?rlistTab=0&rOrderTab=1&bpart_no=0&jobFilter=1"
+   "ok": true,
+   "count": 40,
+   "fails": 0,
+   "checked": "2026-12-29 23:25",
+   "last_ok": "2026-12-29 23:25",
+   "error": ""
   },
   "사람인": {
-   "ok": false,
-   "count": 0,
-   "fails": 1,
-   "checked": "2026-12-29 13:06",
-   "last_ok": "2026-12-29 05:32",
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.saramin.co.kr', port=443): Max retries exceeded with url: /zf_user/jobs/public/list?page=1&type=intern (Caused by ConnectTimeoutError(<HTTPSConnection(hos"
+   "ok": true,
+   "count": 20,
+   "fails": 0,
+   "checked": "2026-12-29 23:25",
+   "last_ok": "2026-12-29 23:25",
+   "error": ""
   },
   "직행": {
    "ok": false,
    "count": 0,
-   "fails": 50,
-   "checked": "2026-12-29 13:06",
+   "fails": 51,
+   "checked": "2026-12-29 23:25",
    "last_ok": "2026-12-16 10:49",
    "error": "RuntimeError: 공고 목록은 한 번에 50건, 1,000번째까지만 조회할 수 있습니다."
   }
  },
  "jobs": [
+  {
+   "uid": "naver23690164:3341695",
+   "source": "네카페·금융권 인턴",
+   "title": "[카카오뱅크] 청소년 서비스 기획 어시스턴트 (체험형 인턴) 채용 (~01/11)",
+   "company": "카카오뱅크",
+   "url": "https://cafe.naver.com/f-e/cafes/23690164/articles/3341695",
+   "deadline": "2027-01-11",
+   "posted": "2026-12-29",
+   "tags": [],
+   "categories": [
+    "금융권"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "naver23690164:3341691",
+   "source": "네카페·금융권 인턴",
+   "title": "[케이펙스자산운용] 투자운용본부 펀드투자 운용담당 인턴 채용공고 (~채용시마감)",
+   "company": "케이펙스자산운용",
+   "url": "https://cafe.naver.com/f-e/cafes/23690164/articles/3341691",
+   "deadline": "상시",
+   "posted": "2026-12-29",
+   "tags": [],
+   "categories": [
+    "금융권"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "inthiswork:437299",
+   "source": "인디스워크",
+   "title": "법무법인 세종｜[직원] 기획실 웹디자이너 육아휴직 대체직 채용",
+   "company": "법무법인 세종",
+   "url": "https://inthiswork.com/archives/437299",
+   "deadline": "",
+   "posted": "2026-12-28",
+   "tags": [
+    "디자인"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "inthiswork:437294",
+   "source": "인디스워크",
+   "title": "한국사학진흥재단｜2026년 4차 직원 채용",
+   "company": "한국사학진흥재단",
+   "url": "https://inthiswork.com/archives/437294",
+   "deadline": "",
+   "posted": "2026-12-28",
+   "tags": [
+    "IT개발",
+    "사무지원행정",
+    "재무회계"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "inthiswork:437292",
+   "source": "인디스워크",
+   "title": "울산과학기술원｜[2027년 3차] 공과대학 연구원 채용 공고",
+   "company": "울산과학기술원",
+   "url": "https://inthiswork.com/archives/437292",
+   "deadline": "",
+   "posted": "2026-12-28",
+   "tags": [
+    "반도체",
+    "공공기관",
+    "공채",
+    "기계",
+    "IT개발",
+    "사무지원행정",
+    "화학재료",
+    "전기전자"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "inthiswork:437289",
+   "source": "인디스워크",
+   "title": "한국농촌경제연구원｜2026년 제13차 청년인턴 채용 공고",
+   "company": "한국농촌경제연구원",
+   "url": "https://inthiswork.com/archives/437289",
+   "deadline": "",
+   "posted": "2026-12-28",
+   "tags": [
+    "공공기관",
+    "사무지원행정"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "inthiswork:437284",
+   "source": "인디스워크",
+   "title": "한국고용노동교육원｜2027년도 1차 계약직(일반, 체험형 청년인턴) 채용",
+   "company": "한국고용노동교육원",
+   "url": "https://inthiswork.com/archives/437284",
+   "deadline": "",
+   "posted": "2026-12-28",
+   "tags": [
+    "공공기관",
+    "교육업",
+    "사무지원행정"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "inthiswork:437277",
+   "source": "인디스워크",
+   "title": "KDI국제정책대학원｜2026년 제7차 직원 채용 (행정직(교육행정))",
+   "company": "KDI국제정책대학원",
+   "url": "https://inthiswork.com/archives/437277",
+   "deadline": "",
+   "posted": "2026-12-28",
+   "tags": [
+    "공공기관",
+    "사무지원행정"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "inthiswork:437274",
+   "source": "인디스워크",
+   "title": "주식회사 테크로스｜서비스 매니저 채용",
+   "company": "주식회사 테크로스",
+   "url": "https://inthiswork.com/archives/437274",
+   "deadline": "",
+   "posted": "2026-12-28",
+   "tags": [
+    "사무지원행정"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "inthiswork:437270",
+   "source": "인디스워크",
+   "title": "태준제약｜12월 각 부문별 채용",
+   "company": "태준제약",
+   "url": "https://inthiswork.com/archives/437270",
+   "deadline": "",
+   "posted": "2026-12-28",
+   "tags": [
+    "IT개발",
+    "제약바이오"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "inthiswork:437268",
+   "source": "인디스워크",
+   "title": "카카오｜카카오쇼핑라이브 인플루언서 운영/정산_어시스턴트",
+   "company": "카카오",
+   "url": "https://inthiswork.com/archives/437268",
+   "deadline": "",
+   "posted": "2026-12-28",
+   "tags": [
+    "대기업",
+    "사무지원행정",
+    "채용시마감"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "inthiswork:437263",
+   "source": "인디스워크",
+   "title": "미리디｜[미리캔버스] 프리랜서 웹 / 인쇄 그래픽 디자이너 모집 (재택근무)",
+   "company": "미리디",
+   "url": "https://inthiswork.com/archives/437263",
+   "deadline": "",
+   "posted": "2026-12-28",
+   "tags": [
+    "디자인",
+    "스타트업",
+    "채용시마감"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "inthiswork:437259",
+   "source": "인디스워크",
+   "title": "국토연구원｜2026년 3급행정원(일반행정) 공개채용",
+   "company": "국토연구원",
+   "url": "https://inthiswork.com/archives/437259",
+   "deadline": "",
+   "posted": "2026-12-28",
+   "tags": [
+    "공공기관",
+    "사무지원행정"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "inthiswork:437257",
+   "source": "인디스워크",
+   "title": "Kongsberg Maritime｜Software Engineer",
+   "company": "Kongsberg Maritime",
+   "url": "https://inthiswork.com/archives/437257",
+   "deadline": "",
+   "posted": "2026-12-28",
+   "tags": [
+    "IT개발",
+    "외국계"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "inthiswork:437255",
+   "source": "인디스워크",
+   "title": "Kongsberg Maritime｜Project Engineer",
+   "company": "Kongsberg Maritime",
+   "url": "https://inthiswork.com/archives/437255",
+   "deadline": "",
+   "posted": "2026-12-28",
+   "tags": [
+    "외국계",
+    "전기전자"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "inthiswork:437253",
+   "source": "인디스워크",
+   "title": "Kongsberg Maritime｜Engineer – Supplier Technical & Test Support",
+   "company": "Kongsberg Maritime",
+   "url": "https://inthiswork.com/archives/437253",
+   "deadline": "",
+   "posted": "2026-12-28",
+   "tags": [
+    "기계",
+    "화학재료",
+    "외국계",
+    "채용시마감"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "inthiswork:437249",
+   "source": "인디스워크",
+   "title": "하이록코리아(주) 신입 채용",
+   "company": "",
+   "url": "https://inthiswork.com/archives/437249",
+   "deadline": "",
+   "posted": "2026-12-28",
+   "tags": [],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "inthiswork:437245",
+   "source": "인디스워크",
+   "title": "덕성여자대학교｜2027학년도 상반기 신입 정규직원 채용",
+   "company": "덕성여자대학교",
+   "url": "https://inthiswork.com/archives/437245",
+   "deadline": "",
+   "posted": "2026-12-28",
+   "tags": [
+    "공채",
+    "사무지원행정",
+    "환경안전",
+    "재무회계"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "inthiswork:437241",
+   "source": "인디스워크",
+   "title": "현대자동차｜[아르바이트] 채용지원(남양)",
+   "company": "현대자동차",
+   "url": "https://inthiswork.com/archives/437241",
+   "deadline": "",
+   "posted": "2026-12-28",
+   "tags": [
+    "대기업",
+    "HR인사"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "inthiswork:437236",
+   "source": "인디스워크",
+   "title": "국방기술진흥연구소｜2026년 하반기 채용형인턴 모집",
+   "company": "국방기술진흥연구소",
+   "url": "https://inthiswork.com/archives/437236",
+   "deadline": "",
+   "posted": "2026-12-28",
+   "tags": [
+    "대기업",
+    "반도체",
+    "공채",
+    "IT개발",
+    "해외사업",
+    "화학재료",
+    "환경안전",
+    "전기전자"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "inthiswork:437233",
+   "source": "인디스워크",
+   "title": "삼성증권｜삼성증권 조사분석 지원 단기계약직 채용",
+   "company": "삼성증권",
+   "url": "https://inthiswork.com/archives/437233",
+   "deadline": "",
+   "posted": "2026-12-28",
+   "tags": [
+    "대기업",
+    "리서치컨설팅",
+    "금융투자"
+   ],
+   "categories": [
+    "금융권",
+    "전략기획"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "inthiswork:437229",
+   "source": "인디스워크",
+   "title": "법무법인 세종｜[직원] 전산개발팀 개발자 채용",
+   "company": "법무법인 세종",
+   "url": "https://inthiswork.com/archives/437229",
+   "deadline": "",
+   "posted": "2026-12-28",
+   "tags": [
+    "IT개발"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "inthiswork:437227",
+   "source": "인디스워크",
+   "title": "에이피알｜[품질] 중국 현지 품질관리 채용연계형 인턴사원 모집",
+   "company": "에이피알",
+   "url": "https://inthiswork.com/archives/437227",
+   "deadline": "",
+   "posted": "2026-12-28",
+   "tags": [
+    "해외사업",
+    "채용시마감"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "inthiswork:437198",
+   "source": "인디스워크",
+   "title": "뷰티셀렉션｜[바이오던스] 글로벌 물류 포워딩 담당자 (1년 계약직)",
+   "company": "뷰티셀렉션",
+   "url": "https://inthiswork.com/archives/437198",
+   "deadline": "",
+   "posted": "2026-12-28",
+   "tags": [
+    "물류무역구매",
+    "스타트업",
+    "채용시마감"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "inthiswork:437196",
+   "source": "인디스워크",
+   "title": "토스인슈어런스｜Sales Training Supporter",
+   "company": "토스인슈어런스",
+   "url": "https://inthiswork.com/archives/437196",
+   "deadline": "",
+   "posted": "2026-12-28",
+   "tags": [
+    "스타트업",
+    "영업",
+    "채용시마감"
+   ],
+   "categories": [
+    "금융권"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "inthiswork:437194",
+   "source": "인디스워크",
+   "title": "교원그룹｜물류영업 직무 모집 (신입)",
+   "company": "교원그룹",
+   "url": "https://inthiswork.com/archives/437194",
+   "deadline": "",
+   "posted": "2026-12-28",
+   "tags": [
+    "대기업",
+    "물류무역구매",
+    "영업"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "inthiswork:437192",
+   "source": "인디스워크",
+   "title": "SOOP｜사옥 운영/지원 및 총무 보조",
+   "company": "SOOP",
+   "url": "https://inthiswork.com/archives/437192",
+   "deadline": "",
+   "posted": "2026-12-28",
+   "tags": [
+    "사무지원행정",
+    "채용시마감"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "inthiswork:437190",
+   "source": "인디스워크",
+   "title": "네이버웹툰｜퍼포먼스 마케팅 크리에이티브 (체험형 인턴)",
+   "company": "네이버웹툰",
+   "url": "https://inthiswork.com/archives/437190",
+   "deadline": "",
+   "posted": "2026-12-28",
+   "tags": [
+    "대기업",
+    "마케팅홍보"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "inthiswork:437187",
+   "source": "인디스워크",
+   "title": "Siemens｜Solution Partner Sales for Building Automation – 신입채용",
+   "company": "Siemens",
+   "url": "https://inthiswork.com/archives/437187",
+   "deadline": "",
+   "posted": "2026-12-28",
+   "tags": [
+    "기계",
+    "영업",
+    "외국계",
+    "전기전자",
+    "채용시마감"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "inthiswork:437185",
+   "source": "인디스워크",
+   "title": "데일리앤코｜[티타드, 핑거수트] 일본 온라인 AMD 채용 (신입/경력)",
+   "company": "데일리앤코",
+   "url": "https://inthiswork.com/archives/437185",
+   "deadline": "",
+   "posted": "2026-12-28",
+   "tags": [
+    "스타트업",
+    "해외사업",
+    "MD커머스"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "inthiswork:437183",
+   "source": "인디스워크",
+   "title": "삼양바이오팜｜CQC 분석개발팀 분석지원 계약직 채용(판교)",
+   "company": "삼양바이오팜",
+   "url": "https://inthiswork.com/archives/437183",
+   "deadline": "",
+   "posted": "2026-12-28",
+   "tags": [
+    "대기업",
+    "제약바이오",
+    "채용시마감"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "inthiswork:437178",
+   "source": "인디스워크",
+   "title": "비티젠｜2027년 1월 수시채용",
+   "company": "비티젠",
+   "url": "https://inthiswork.com/archives/437178",
+   "deadline": "",
+   "posted": "2026-12-28",
+   "tags": [
+    "대기업",
+    "공채",
+    "기계",
+    "화학재료",
+    "전기전자",
+    "제약바이오"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "inthiswork:437175",
+   "source": "인디스워크",
+   "title": "에스티팜｜01월 각 부문 수시채용 (2027)",
+   "company": "에스티팜",
+   "url": "https://inthiswork.com/archives/437175",
+   "deadline": "",
+   "posted": "2026-12-28",
+   "tags": [
+    "대기업",
+    "공채",
+    "사무지원행정",
+    "화학재료",
+    "환경안전",
+    "재무회계",
+    "제약바이오"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "inthiswork:437173",
+   "source": "인디스워크",
+   "title": "달바글로벌｜[d’Alba Global] Brand Operations Manager",
+   "company": "달바글로벌",
+   "url": "https://inthiswork.com/archives/437173",
+   "deadline": "",
+   "posted": "2026-12-28",
+   "tags": [
+    "마케팅홍보",
+    "스타트업",
+    "채용시마감"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "inthiswork:437171",
+   "source": "인디스워크",
+   "title": "달바글로벌｜[d’Alba Global] LATAM – Brand Marketing Manager (Intern)",
+   "company": "달바글로벌",
+   "url": "https://inthiswork.com/archives/437171",
+   "deadline": "",
+   "posted": "2026-12-28",
+   "tags": [
+    "마케팅홍보",
+    "스타트업",
+    "해외사업",
+    "채용시마감"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "inthiswork:437169",
+   "source": "인디스워크",
+   "title": "패스트파이브｜B2B 필드세일즈 매니저 (신사업) (경력 무관)",
+   "company": "패스트파이브",
+   "url": "https://inthiswork.com/archives/437169",
+   "deadline": "",
+   "posted": "2026-12-28",
+   "tags": [
+    "스타트업",
+    "영업",
+    "채용시마감"
+   ],
+   "categories": [
+    "전략기획"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "inthiswork:437165",
+   "source": "인디스워크",
+   "title": "엘앤에프｜재경부문(재무회계) 신입사원 채용",
+   "company": "엘앤에프",
+   "url": "https://inthiswork.com/archives/437165",
+   "deadline": "",
+   "posted": "2026-12-28",
+   "tags": [
+    "재무회계"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "inthiswork:437161",
+   "source": "인디스워크",
+   "title": "엘앤에프｜연구기획실(IP팀) 신입사원 채용",
+   "company": "엘앤에프",
+   "url": "https://inthiswork.com/archives/437161",
+   "deadline": "",
+   "posted": "2026-12-28",
+   "tags": [
+    "화학재료"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "inthiswork:437157",
+   "source": "인디스워크",
+   "title": "한국콜마｜26년 12월 색채 연구 지원 단기계약직 수시채용",
+   "company": "한국콜마",
+   "url": "https://inthiswork.com/archives/437157",
+   "deadline": "",
+   "posted": "2026-12-28",
+   "tags": [
+    "제약바이오"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "inthiswork:437153",
+   "source": "인디스워크",
+   "title": "한국콜마｜26년 12월 영업지원 단기계약직 수시채용",
+   "company": "한국콜마",
+   "url": "https://inthiswork.com/archives/437153",
+   "deadline": "",
+   "posted": "2026-12-28",
+   "tags": [
+    "영업"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "inthiswork:437149",
+   "source": "인디스워크",
+   "title": "서연그룹｜2026년 하반기(12월) 부문별 채용 연계형 인턴사원 수시채용",
+   "company": "서연그룹",
+   "url": "https://inthiswork.com/archives/437149",
+   "deadline": "",
+   "posted": "2026-12-28",
+   "tags": [
+    "디자인",
+    "공채",
+    "기계",
+    "HR인사",
+    "전기전자"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "inthiswork:437145",
+   "source": "인디스워크",
+   "title": "수협은행｜신입행원 채용",
+   "company": "수협은행",
+   "url": "https://inthiswork.com/archives/437145",
+   "deadline": "",
+   "posted": "2026-12-28",
+   "tags": [
+    "대기업",
+    "공채",
+    "금융투자",
+    "IT개발"
+   ],
+   "categories": [
+    "금융권"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "inthiswork:437138",
+   "source": "인디스워크",
+   "title": "피에스케이｜12월 PEE 채용 전환형 인턴 모집",
+   "company": "피에스케이",
+   "url": "https://inthiswork.com/archives/437138",
+   "deadline": "",
+   "posted": "2026-12-28",
+   "tags": [
+    "반도체",
+    "기계",
+    "전기전자",
+    "채용시마감"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "linkareer:374398",
+   "source": "링커리어",
+   "title": "[한국고용노동교육원] 2027년도 1차 계약직(일반, 체험형 청년인턴) 채용공고",
+   "company": "한국고용노동교육원",
+   "url": "https://linkareer.com/activity/374398",
+   "deadline": "2027-01-12",
+   "posted": "",
+   "tags": [
+    "PR/홍보",
+    "교육기획/교재개발"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "linkareer:374392",
+   "source": "링커리어",
+   "title": "[EY한영] 감사부문 ESG 경영 컨설턴트 인턴",
+   "company": "EY한영",
+   "url": "https://linkareer.com/activity/374392",
+   "deadline": "2027-01-05",
+   "posted": "",
+   "tags": [
+    "경영기획/전략"
+   ],
+   "categories": [
+    "전략기획"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "linkareer:374383",
+   "source": "링커리어",
+   "title": "[EY한영] 감사부문 AI 솔루션 개발 및 IT 보안 인턴",
+   "company": "EY한영",
+   "url": "https://linkareer.com/activity/374383",
+   "deadline": "2027-01-05",
+   "posted": "",
+   "tags": [
+    "DevOps/클라우드/보안"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "linkareer:374381",
+   "source": "링커리어",
+   "title": "[카카오게임즈] [체험형 인턴] 도깨비의 세계 마케팅 인턴 채용",
+   "company": "카카오게임즈",
+   "url": "https://linkareer.com/activity/374381",
+   "deadline": "2027-01-08",
+   "posted": "",
+   "tags": [
+    "마케팅기획/전략"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "linkareer:374379",
+   "source": "링커리어",
+   "title": "[주택관리공단] 인천지사 채용형 인턴 채용 공고(긴급)",
+   "company": "주택관리공단",
+   "url": "https://linkareer.com/activity/374379",
+   "deadline": "2027-01-05",
+   "posted": "",
+   "tags": [
+    "전기/소방/설비"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "linkareer:374374",
+   "source": "링커리어",
+   "title": "[카카오] 카카오쇼핑라이브 인플루언서 운영/정산_어시스턴트",
+   "company": "카카오",
+   "url": "https://linkareer.com/activity/374374",
+   "deadline": "2027-03-29",
+   "posted": "",
+   "tags": [
+    "마케팅기획/전략"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "linkareer:374364",
+   "source": "링커리어",
+   "title": "Software Engineer, Data (인턴) - 데이터 가치화",
+   "company": "주식회사 당근마켓",
+   "url": "https://linkareer.com/activity/374364",
+   "deadline": "2027-01-10",
+   "posted": "",
+   "tags": [
+    "데이터분석"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "linkareer:374358",
+   "source": "링커리어",
+   "title": "[미국인턴/캘리포니아] MDH International Inc. (TOBICA) Import & Export Operations 인턴 채용 (점심 제공)",
+   "company": "MDH International Inc. (DBA TOBICA)",
+   "url": "https://linkareer.com/activity/374358",
+   "deadline": "2027-03-29",
+   "posted": "",
+   "tags": [
+    "무역사무/수출입/통관"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "linkareer:374356",
+   "source": "링커리어",
+   "title": "[미국인턴/캘리포니아] BCD FOOD, INC. Line Coordinator & Team Lead 인턴 채용",
+   "company": "BCD FOOD, INC. (BCD Tofu House)",
+   "url": "https://linkareer.com/activity/374356",
+   "deadline": "2027-03-29",
+   "posted": "",
+   "tags": [
+    "생산/공정관리"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "linkareer:374348",
+   "source": "링커리어",
+   "title": "[무신사] 기준 디자인 보조 어시스턴트 (아르바이트)",
+   "company": "주식회사 무신사",
+   "url": "https://linkareer.com/activity/374348",
+   "deadline": "2027-03-29",
+   "posted": "",
+   "tags": [
+    "패션/의류디자인"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "linkareer:374337",
+   "source": "링커리어",
+   "title": "[상품기획] 글로벌 상품 운영 PM (Product Operations Manager) 채용연계형 인턴사원 모집",
+   "company": "주식회사 에이피알",
+   "url": "https://linkareer.com/activity/374337",
+   "deadline": "2027-03-29",
+   "posted": "",
+   "tags": [
+    "MD/상품기획"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "linkareer:374336",
+   "source": "링커리어",
+   "title": "[하나자산운용] 펀드오퍼레이션(운용지원) 채용 (인턴, 육아휴직 대체)",
+   "company": "하나자산운용",
+   "url": "https://linkareer.com/activity/374336",
+   "deadline": "2027-01-10",
+   "posted": "",
+   "tags": [
+    "자산운용/펀드"
+   ],
+   "categories": [
+    "금융권"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "linkareer:374333",
+   "source": "링커리어",
+   "title": "[매드업] 퍼포먼스 마케터(AE) - 전환형 인턴 채용",
+   "company": "주식회사 매드업",
+   "url": "https://linkareer.com/activity/374333",
+   "deadline": "2027-01-15",
+   "posted": "",
+   "tags": [
+    "디지털/퍼포먼스마케팅",
+    "SNS/콘텐츠마케팅",
+    "광고기획/AE"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "linkareer:374313",
+   "source": "링커리어",
+   "title": "[품질] 중국 현지 품질관리 채용연계형 인턴사원 모집",
+   "company": "주식회사 에이피알",
+   "url": "https://linkareer.com/activity/374313",
+   "deadline": "2027-03-29",
+   "posted": "",
+   "tags": [
+    "품질관리(QC/QA)"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "linkareer:374307",
+   "source": "링커리어",
+   "title": "[영업] 해외 B2B 영업지원 채용연계형 인턴사원 모집",
+   "company": "주식회사 에이피알",
+   "url": "https://linkareer.com/activity/374307",
+   "deadline": "2027-03-29",
+   "posted": "",
+   "tags": [
+    "B2B영업"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "linkareer:374280",
+   "source": "링커리어",
+   "title": "[폭스바겐그룹코리아] 2027 H1 INTERNSHIP PROGRAM",
+   "company": "폭스바겐그룹코리아",
+   "url": "https://linkareer.com/activity/374280",
+   "deadline": "2027-01-06",
+   "posted": "",
+   "tags": [
+    "재무/회계/세무"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "linkareer:374275",
+   "source": "링커리어",
+   "title": "오피스 세일즈 담당자 (채용연계형 인턴)",
+   "company": "패스트파이브",
+   "url": "https://linkareer.com/activity/374275",
+   "deadline": "2027-03-29",
+   "posted": "",
+   "tags": [
+    "B2B영업",
+    "영업관리/기획"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "linkareer:374261",
+   "source": "링커리어",
+   "title": "[마케팅본부] 성분에디터 브랜드 마케팅 인턴 (채용연계형)",
+   "company": "올리브인터내셔널",
+   "url": "https://linkareer.com/activity/374261",
+   "deadline": "2027-03-29",
+   "posted": "",
+   "tags": [
+    "브랜드마케팅"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "linkareer:374248",
+   "source": "링커리어",
+   "title": "[디지털로그] SNS 콘텐츠 마케팅 인턴 모집 (6개월 / 채용 시 마감)",
+   "company": "디지털로그테크놀로지스",
+   "url": "https://linkareer.com/activity/374248",
+   "deadline": "2027-01-29",
+   "posted": "",
+   "tags": [
+    "SNS/콘텐츠마케팅"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "linkareer:374237",
+   "source": "링커리어",
+   "title": "[채널코퍼레이션] Recruiting Coordinator",
+   "company": "채널코퍼레이션",
+   "url": "https://linkareer.com/activity/374237",
+   "deadline": "2027-03-29",
+   "posted": "",
+   "tags": [
+    "인사/채용/노무"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "linkareer:374234",
+   "source": "링커리어",
+   "title": "[에프앤코] [신입 채용] 올리브영 AMD",
+   "company": "에프앤코",
+   "url": "https://linkareer.com/activity/374234",
+   "deadline": "2027-01-10",
+   "posted": "",
+   "tags": [],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "linkareer:374228",
+   "source": "링커리어",
+   "title": "[기어세컨드] 크리에이티브 마케터 (전환형 인턴)",
+   "company": "기어세컨드",
+   "url": "https://linkareer.com/activity/374228",
+   "deadline": "2027-03-29",
+   "posted": "",
+   "tags": [],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "linkareer:374219",
+   "source": "링커리어",
+   "title": "[NHN waplat] 와플랫 사업기획 인턴 (체험형)",
+   "company": "NHN",
+   "url": "https://linkareer.com/activity/374219",
+   "deadline": "2027-01-08",
+   "posted": "",
+   "tags": [
+    "사업기획/신규사업"
+   ],
+   "categories": [
+    "전략기획"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "linkareer:374213",
+   "source": "링커리어",
+   "title": "[하루7H근무/중식제공/남산] 신세계인터내셔날 딥티크 이커머스 AMD 채용",
+   "company": "주식회사유니에스",
+   "url": "https://linkareer.com/activity/374213",
+   "deadline": "2027-01-04",
+   "posted": "",
+   "tags": [
+    "MD/상품기획"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "linkareer:374103",
+   "source": "링커리어",
+   "title": "뷰티 마케팅 인턴 (일본어 가능자)",
+   "company": "(주)제로슬래쉬",
+   "url": "https://linkareer.com/activity/374103",
+   "deadline": "2027-03-29",
+   "posted": "",
+   "tags": [
+    "마케팅기획/전략",
+    "브랜드마케팅",
+    "SNS/콘텐츠마케팅"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "jobkorea:50609407",
+   "source": "잡코리아",
+   "title": "[부천/화성] 사무직/자재관리/배송/총무/실사출력 담당자 모집",
+   "company": "㈜오케이애드닉",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50609407",
+   "deadline": "2027-01-29",
+   "posted": "",
+   "tags": [
+    "회사내규에 따름",
+    "문서작성, 통계·분석, 자료조사, 문서관리, 문서작성, 전산입력, 서무, 행정, 문서관리, 비품관리, 자산관리, 서무, 행정, 문서관리, 문서작"
+   ],
+   "categories": [
+    "금융권"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "jobkorea:50606653",
+   "source": "잡코리아",
+   "title": "[신입/경력] 서울 영업본부 Store Manager",
+   "company": "㈜온누리에이치엔씨",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50606653",
+   "deadline": "2027-01-04",
+   "posted": "",
+   "tags": [
+    "회사내규에 따름",
+    "가맹점관리, 거래선개발관리, 거래처관리, 고객관리, 대리점관리, 고객응대, 매출관리, 판매관리, 판매영업, 고객안내, 약무보조, 의약사무"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "jobkorea:50606148",
+   "source": "잡코리아",
+   "title": "[직영] 아모르나폴리 [ 용산아이파크몰점 ] 바리스타 모집",
+   "company": "㈜도레도레",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50606148",
+   "deadline": "상시",
+   "posted": "",
+   "tags": [
+    "회사내규에 따름",
+    ""
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "jobkorea:50613872",
+   "source": "잡코리아",
+   "title": "영상 콘텐츠 신입 PD 채용",
+   "company": "㈜한솔컴즈",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50613872",
+   "deadline": "2027-01-10",
+   "posted": "",
+   "tags": [
+    "회사내규에 따름",
+    "영상제작, 영상제작"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "jobkorea:50613707",
+   "source": "잡코리아",
+   "title": "[로와이드 여의도점] 바리스타 신입&경력 모집",
+   "company": "㈜로와이드",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50613707",
+   "deadline": "상시",
+   "posted": "",
+   "tags": [
+    "주2회휴무, 주단위 스케줄링근무",
+    "메뉴개발, 베이커리, 제빵사, 파티쉐, 메뉴개발, 베이커리, 호텔, 메뉴개발, 베이커리, 양식, 호텔, 양식, 호텔, 메뉴개발, 바텐더, 소믈리"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "jobkorea:50613572",
+   "source": "잡코리아",
+   "title": "[CJ텔레닉스] CJ디허스코리아 군산공장 계근직원 모집",
+   "company": "CJ TELENIX",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50613572",
+   "deadline": "2027-01-14",
+   "posted": "",
+   "tags": [
+    "주간 5일",
+    "보안, 경비"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "jobkorea:50613200",
+   "source": "잡코리아",
+   "title": "천사무료급식소 종로점 급식팀 채용",
+   "company": "㈔한국나눔연맹",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50613200",
+   "deadline": "2027-01-08",
+   "posted": "",
+   "tags": [
+    "회사내규에 따름",
+    "자재구매, 재고관리, 양식, 일식, 중식, 한식, 단체급식, 양식, 일식, 중식, 한식, 단체급식, 양식, 일식, 중식, 한식, 양식, 일식, "
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "jobkorea:50613031",
+   "source": "잡코리아",
+   "title": "MH메디케어그룹 일반 사무직 및 회계 보조 채용",
+   "company": "㈜미향약품",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50613031",
+   "deadline": "2027-01-29",
+   "posted": "",
+   "tags": [
+    "주5일근무",
+    "부가세신고, 전산입력, ERP운용, 통계·분석, 사이트관리, 4대보험, 급여관리, 더존, 계산서발행, 자료조사, 문서작성, 문서관리, 문서작성,"
+   ],
+   "categories": [
+    "금융권"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "jobkorea:50612592",
+   "source": "잡코리아",
+   "title": "[국내 최대 종이컵 및 종이용기를 제조 판매업체] 물류관리 담당채용",
+   "company": "㈜지우",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50612592",
+   "deadline": "2027-01-29",
+   "posted": "",
+   "tags": [
+    "250만원 이상(월)",
+    "전산입력, 창고관리, 문서관리, 물류센터, 납품, 상품입출고, 재고관리, 문서작성, 생활용품"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "jobkorea:50612267",
+   "source": "잡코리아",
+   "title": "[미래전기공사] 2027년 테크니션 모집",
+   "company": "미래전기공사",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50612267",
+   "deadline": "상시",
+   "posted": "",
+   "tags": [
+    "230만원 이상(월)",
+    "전기배선, 전기설비, 전기점검"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "jobkorea:50610488",
+   "source": "잡코리아",
+   "title": "㈜가온파트너스 영업지원 매니저 채용",
+   "company": "㈜가온파트너스",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50610488",
+   "deadline": "2027-01-31",
+   "posted": "",
+   "tags": [
+    "회사내규에 따름",
+    "납품영업, 상조영업, 렌탈영업, 부동산영업, 유통영업, 가맹점관리, 거래처관리, 고객관리, 대리점관리, 매출관리, 영업기획, 데이터분석, 영업전"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "jobkorea:50611862",
+   "source": "잡코리아",
+   "title": "[삼성역/주5일/간호조무사] 연봉 4100- 경력자우대 오운클리닉 삼성점",
+   "company": "오운의원삼성점",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50611862",
+   "deadline": "2027-01-29",
+   "posted": "",
+   "tags": [
+    "4,100~4,500만원",
+    "피부과, 진료보조"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "jobkorea:50611867",
+   "source": "잡코리아",
+   "title": "[이천] 토목기사 신입/경력 - 토목학과 전공자",
+   "company": "세종이엔씨",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50611867",
+   "deadline": "2027-01-31",
+   "posted": "",
+   "tags": [
+    "주5일근무",
+    "공항, 도로, 설계, 토목구조, 토목설계, 가설설계, 교량설계, 측량, 토목, 토목감리, 토목"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "jobkorea:50611568",
+   "source": "잡코리아",
+   "title": "[브로밍] 온라인 중계 /vmix /PD /감독 /스텝 신입및 경력 모집합니다.",
+   "company": "㈜브로밍",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50611568",
+   "deadline": "상시",
+   "posted": "",
+   "tags": [
+    "주5일근무",
+    "방송제작, 촬영보조, 방송기획, VJ, 방송제작, 영상제작, 방송제작, 음향"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "jobkorea:50611255",
+   "source": "잡코리아",
+   "title": "2027년 AP시스템 공정기술팀 채용",
+   "company": "AP시스템㈜",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50611255",
+   "deadline": "2027-01-08",
+   "posted": "",
+   "tags": [
+    "주5일근무",
+    "열처리"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "jobkorea:50610949",
+   "source": "잡코리아",
+   "title": "[앞산주택] 양식 홀 / 주방 직원 신입,경력 채용",
+   "company": "앞산주택",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50610949",
+   "deadline": "2027-01-29",
+   "posted": "",
+   "tags": [
+    "주 5일 근무",
+    "메뉴개발, 양식, 중식, 한식, 호텔, 메뉴개발, 양식, 일식, 중식, 한식, 메뉴개발, 양식, 호텔, 메뉴개발, 양식, 호텔, 서빙, 카운터,"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "jobkorea:50610951",
+   "source": "잡코리아",
+   "title": "한진화학(주) 품질보증부 신입 경력 모집",
+   "company": "한진화학㈜",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50610951",
+   "deadline": "2027-01-29",
+   "posted": "",
+   "tags": [
+    "회사내규에 따름",
+    "품질보증"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "jobkorea:50610917",
+   "source": "잡코리아",
+   "title": "국제 기업특송물류 관리 신입사원 채용(본사)",
+   "company": "㈜일신항공해운",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50610917",
+   "deadline": "2027-01-29",
+   "posted": "",
+   "tags": [
+    "주5일근무",
+    "납품, 물류센터, 재고관리, 창고관리, 가맹점관리, 거래선개발관리, 거래처관리, 고객관리, 대리점관리, 게시판관리, 고객지원, 접수·예약, 배송"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "jobkorea:50610878",
+   "source": "잡코리아",
+   "title": "퀵서비스 상황실 접수 및 배차 직원 모집",
+   "company": "㈜일신항공해운",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50610878",
+   "deadline": "상시",
+   "posted": "",
+   "tags": [
+    "회사내규에 따름",
+    "고객지원, 접수·예약, 단순안내, 배송상담, 전화상담, 해피콜, 회원관리, 전화상담, 텔레마케팅, 콜통계분석, 고객문의분석, 고객경험관리, 통화"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "jobkorea:50610909",
+   "source": "잡코리아",
+   "title": "반도체장비 생산/제조/품질/CS 사원채용",
+   "company": "㈜코리아인스트루먼트",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50610909",
+   "deadline": "2027-01-31",
+   "posted": "",
+   "tags": [
+    "회사내규에 따름",
+    "출하검사, ProbeCard 생산, 조립, 회로, 기계조작, 생산관리, 품질보증, 품질보증"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "jobkorea:50610547",
+   "source": "잡코리아",
+   "title": "[주4일] 간호사/간호조무사(자격증소지자) 주5일제급연봉, 월요일 고정휴무",
+   "company": "다나성형외과의원",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50610547",
+   "deadline": "상시",
+   "posted": "",
+   "tags": [
+    "회사내규에 따름",
+    "고객응대, 고객안내, 수술실간호사, 수술실보조, 진료보조"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "jobkorea:50610540",
+   "source": "잡코리아",
+   "title": "[영업팀, 경리부] 신입 및 경력 모집",
+   "company": "㈜해성인터내셔날",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50610540",
+   "deadline": "2027-01-05",
+   "posted": "",
+   "tags": [
+    "정규직",
+    "문서작성, 통계·분석, 자료조사, 비품관리, 자산관리, 결산, 급여관리, 더존, 부가세신고, 전표입력, 국내영업, 거래선개발관리, 거래처관리, "
+   ],
+   "categories": [
+    "금융권"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "jobkorea:50609910",
+   "source": "잡코리아",
+   "title": "[단기계약직][미스트바운드]해외 유명IP기반의 신규프로젝트 시스템 기획자",
+   "company": "NC",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50609910",
+   "deadline": "2027-02-26",
+   "posted": "",
+   "tags": [
+    "계약직",
+    "경영기획, 사업기획, 데이터분석, 브랜드기획, 신사업기획, 게임기획, 서비스기획, 데이터분석, 콘텐츠기획, PM, PL, PO"
+   ],
+   "categories": [
+    "전략기획"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "jobkorea:50610492",
+   "source": "잡코리아",
+   "title": "[광성주류] 배송 정규직 직원 모집",
+   "company": "(유)광성주류",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50610492",
+   "deadline": "상시",
+   "posted": "",
+   "tags": [
+    "회사내규에 따름",
+    "물류센터, 납품, 배송기사, 납품기사, 운송보조"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "jobkorea:50609939",
+   "source": "잡코리아",
+   "title": "관리부-회계팀/수행기사/생산부-전기팀/생산부-제관팀/생산부-가공팀",
+   "company": "우영산업㈜",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50609939",
+   "deadline": "2027-01-12",
+   "posted": "",
+   "tags": [
+    "4,000~6,000만원",
+    "관리회계, 부가세신고, 수행기사, ERP운용, 기계, 밀링, 부가세신고, 연마, 세무신고, 재무회계, 절단, 연삭, 기계조작, 기업회계, 승용기"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "jobkorea:50609371",
+   "source": "잡코리아",
+   "title": "[해상수입부/포워딩]신입, 경력직 사원모집 수출입무역사무/유통/물류",
+   "company": "유로코 로지스㈜",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50609371",
+   "deadline": "2027-01-29",
+   "posted": "",
+   "tags": [
+    "회사내규에 따름",
+    "상품입출고, 전산입력, 창고관리, 통계·분석, 수출입계약, 행정, 해상무역, 문서작성, 재고관리, 문서관리, 문서작성, 물류센터, 해외마케팅, "
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "jobkorea:50609378",
+   "source": "잡코리아",
+   "title": "자재관리 직원 채용",
+   "company": "㈜지비조아",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50609378",
+   "deadline": "2027-01-29",
+   "posted": "",
+   "tags": [
+    "회사내규에 따름",
+    "난방설비, 단원구, 보일러, 안산시, 납품, 물류센터, 재고관리, 창고관리, 외자구매, 자재구매, 구매계약, 상품입출고, 외자구매, 자재구매, "
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "jobkorea:50609388",
+   "source": "잡코리아",
+   "title": "화성 르못 베이커리 바리스타 파트타임 채용",
+   "company": "㈜홍대인테리어기획",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50609388",
+   "deadline": "2027-01-29",
+   "posted": "",
+   "tags": [
+    "12,000원(시)",
+    "카페, 커피숍, 양식, 일식, 중식, 한식, 양식, 일식, 중식, 한식, 메뉴개발, 베이커리, 양식, 일식, 중식, 한식, 메뉴개발, 서빙, 베"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "jobkorea:50604993",
+   "source": "잡코리아",
+   "title": "[서초구 종합병원] 기쁨병원 각 부문 신입 및 경력 채용",
+   "company": "기쁨병원",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50604993",
+   "deadline": "상시",
+   "posted": "",
+   "tags": [
+    "회사내규에 따름",
+    "러시아어, 리눅스, 약국, C#, 내시경, 러시아, 서버개발자, 주사, 주사실, 브랜드기획, 신사업기획, 연구기획, 전략기획, UI·UX기획, "
+   ],
+   "categories": [
+    "전략기획"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "jobkorea:50609241",
+   "source": "잡코리아",
+   "title": "[월급/평일근무] 생산라인 단순포장 및 창고물류 관리 사원 모집",
+   "company": "이유에프앤씨",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50609241",
+   "deadline": "상시",
+   "posted": "",
+   "tags": [
+    "주5일근무",
+    "재고관리, 창고관리, 기계조작, 생산관리, HACCP, 검증, 품질보증, HACCP"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "jobkorea:50609191",
+   "source": "잡코리아",
+   "title": "(주)세스코 홈케어대구경북 홈케어프로 (울산시,울주군)",
+   "company": "㈜세스코",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50609191",
+   "deadline": "2027-01-31",
+   "posted": "",
+   "tags": [
+    "회사내규에 따름",
+    "고객지원, 기술지원, 설치, 유지보수, 해충방제"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "jobkorea:50604928",
+   "source": "잡코리아",
+   "title": "디에스피앤비㈜ 2026년 수시 채용",
+   "company": "디에스피앤비㈜",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50604928",
+   "deadline": "2027-01-04",
+   "posted": "",
+   "tags": [
+    "정규직",
+    "상품입출고, 창고관리, 재고관리, 물류센터, 재고관리, 지게차운전"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "saramin:55953607",
+   "source": "사람인",
+   "title": "[리덴스] 인플루언서 마케터(전환형 인턴)",
+   "company": "(주)에프앤엘코퍼레이션",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55953607",
+   "deadline": "2027-01-15",
+   "posted": "",
+   "tags": [
+    "인플루언서마케팅",
+    "시장조사",
+    "실적관리",
+    "트렌드분석",
+    "마케팅"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "saramin:55953510",
+   "source": "사람인",
+   "title": "[챌린저스] Account Manager·광고 운영 인턴 (3개월 전환형)",
+   "company": "(주)화이트큐브",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55953510",
+   "deadline": "2027-01-15",
+   "posted": "",
+   "tags": [
+    "마케팅기획",
+    "마케팅전략",
+    "광고마케팅",
+    "AM(어카운트매니저)",
+    "마케팅"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "saramin:55953377",
+   "source": "사람인",
+   "title": "Business Support Intern",
+   "company": "(주)렛서",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55953377",
+   "deadline": "2027-01-15",
+   "posted": "",
+   "tags": [
+    "사무직",
+    "총무",
+    "문서작성",
+    "사무행정",
+    "서류관리"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "saramin:55952171",
+   "source": "사람인",
+   "title": "채용형 인턴(기술직)채용공고_긴급(화천권)",
+   "company": "주택관리공단(주) 강원지사",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55952171",
+   "deadline": "2027-01-06",
+   "posted": "",
+   "tags": [
+    "설비보수",
+    "시설관리",
+    "하자보수",
+    "하자진단"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "saramin:55952151",
+   "source": "사람인",
+   "title": "채용형 인턴(기술직)채용공고_긴급(춘천권)",
+   "company": "주택관리공단(주) 강원지사",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55952151",
+   "deadline": "2027-01-06",
+   "posted": "",
+   "tags": [
+    "설비보수",
+    "시설관리",
+    "하자보수",
+    "하자진단"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "saramin:55950926",
+   "source": "사람인",
+   "title": "채용형 인턴(기술직)채용공고_긴급(태백권)",
+   "company": "주택관리공단(주) 강원지사",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55950926",
+   "deadline": "2027-01-06",
+   "posted": "",
+   "tags": [
+    "설비보수",
+    "시설관리",
+    "하자보수",
+    "하자진단"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "saramin:55950851",
+   "source": "사람인",
+   "title": "채용형 인턴(기술직)채용공고_긴급(고성권)",
+   "company": "주택관리공단(주) 강원지사",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55950851",
+   "deadline": "2027-01-06",
+   "posted": "",
+   "tags": [
+    "안전관리자",
+    "설비보수",
+    "시설관리",
+    "하자보수",
+    "하자진단"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "saramin:55950554",
+   "source": "사람인",
+   "title": "프렌즈리테일 리테일스튜디오(인테리어)_어시스턴트",
+   "company": "(주)카카오",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55950554",
+   "deadline": "2027-01-15",
+   "posted": "",
+   "tags": [
+    "AI(인공지능)",
+    "3D디자인",
+    "CAD",
+    "자료조사",
+    "자재관리"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "saramin:55950425",
+   "source": "사람인",
+   "title": "카카오쇼핑라이브 운영_어시스턴트",
+   "company": "(주)카카오",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55950425",
+   "deadline": "2027-01-15",
+   "posted": "",
+   "tags": [
+    "쇼핑몰관리",
+    "소셜커머스",
+    "쇼핑몰",
+    "이커머스",
+    "프로모션기획"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "saramin:55950389",
+   "source": "사람인",
+   "title": "2027년도 상반기 체험형 인턴 채용",
+   "company": "한국주택금융공사",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55950389",
+   "deadline": "2027-01-08",
+   "posted": "",
+   "tags": [
+    "정보보안",
+    "정보통신",
+    "AI(인공지능)",
+    "사무직",
+    "총무"
+   ],
+   "categories": [
+    "금융권"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "saramin:55950192",
+   "source": "사람인",
+   "title": "[NAVER] HCI Research Scientist (인턴)",
+   "company": "네이버(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55950192",
+   "deadline": "2027-01-12",
+   "posted": "",
+   "tags": [
+    "연구원",
+    "R&D",
+    "R&D기획",
+    "AI(인공지능)",
+    "리서치"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 23:25",
+   "last_seen": "2026-12-29 23:25"
+  },
   {
    "uid": "naver23690164:3341630",
    "source": "네카페·금융권 인턴",
@@ -113,7 +2263,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-29 13:06",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver23690164:3341617",
@@ -129,7 +2279,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-29 13:06",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "linkareer:374203",
@@ -147,7 +2297,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-29 13:06",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "linkareer:374200",
@@ -163,7 +2313,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-29 13:06",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "linkareer:374193",
@@ -181,7 +2331,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-29 13:06",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "linkareer:374192",
@@ -197,7 +2347,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-29 13:06",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "linkareer:374164",
@@ -213,7 +2363,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-29 13:06",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "linkareer:374161",
@@ -231,7 +2381,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-29 13:06",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "linkareer:374158",
@@ -250,7 +2400,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-29 13:06",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "linkareer:374150",
@@ -269,7 +2419,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-29 13:06",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "linkareer:374144",
@@ -287,7 +2437,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-29 13:06",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "linkareer:374137",
@@ -305,7 +2455,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-29 13:06",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "linkareer:374119",
@@ -321,7 +2471,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-29 13:06",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "linkareer:374118",
@@ -339,7 +2489,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-29 13:06",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "linkareer:373967",
@@ -374,7 +2524,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-29 05:32",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "kofia:43716",
@@ -410,7 +2560,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-29 05:32",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "linkareer:374066",
@@ -428,7 +2578,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-29 05:32",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "linkareer:374063",
@@ -446,7 +2596,26 @@
    ],
    "intern": true,
    "first_seen": "2026-12-29 05:32",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "jobkorea:50608087",
+   "source": "잡코리아",
+   "title": "유안타증권 신탁솔루션팀 신입/경력직원 채용",
+   "company": "유안타증권㈜",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50608087",
+   "deadline": "2027-01-12",
+   "posted": "",
+   "tags": [
+    "계약직",
+    "외환관리, 입출금관리, 재무기획, 재무회계, 자금관리, 거래처관리, 고객관리, 외환관리, 입출금관리, 채권"
+   ],
+   "categories": [
+    "금융권"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-29 05:32",
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "linkareer:374059",
@@ -596,25 +2765,6 @@
    "last_seen": "2026-12-29 13:06"
   },
   {
-   "uid": "jobkorea:50608087",
-   "source": "잡코리아",
-   "title": "유안타증권 신탁솔루션팀 신입/경력직원 채용",
-   "company": "유안타증권㈜",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50608087",
-   "deadline": "2027-01-12",
-   "posted": "",
-   "tags": [
-    "계약직",
-    "재무회계, 외환관리, 자금관리, 고객관리, 거래처관리, 재무기획, 입출금관리, 외환관리, 채권, 입출금관리"
-   ],
-   "categories": [
-    "금융권"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-29 05:32",
-   "last_seen": "2026-12-29 05:32"
-  },
-  {
    "uid": "jobkorea:50608417",
    "source": "잡코리아",
    "title": "[신입] 제조기타직 정규직 및 기간제 수시채용",
@@ -728,7 +2878,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-28 18:13",
-   "last_seen": "2026-12-28 18:13"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "inthiswork:437125",
@@ -747,7 +2897,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-28 18:13",
-   "last_seen": "2026-12-28 18:13"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "inthiswork:437114",
@@ -770,7 +2920,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-28 18:13",
-   "last_seen": "2026-12-28 18:13"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "inthiswork:437112",
@@ -790,7 +2940,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-28 18:13",
-   "last_seen": "2026-12-28 18:13"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "inthiswork:437110",
@@ -811,7 +2961,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-28 18:13",
-   "last_seen": "2026-12-28 18:13"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "inthiswork:437106",
@@ -834,7 +2984,259 @@
    ],
    "intern": false,
    "first_seen": "2026-12-28 18:13",
-   "last_seen": "2026-12-28 18:13"
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "jobkorea:50590571",
+   "source": "잡코리아",
+   "title": "2027년 상반기 KOSTECH 신입/경력 공개채용",
+   "company": "코스테크㈜",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50590571",
+   "deadline": "2027-01-03",
+   "posted": "",
+   "tags": [
+    "회사내규에 따름",
+    ""
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-28 18:13",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "jobkorea:50590136",
+   "source": "잡코리아",
+   "title": "2027 [CA웨딩컨벤션] 예약부 정규직 특별채용",
+   "company": "에이엠푸드네트웍스㈜CA웨딩컨벤션",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50590136",
+   "deadline": "2027-01-23",
+   "posted": "",
+   "tags": [
+    "주5일근무",
+    "문서관리, 문서작성, 전산입력, 사이트관리, 행정, 고객응대, 매출관리, 샵마스터, 고객안내, 고객응대, 프런트, 고객안내, 고객응대, 웨딩, "
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-28 18:13",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "jobkorea:50588717",
+   "source": "잡코리아",
+   "title": "[카페씨떼 성수] 바리스타 직원",
+   "company": "더 세이버리 뮤지엄",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50588717",
+   "deadline": "상시",
+   "posted": "",
+   "tags": [
+    "회사내규에 따름",
+    "서빙, 카운터"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-28 18:13",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "saramin:55944247",
+   "source": "사람인",
+   "title": "㈜비락 진천공장 생산지원팀 인사·총무·출하 담당 신입사원 모집",
+   "company": "(주)비락",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55944247",
+   "deadline": "2027-01-10",
+   "posted": "",
+   "tags": [
+    "사무직",
+    "총무",
+    "문서작성",
+    "비품관리",
+    "사내행사"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-28 18:13",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "saramin:55942874",
+   "source": "사람인",
+   "title": "인도네시아 인플루언서 마케팅 인턴(전환형)",
+   "company": "(주)더퓨어랩",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55942874",
+   "deadline": "2027-01-15",
+   "posted": "",
+   "tags": [
+    "인플루언서마케팅",
+    "시장조사",
+    "실적관리",
+    "트렌드분석",
+    "마케팅"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-28 18:13",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "saramin:55942817",
+   "source": "사람인",
+   "title": "연료전지 현장정비 인턴 채용",
+   "company": "두산퓨얼셀(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55942817",
+   "deadline": "",
+   "posted": "",
+   "tags": [
+    "정비기사",
+    "안전관리자",
+    "설비보수",
+    "하자보수"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-28 18:13",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "saramin:55942782",
+   "source": "사람인",
+   "title": "영어권 인플루언서 마케팅 인턴(전환형)",
+   "company": "(주)더퓨어랩",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55942782",
+   "deadline": "2027-01-15",
+   "posted": "",
+   "tags": [
+    "인플루언서마케팅",
+    "콘텐츠기획",
+    "콘텐츠마케팅",
+    "시장조사",
+    "실적관리"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-28 18:13",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "saramin:55942647",
+   "source": "사람인",
+   "title": "자금 인턴(전환형)",
+   "company": "(주)더퓨어랩",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55942647",
+   "deadline": "2027-01-15",
+   "posted": "",
+   "tags": [
+    "자금관리",
+    "재무기획",
+    "재무제표",
+    "재무회계",
+    "B2C"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-28 18:13",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "saramin:55942633",
+   "source": "사람인",
+   "title": "스페인어권 인플루언서 마케팅 인턴(전환형)",
+   "company": "(주)더퓨어랩",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55942633",
+   "deadline": "2027-01-15",
+   "posted": "",
+   "tags": [
+    "마케팅기획",
+    "마케팅전략",
+    "인플루언서마케팅",
+    "시장조사",
+    "실적관리"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-28 18:13",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "saramin:55942518",
+   "source": "사람인",
+   "title": "2027 상반기 전환형 인턴 채용",
+   "company": "(주)엠에이치앤코",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55942518",
+   "deadline": "",
+   "posted": "",
+   "tags": [
+    "리빙",
+    "AD(아트디렉터)",
+    "상품기획"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-28 18:13",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "saramin:55942387",
+   "source": "사람인",
+   "title": "[AMG] 틱톡 어필리에이트 마케팅 인턴 (전환형)",
+   "company": "위시컴퍼니(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55942387",
+   "deadline": "2027-01-15",
+   "posted": "",
+   "tags": [
+    "마케팅기획",
+    "마케팅전략",
+    "콘텐츠기획",
+    "콘텐츠마케팅",
+    "데이터분석"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-28 18:13",
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "saramin:55941895",
+   "source": "사람인",
+   "title": "Visual Contents Designer (인턴, 6개월)",
+   "company": "(주)슈퍼브에이아이",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55941895",
+   "deadline": "2027-01-15",
+   "posted": "",
+   "tags": [
+    "블로그마케팅",
+    "그래픽디자인",
+    "디지털디자인",
+    "콘텐츠디자인",
+    "프로모션디자인"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-28 18:13",
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "linkareer:374015",
@@ -1240,63 +3642,6 @@
     "기타"
    ],
    "intern": true,
-   "first_seen": "2026-12-28 18:13",
-   "last_seen": "2026-12-29 05:32"
-  },
-  {
-   "uid": "jobkorea:50590571",
-   "source": "잡코리아",
-   "title": "2027년 상반기 KOSTECH 신입/경력 공개채용",
-   "company": "코스테크㈜",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50590571",
-   "deadline": "2027-01-03",
-   "posted": "",
-   "tags": [
-    "회사내규에 따름",
-    ""
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-28 18:13",
-   "last_seen": "2026-12-29 05:32"
-  },
-  {
-   "uid": "jobkorea:50590136",
-   "source": "잡코리아",
-   "title": "2027 [CA웨딩컨벤션] 예약부 정규직 특별채용",
-   "company": "에이엠푸드네트웍스㈜CA웨딩컨벤션",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50590136",
-   "deadline": "2027-01-23",
-   "posted": "",
-   "tags": [
-    "주5일근무",
-    "문서관리, 문서작성, 전산입력, 사이트관리, 행정, 고객응대, 매출관리, 샵마스터, 고객안내, 고객응대, 프런트, 고객안내, 고객응대, 웨딩, "
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-28 18:13",
-   "last_seen": "2026-12-29 05:32"
-  },
-  {
-   "uid": "jobkorea:50588717",
-   "source": "잡코리아",
-   "title": "[카페씨떼 성수] 바리스타 직원",
-   "company": "더 세이버리 뮤지엄",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50588717",
-   "deadline": "상시",
-   "posted": "",
-   "tags": [
-    "회사내규에 따름",
-    "서빙, 카운터"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": false,
    "first_seen": "2026-12-28 18:13",
    "last_seen": "2026-12-29 05:32"
   },
@@ -1817,201 +4162,6 @@
    "last_seen": "2026-12-29 05:32"
   },
   {
-   "uid": "saramin:55944247",
-   "source": "사람인",
-   "title": "㈜비락 진천공장 생산지원팀 인사·총무·출하 담당 신입사원 모집",
-   "company": "(주)비락",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55944247",
-   "deadline": "2027-01-10",
-   "posted": "",
-   "tags": [
-    "사무직",
-    "총무",
-    "문서작성",
-    "비품관리",
-    "사내행사"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-28 18:13",
-   "last_seen": "2026-12-29 05:32"
-  },
-  {
-   "uid": "saramin:55942874",
-   "source": "사람인",
-   "title": "인도네시아 인플루언서 마케팅 인턴(전환형)",
-   "company": "(주)더퓨어랩",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55942874",
-   "deadline": "2027-01-15",
-   "posted": "",
-   "tags": [
-    "인플루언서마케팅",
-    "시장조사",
-    "실적관리",
-    "트렌드분석",
-    "마케팅"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-28 18:13",
-   "last_seen": "2026-12-29 05:32"
-  },
-  {
-   "uid": "saramin:55942817",
-   "source": "사람인",
-   "title": "연료전지 현장정비 인턴 채용",
-   "company": "두산퓨얼셀(주)",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55942817",
-   "deadline": "",
-   "posted": "",
-   "tags": [
-    "정비기사",
-    "안전관리자",
-    "설비보수",
-    "하자보수"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-28 18:13",
-   "last_seen": "2026-12-29 05:32"
-  },
-  {
-   "uid": "saramin:55942782",
-   "source": "사람인",
-   "title": "영어권 인플루언서 마케팅 인턴(전환형)",
-   "company": "(주)더퓨어랩",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55942782",
-   "deadline": "2027-01-15",
-   "posted": "",
-   "tags": [
-    "인플루언서마케팅",
-    "콘텐츠기획",
-    "콘텐츠마케팅",
-    "시장조사",
-    "실적관리"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-28 18:13",
-   "last_seen": "2026-12-29 05:32"
-  },
-  {
-   "uid": "saramin:55942647",
-   "source": "사람인",
-   "title": "자금 인턴(전환형)",
-   "company": "(주)더퓨어랩",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55942647",
-   "deadline": "2027-01-15",
-   "posted": "",
-   "tags": [
-    "자금관리",
-    "재무기획",
-    "재무제표",
-    "재무회계",
-    "B2C"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-28 18:13",
-   "last_seen": "2026-12-29 05:32"
-  },
-  {
-   "uid": "saramin:55942633",
-   "source": "사람인",
-   "title": "스페인어권 인플루언서 마케팅 인턴(전환형)",
-   "company": "(주)더퓨어랩",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55942633",
-   "deadline": "2027-01-15",
-   "posted": "",
-   "tags": [
-    "마케팅기획",
-    "마케팅전략",
-    "인플루언서마케팅",
-    "시장조사",
-    "실적관리"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-28 18:13",
-   "last_seen": "2026-12-29 05:32"
-  },
-  {
-   "uid": "saramin:55942518",
-   "source": "사람인",
-   "title": "2027 상반기 전환형 인턴 채용",
-   "company": "(주)엠에이치앤코",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55942518",
-   "deadline": "",
-   "posted": "",
-   "tags": [
-    "리빙",
-    "AD(아트디렉터)",
-    "상품기획"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-28 18:13",
-   "last_seen": "2026-12-29 05:32"
-  },
-  {
-   "uid": "saramin:55942387",
-   "source": "사람인",
-   "title": "[AMG] 틱톡 어필리에이트 마케팅 인턴 (전환형)",
-   "company": "위시컴퍼니(주)",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55942387",
-   "deadline": "2027-01-15",
-   "posted": "",
-   "tags": [
-    "마케팅기획",
-    "마케팅전략",
-    "콘텐츠기획",
-    "콘텐츠마케팅",
-    "데이터분석"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-28 18:13",
-   "last_seen": "2026-12-29 05:32"
-  },
-  {
-   "uid": "saramin:55941895",
-   "source": "사람인",
-   "title": "Visual Contents Designer (인턴, 6개월)",
-   "company": "(주)슈퍼브에이아이",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55941895",
-   "deadline": "2027-01-15",
-   "posted": "",
-   "tags": [
-    "블로그마케팅",
-    "그래픽디자인",
-    "디지털디자인",
-    "콘텐츠디자인",
-    "프로모션디자인"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-28 18:13",
-   "last_seen": "2026-12-29 05:32"
-  },
-  {
    "uid": "saramin:55941753",
    "source": "사람인",
    "title": "[서울]글로벌사업개발팀 Internship Program",
@@ -2322,7 +4472,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-28 10:54",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver18633550:70880",
@@ -2338,7 +4488,26 @@
    ],
    "intern": true,
    "first_seen": "2026-12-28 10:54",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
+  },
+  {
+   "uid": "jobkorea:50602563",
+   "source": "잡코리아",
+   "title": "서울 병/의원 영업사원 채용 (연봉 3900만 이상)",
+   "company": "세영프라임",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50602563",
+   "deadline": "2027-01-28",
+   "posted": "",
+   "tags": [
+    "주5일근무",
+    "고객관리, 제약영업, 거래처관리, 의료기기영업, 납품영업, 영업기획, 유통영업, 렌탈영업, 영업전략, 장비영업, 매출관리, 화장품영업, 국내영업"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2026-12-28 10:54",
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "linkareer:373817",
@@ -2437,25 +4606,6 @@
     "기타"
    ],
    "intern": true,
-   "first_seen": "2026-12-28 10:54",
-   "last_seen": "2026-12-29 05:32"
-  },
-  {
-   "uid": "jobkorea:50602563",
-   "source": "잡코리아",
-   "title": "서울 병/의원 영업사원 채용 (연봉 3900만 이상)",
-   "company": "세영프라임",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50602563",
-   "deadline": "2027-01-28",
-   "posted": "",
-   "tags": [
-    "주5일근무",
-    "고객관리, 제약영업, 거래처관리, 의료기기영업, 납품영업, 영업기획, 유통영업, 렌탈영업, 영업전략, 장비영업, 매출관리, 화장품영업, 국내영업"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": false,
    "first_seen": "2026-12-28 10:54",
    "last_seen": "2026-12-29 05:32"
   },
@@ -3089,7 +5239,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-28 06:48",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "inthiswork:437102",
@@ -3109,7 +5259,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-28 06:48",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "inthiswork:437100",
@@ -3130,7 +5280,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-28 06:48",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "inthiswork:437097",
@@ -3331,7 +5481,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-28 02:42",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "jobkorea:50596691",
@@ -4276,7 +6426,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-26 08:39",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "jobkorea:50467383",
@@ -4330,7 +6480,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-26 04:31",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "inthiswork:436796",
@@ -5582,7 +7732,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-25 04:44",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "inthiswork:436928",
@@ -6847,7 +8997,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver23690164:3340413",
@@ -6863,7 +9013,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver18633550:70873",
@@ -6880,7 +9030,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "kofia:43690",
@@ -8732,7 +10882,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 13:36",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "inthiswork:436093",
@@ -9729,7 +11879,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 07:29",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "saramin:55915438",
@@ -9919,7 +12069,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 01:59",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "jobkorea:50590156",
@@ -10193,7 +12343,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-23 17:12",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver23690164:3340054",
@@ -10209,7 +12359,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-23 17:12",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver23690164:3340027",
@@ -10225,7 +12375,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-23 17:12",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver23690164:3340014",
@@ -10241,7 +12391,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-23 17:12",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver23690164:3339998",
@@ -10257,7 +12407,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-23 17:12",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "jobkorea:50589854",
@@ -12956,7 +15106,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-23 03:39",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "jobkorea:50574862",
@@ -13181,7 +15331,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-22 19:57",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "jobkorea:50584038",
@@ -15843,7 +17993,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-21 20:27",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver23690164:3339350",
@@ -15859,7 +18009,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-21 20:27",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver23690164:3339340",
@@ -15876,7 +18026,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-21 20:27",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver18633550:70865",
@@ -15892,7 +18042,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-21 20:27",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "skku:165816",
@@ -17018,7 +19168,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-21 12:39",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "inthiswork:435609",
@@ -19061,7 +21211,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-19 16:20",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "inthiswork:432261",
@@ -22282,7 +24432,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-18 16:39",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver23690164:3338389",
@@ -22298,7 +24448,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-18 16:39",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "inthiswork:432146",
@@ -22486,7 +24636,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-18 16:39",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "skku:165792",
@@ -24917,7 +27067,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-17 19:44",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver18633550:70854",
@@ -24933,7 +27083,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-17 19:44",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver18633550:70853",
@@ -24949,7 +27099,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-17 19:44",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "inthiswork:430231",
@@ -26323,7 +28473,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-17 11:09",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "inthiswork:431774",
@@ -27720,7 +29870,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-17 06:59",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "linkareer:371695",
@@ -27773,7 +29923,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-16 22:05",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "inthiswork:430040",
@@ -31379,7 +33529,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-16 10:49",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver18633550:70846",
@@ -31395,7 +33545,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-16 10:49",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver18633550:70845",
@@ -31411,7 +33561,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-16 10:49",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "zighang:7d661c66-cb56-4de1-9dff-a748a203949e",
@@ -33067,7 +35217,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-15 13:21",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "zighang:9a54347b-8bab-4ccd-9b3c-8842c410b2e9",
@@ -36761,7 +38911,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-14 15:00",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver18633550:70842",
@@ -36777,7 +38927,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-14 15:00",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "inthiswork:430774",
@@ -44210,7 +46360,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-12 02:30",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "zighang:7b55a001-76cd-4f2f-832f-ca5b11d7b92c",
@@ -49542,7 +51692,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-11 09:59",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "zighang:a970bba5-81de-4b9b-a67b-c029ba7f8310",
@@ -51065,7 +53215,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-10 15:02",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver23690164:3335331",
@@ -51081,7 +53231,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-10 15:02",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver18633550:70832",
@@ -51097,7 +53247,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-10 15:02",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver18633550:70829",
@@ -51113,7 +53263,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-10 15:02",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "inthiswork:429760",
@@ -54582,7 +56732,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-09 23:06",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver23690164:3334826",
@@ -54598,7 +56748,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-09 23:06",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver18633550:70828",
@@ -54614,7 +56764,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-09 23:06",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver18633550:70827",
@@ -54630,7 +56780,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-09 23:06",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "careerjump:334",
@@ -59957,7 +62107,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-08 21:43",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver18633550:70824",
@@ -59973,7 +62123,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-08 21:43",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "zighang:37ae9501-0f90-409b-980b-c79ed241468e",
@@ -62014,155 +64164,6 @@
    "last_seen": "2026-12-08 21:43"
   },
   {
-   "uid": "inthiswork:428057",
-   "source": "인디스워크",
-   "title": "뱅크웨어글로벌｜[27년 상반기 대졸신입 수시채용] 금융SW 솔루션 아키텍트",
-   "company": "뱅크웨어글로벌",
-   "url": "https://inthiswork.com/archives/428057",
-   "deadline": "",
-   "posted": "2026-12-07",
-   "tags": [
-    "금융투자",
-    "IT개발"
-   ],
-   "categories": [
-    "금융권"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-08 21:43",
-   "last_seen": "2026-12-08 21:43"
-  },
-  {
-   "uid": "inthiswork:428053",
-   "source": "인디스워크",
-   "title": "뱅크웨어글로벌｜[27년 상반기 대졸신입 수시채용] 금융SW 제품개발자",
-   "company": "뱅크웨어글로벌",
-   "url": "https://inthiswork.com/archives/428053",
-   "deadline": "",
-   "posted": "2026-12-07",
-   "tags": [
-    "금융투자",
-    "IT개발"
-   ],
-   "categories": [
-    "금융권"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-08 21:43",
-   "last_seen": "2026-12-08 21:43"
-  },
-  {
-   "uid": "inthiswork:428046",
-   "source": "인디스워크",
-   "title": "뱅크웨어글로벌｜[27년 상반기 대졸신입 수시채용] 코어뱅킹 Functional Consultant",
-   "company": "뱅크웨어글로벌",
-   "url": "https://inthiswork.com/archives/428046",
-   "deadline": "",
-   "posted": "2026-12-07",
-   "tags": [
-    "금융투자",
-    "IT개발"
-   ],
-   "categories": [
-    "금융권"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-08 21:43",
-   "last_seen": "2026-12-08 21:43"
-  },
-  {
-   "uid": "inthiswork:428043",
-   "source": "인디스워크",
-   "title": "유어유니콘｜[Channel] MD (신입)",
-   "company": "유어유니콘",
-   "url": "https://inthiswork.com/archives/428043",
-   "deadline": "",
-   "posted": "2026-12-07",
-   "tags": [
-    "스타트업",
-    "채용시마감",
-    "MD커머스"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-08 21:43",
-   "last_seen": "2026-12-08 21:43"
-  },
-  {
-   "uid": "inthiswork:428040",
-   "source": "인디스워크",
-   "title": "유어유니콘｜[Channel] MD (인턴)",
-   "company": "유어유니콘",
-   "url": "https://inthiswork.com/archives/428040",
-   "deadline": "",
-   "posted": "2026-12-07",
-   "tags": [
-    "스타트업",
-    "채용시마감",
-    "MD커머스"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-08 21:43",
-   "last_seen": "2026-12-08 21:43"
-  },
-  {
-   "uid": "inthiswork:428035",
-   "source": "인디스워크",
-   "title": "(주)동서 대졸 신입사원 채용",
-   "company": "",
-   "url": "https://inthiswork.com/archives/428035",
-   "deadline": "",
-   "posted": "2026-12-07",
-   "tags": [
-    "화학재료"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-08 21:43",
-   "last_seen": "2026-12-08 21:43"
-  },
-  {
-   "uid": "inthiswork:428032",
-   "source": "인디스워크",
-   "title": "쎄트렉아이｜[계약직] 보건관리 담당자",
-   "company": "쎄트렉아이",
-   "url": "https://inthiswork.com/archives/428032",
-   "deadline": "",
-   "posted": "2026-12-07",
-   "tags": [],
-   "categories": [
-    "기타"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-08 21:43",
-   "last_seen": "2026-12-08 21:43"
-  },
-  {
-   "uid": "inthiswork:428027",
-   "source": "인디스워크",
-   "title": "쎄트렉아이｜[계약직] 산업안전관리 담당자",
-   "company": "쎄트렉아이",
-   "url": "https://inthiswork.com/archives/428027",
-   "deadline": "",
-   "posted": "2026-12-07",
-   "tags": [
-    "환경안전"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-08 21:43",
-   "last_seen": "2026-12-08 21:43"
-  },
-  {
    "uid": "inthiswork:427924",
    "source": "인디스워크",
    "title": "리얼월드(RLWRLD)｜Data-Centric AI Research Engineer (경력 무관)",
@@ -63935,140 +65936,6 @@
    "intern": true,
    "first_seen": "2026-12-08 21:43",
    "last_seen": "2026-12-09 09:30"
-  },
-  {
-   "uid": "linkareer:369638",
-   "source": "링커리어",
-   "title": "2027 동계 체험형 개발 인턴 채용",
-   "company": "고레로보틱스 주식회사",
-   "url": "https://linkareer.com/activity/369638",
-   "deadline": "2027-03-07",
-   "posted": "",
-   "tags": [
-    "기계/자동차/조선",
-    "전기/전자/반도체",
-    "기계설계/CAD"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-08 21:43",
-   "last_seen": "2026-12-08 21:43"
-  },
-  {
-   "uid": "jobkorea:50504848",
-   "source": "잡코리아",
-   "title": "[로에일] 여성의류 브랜드 한남 쇼룸 스태프 모집",
-   "company": "㈜아워커버스",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50504848",
-   "deadline": "2027-01-08",
-   "posted": "",
-   "tags": [
-    "주5일근무",
-    "SNS관리, 리테일MD, 쇼룸, SNS마케팅, 카페·블로그관리, 매출관리, 재고관리, 상품입출고, 매체관리, 국내영업"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-08 21:43",
-   "last_seen": "2026-12-08 21:43"
-  },
-  {
-   "uid": "jobkorea:50504078",
-   "source": "잡코리아",
-   "title": "[지테크시스템] 2027년 상반기 신입사원 공개채용 - 기술지원직",
-   "company": "지테크시스템",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50504078",
-   "deadline": "2027-01-08",
-   "posted": "",
-   "tags": [
-    "주5일근무",
-    "기술지원, 하드웨어영업, 기술지원, 설치, 유지보수, A·S수리"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-08 21:43",
-   "last_seen": "2026-12-08 21:43"
-  },
-  {
-   "uid": "jobkorea:50504383",
-   "source": "잡코리아",
-   "title": "(주)빛과전자 SMT 오퍼레이터 신입/경력 채용",
-   "company": "㈜빛과전자",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50504383",
-   "deadline": "2026-12-31",
-   "posted": "",
-   "tags": [
-    "회사내규에 따름",
-    "자동제어, PCB, 자동제어"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-08 21:43",
-   "last_seen": "2026-12-08 21:43"
-  },
-  {
-   "uid": "jobkorea:50504343",
-   "source": "잡코리아",
-   "title": "[상장사] 서울5호선 현장 시험,시운전직 채용 (신입,경력)",
-   "company": "대아티아이㈜",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50504343",
-   "deadline": "상시",
-   "posted": "",
-   "tags": [
-    "주5일근무",
-    "사업관리, 철도 신호, 전기설비, 통신설비"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-08 21:43",
-   "last_seen": "2026-12-08 21:43"
-  },
-  {
-   "uid": "jobkorea:50503944",
-   "source": "잡코리아",
-   "title": "2026년 글로원 하반기 생산팀 채용 ( MCT )",
-   "company": "㈜글로원",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50503944",
-   "deadline": "2027-01-31",
-   "posted": "",
-   "tags": [
-    "회사내규에 따름",
-    "MCT, 머시닝센터, 범용밀링, 사상, 임가공, 자동제어, 생산기술, 제품개발, CAM, 제어·설계, 3D설계, 기구설계, CAM, 자동제어"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-08 21:43",
-   "last_seen": "2026-12-08 21:43"
-  },
-  {
-   "uid": "jobkorea:50504026",
-   "source": "잡코리아",
-   "title": "[(주)상수 화성연구소] 기계 설계 엔지니어링 정규직 채용 (신입/경력)",
-   "company": "㈜상수",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50504026",
-   "deadline": "2027-01-08",
-   "posted": "",
-   "tags": [
-    "주5일근무",
-    "기계설계, 기술개발, 설계, 엔지니어링, 생산기술, 제품개발, 제어·설계, 기계조작, 캐드원, 3D설계, 기구설계, 2D설계, 기술지원, 유지보"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-08 21:43",
-   "last_seen": "2026-12-08 21:43"
   },
   {
    "uid": "inthiswork:428659",
@@ -67099,218 +68966,6 @@
    "last_seen": "2026-12-10 15:02"
   },
   {
-   "uid": "saramin:55767480",
-   "source": "사람인",
-   "title": "[메노킨] 2026년 하반기 전사 채용 [사업확장으로 인한 증원]",
-   "company": "(주)포레스트에비뉴",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55767480",
-   "deadline": "2026-12-31",
-   "posted": "",
-   "tags": [
-    "4대보험",
-    "법무사",
-    "법률사무원",
-    "총무",
-    "컴플라이언스"
-   ],
-   "categories": [
-    "금융권"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-08 10:06",
-   "last_seen": "2026-12-08 21:43"
-  },
-  {
-   "uid": "jobkorea:50501284",
-   "source": "잡코리아",
-   "title": "인테리어 현장관리자 채용",
-   "company": "㈜티드플랜",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50501284",
-   "deadline": "2027-01-08",
-   "posted": "",
-   "tags": [
-    "회사내규에 따름",
-    "현장소장, 건축기술자, 실내건축시공, 안전관리, 인테리어공무, 인테리어디자인, 리모델링, 캐드원, 건축설계, 건축시공, 리모델링, 시공관리, 시"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-08 10:06",
-   "last_seen": "2026-12-08 10:06"
-  },
-  {
-   "uid": "jobkorea:50501257",
-   "source": "잡코리아",
-   "title": "[신입/경력] 식자재 물류 납품배송- 농업법인회사(주)영림유통",
-   "company": "농업회사법인㈜영림유통",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50501257",
-   "deadline": "2027-01-22",
-   "posted": "",
-   "tags": [
-    "주5일근무",
-    "납품, 물류센터, 재고관리, 창고관리, 적재·하역, 납품기사, 배송기사, 운송보조, 운송보조"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-08 10:06",
-   "last_seen": "2026-12-08 10:06"
-  },
-  {
-   "uid": "jobkorea:50496530",
-   "source": "잡코리아",
-   "title": "[LG유플러스 마곡] 디바이스 QA 정규직 채용",
-   "company": "㈜이엠디넷",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50496530",
-   "deadline": "2027-01-08",
-   "posted": "",
-   "tags": [
-    "회사내규에 따름",
-    "네트워크관리, 서버구축, 시스템운영, 이미지프로세싱, 인공지능, 검증, 웹마스터, 테스터"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-08 10:06",
-   "last_seen": "2026-12-08 10:06"
-  },
-  {
-   "uid": "jobkorea:50501197",
-   "source": "잡코리아",
-   "title": "[신입·경력]온라인 쇼핑몰 CS 및 운영관리 담당자 채용",
-   "company": "플라워리퍼블릭",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50501197",
-   "deadline": "2027-01-08",
-   "posted": "",
-   "tags": [
-    "회사내규에 따름",
-    "문서관리, 문서작성, 전산입력, 사이트관리, 문서관리, 문서작성, 전산입력, 사이트관리, 고객관리, 매출관리, 프로모션, 카페·블로그관리, 프로"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-08 10:06",
-   "last_seen": "2026-12-08 10:06"
-  },
-  {
-   "uid": "jobkorea:50501158",
-   "source": "잡코리아",
-   "title": "[삼성1차협력반도체(AI메모리외),교대및주말가능,통근버스운영,높은급여",
-   "company": "지모션㈜",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50501158",
-   "deadline": "2027-01-08",
-   "posted": "",
-   "tags": [
-    "주5일근무",
-    "설비기술, 상품입출고, 유지보수, 유지보수, 정보통신, 통신설비, 기계조작, 검증, 품질보증"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-08 10:06",
-   "last_seen": "2026-12-08 10:06"
-  },
-  {
-   "uid": "jobkorea:50501130",
-   "source": "잡코리아",
-   "title": "POS, 카드단말기 고객 상담 및 원격 서비스",
-   "company": "㈜알짜소프트",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50501130",
-   "deadline": "2026-12-31",
-   "posted": "",
-   "tags": [
-    "주5일근무",
-    "네트워크관리, 시스템분석, 서버관리, 기술상담, 단순안내, 온라인상담, 원격상담, A·S상담, 고객응대, 고객안내"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-08 10:06",
-   "last_seen": "2026-12-08 10:06"
-  },
-  {
-   "uid": "jobkorea:50499375",
-   "source": "잡코리아",
-   "title": "[한스] 영업관리(차량지원) - 신입/경력 300이상",
-   "company": "한스",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50499375",
-   "deadline": "상시",
-   "posted": "",
-   "tags": [
-    "회사내규에 따름",
-    "국내영업, 장비영업, 납품영업, 가맹점관리, 거래선개발관리, 거래처관리, 고객관리, 대리점관리"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-08 10:06",
-   "last_seen": "2026-12-08 10:06"
-  },
-  {
-   "uid": "jobkorea:50499154",
-   "source": "잡코리아",
-   "title": "인테리어 시공 직원 채용(사원,기사,주임,대리, 과장)",
-   "company": "㈜랩디자인",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50499154",
-   "deadline": "상시",
-   "posted": "",
-   "tags": [
-    "회사내규에 따름",
-    "견적, 보수·철거, 공조냉동, 건축설계, 리모델링, 인테리어, 샤시·창호, 건축시공, 간판·판넬, 리노베이션, 간판·판넬, 미장, 시공, 건축시"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-08 10:06",
-   "last_seen": "2026-12-08 10:06"
-  },
-  {
-   "uid": "jobkorea:50498457",
-   "source": "잡코리아",
-   "title": "[홀서버,양식,서빙]붓처스컷 광화문점 홀파트 직원 채용(신입,경력)",
-   "company": "㈜삼원가든",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50498457",
-   "deadline": "2027-01-07",
-   "posted": "",
-   "tags": [
-    "주5일근무(주2회휴무, 스케쥴근무)",
-    "양식, 한식, 호텔, 서빙, 카운터, 양식, 한식, 호텔, 서빙, 카운터"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-08 10:06",
-   "last_seen": "2026-12-08 10:06"
-  },
-  {
-   "uid": "jobkorea:50498391",
-   "source": "잡코리아",
-   "title": "(주)국풀교육 예설라 목동직영원 국어 강사 채용",
-   "company": "㈜국풀교육",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50498391",
-   "deadline": "2027-01-07",
-   "posted": "",
-   "tags": [
-    "3,360~4,800만원(월)",
-    "일반학원, 교육상담, 입시학원, 학습지교사, 한국어, 학생관리"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-08 10:06",
-   "last_seen": "2026-12-08 10:06"
-  },
-  {
    "uid": "naver23690164:3334096",
    "source": "네카페·금융권 인턴",
    "title": "[비바리퍼블리카] 세일즈 어시스턴트 (단기계약직) 채용 (~채용시마감)",
@@ -67324,7 +68979,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver18633550:70817",
@@ -67340,7 +68995,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver18633550:70814",
@@ -67356,7 +69011,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "zighang:725d2d0d-1134-4acb-9a9e-3529f7e82316",
@@ -69863,333 +71518,6 @@
    "last_seen": "2026-12-09 09:30"
   },
   {
-   "uid": "linkareer:369643",
-   "source": "링커리어",
-   "title": "북미 그로스 마케터 체험형 인턴 채용",
-   "company": "마녀공장",
-   "url": "https://linkareer.com/activity/369643",
-   "deadline": "2027-03-07",
-   "posted": "",
-   "tags": [
-    "마케팅기획/전략",
-    "브랜드마케팅",
-    "디지털/퍼포먼스마케팅",
-    "SNS/콘텐츠마케팅",
-    "시장조사/리서치"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-08 21:43"
-  },
-  {
-   "uid": "linkareer:369642",
-   "source": "링커리어",
-   "title": "마녀공장 비주얼 디자이너 체험형 인턴",
-   "company": "마녀공장",
-   "url": "https://linkareer.com/activity/369642",
-   "deadline": "2027-03-07",
-   "posted": "",
-   "tags": [
-    "UI/UX디자인",
-    "그래픽/시각디자인",
-    "영상/모션그래픽"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-08 21:43"
-  },
-  {
-   "uid": "jobkorea:50478931",
-   "source": "잡코리아",
-   "title": "[복화정] 복요리 전문점 - 홀 , 주방(신입/경력) 모집",
-   "company": "㈜복화정",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50478931",
-   "deadline": "2027-01-03",
-   "posted": "",
-   "tags": [
-    "320만원 이상(월)",
-    "일식, 한식, 일식, 한식, 일식, 한식"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-08 21:43"
-  },
-  {
-   "uid": "jobkorea:50499406",
-   "source": "잡코리아",
-   "title": "(주)세스코 전문영업직 신입 채용 - 목포지역",
-   "company": "㈜세스코",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50499406",
-   "deadline": "2027-01-07",
-   "posted": "",
-   "tags": [
-    "회사내규에 따름",
-    "고객관리, 거래처관리, 영업기획, 영업전략, 가맹점관리, 거래선개발관리, 매출관리, 거래처관리, 대리점관리, 데이터분석"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-08 10:06"
-  },
-  {
-   "uid": "jobkorea:50499384",
-   "source": "잡코리아",
-   "title": "(주)세스코 전문영업직 신입 채용 - 전주지역",
-   "company": "㈜세스코",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50499384",
-   "deadline": "2027-01-07",
-   "posted": "",
-   "tags": [
-    "회사내규에 따름",
-    "고객관리, 거래처관리, 영업기획, 영업전략, 가맹점관리, 거래선개발관리, 매출관리, 거래처관리, 대리점관리, 데이터분석"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-08 10:06"
-  },
-  {
-   "uid": "jobkorea:50499320",
-   "source": "잡코리아",
-   "title": "(주)세스코 전문영업직 신입 채용 - 경기(이천,여주,광주,성남,용인 등)",
-   "company": "㈜세스코",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50499320",
-   "deadline": "2027-01-07",
-   "posted": "",
-   "tags": [
-    "회사내규에 따름",
-    "자료조사, 문서작성, 문서작성, 자료조사"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-08 10:06"
-  },
-  {
-   "uid": "jobkorea:50499307",
-   "source": "잡코리아",
-   "title": "㈜마리앙 스타일리스트 채용",
-   "company": "㈜마리앙",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50499307",
-   "deadline": "2027-01-07",
-   "posted": "",
-   "tags": [
-    "회사내규에 따름",
-    "시장분석, 촬영보조, 전략기획, 시장조사, 잡화디자인, 브랜드디자인, 전략기획, 브랜드기획, 데이터분석, 사업기획, 상품기획, 패턴사, 브랜드기"
-   ],
-   "categories": [
-    "전략기획"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-08 10:06"
-  },
-  {
-   "uid": "jobkorea:50499196",
-   "source": "잡코리아",
-   "title": "(주)세스코 전문영업직 신입 채용 - 경남(창원,진주,통영,거제 등)",
-   "company": "㈜세스코",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50499196",
-   "deadline": "2027-01-07",
-   "posted": "",
-   "tags": [
-    "회사내규에 따름",
-    "고객관리, 거래처관리, 영업기획, 영업전략, 가맹점관리, 거래선개발관리, 매출관리, 거래처관리, 대리점관리, 데이터분석"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-08 10:06"
-  },
-  {
-   "uid": "jobkorea:50499161",
-   "source": "잡코리아",
-   "title": "(주)세스코 전문영업직 신입 채용 - 광주/울산(울산,경남 양산 등)",
-   "company": "㈜세스코",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50499161",
-   "deadline": "2027-01-07",
-   "posted": "",
-   "tags": [
-    "회사내규에 따름",
-    "자료조사, 문서작성, 문서작성, 자료조사"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-08 10:06"
-  },
-  {
-   "uid": "jobkorea:50499075",
-   "source": "잡코리아",
-   "title": "(주)세스코 전문영업직 신입 채용 -충북(충주,제천 등)/충남(천안,당진 등)",
-   "company": "㈜세스코",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50499075",
-   "deadline": "2027-01-07",
-   "posted": "",
-   "tags": [
-    "회사내규에 따름",
-    "문서작성, 자료조사, 문서작성, 자료조사"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-08 10:06"
-  },
-  {
-   "uid": "jobkorea:50498993",
-   "source": "잡코리아",
-   "title": "(주)세스코 전문영업직 신입 채용 - 순천지역",
-   "company": "㈜세스코",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50498993",
-   "deadline": "2027-01-07",
-   "posted": "",
-   "tags": [
-    "회사내규에 따름",
-    "거래처관리, 가맹점관리, 거래선개발관리, 거래처관리, 고객관리, 대리점관리, 매출관리, 영업기획, 데이터분석, 영업전략"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-08 10:06"
-  },
-  {
-   "uid": "jobkorea:50498787",
-   "source": "잡코리아",
-   "title": "(주)세스코 전문영업직 신입 채용 - 강원,전남,제주",
-   "company": "㈜세스코",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50498787",
-   "deadline": "2027-01-07",
-   "posted": "",
-   "tags": [
-    "회사내규에 따름",
-    "전략기획, 국내영업, 서비스디자이너"
-   ],
-   "categories": [
-    "전략기획"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-08 10:06"
-  },
-  {
-   "uid": "jobkorea:50498271",
-   "source": "잡코리아",
-   "title": "[그랜드 하얏트 서울] 호텔 부문별 신입 및 경력 모집",
-   "company": "그랜드 하얏트 서울",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50498271",
-   "deadline": "2027-01-07",
-   "posted": "",
-   "tags": [
-    "회사내규에 따름",
-    "중국어, 호텔리어, 고객안내, MS office, 고객응대, 메뉴개발, 바텐더, 베이커리, 재고관리, 중식, 소방·방재, 예약·발권, 호텔사무,"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-08 10:06"
-  },
-  {
-   "uid": "jobkorea:50498330",
-   "source": "잡코리아",
-   "title": "[붓처스컷판교점] 홀서버 채용[주5일,홀서빙,양식]",
-   "company": "㈜삼원가든",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50498330",
-   "deadline": "2027-01-07",
-   "posted": "",
-   "tags": [
-    "주5일근무(주2회휴무, 스케쥴근무)",
-    "양식, 서빙, 카운터, 양식, 호텔, 서빙, 카운터"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-08 10:06"
-  },
-  {
-   "uid": "jobkorea:50497733",
-   "source": "잡코리아",
-   "title": "(주)제닉 품질관리(본사) 채용",
-   "company": "㈜제닉",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50497733",
-   "deadline": "상시",
-   "posted": "",
-   "tags": [
-    "주5일근무",
-    "검증, 품질보증, ISO"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-08 10:06"
-  },
-  {
-   "uid": "jobkorea:50497409",
-   "source": "잡코리아",
-   "title": "서울대입구 나폴리피자 파스타 전문점 요리사 및 홀매니저 모집",
-   "company": "피자파쪼(pizzeria pazzo)",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50497409",
-   "deadline": "2027-01-07",
-   "posted": "",
-   "tags": [
-    "330~3,960만원",
-    "메뉴개발, 메뉴개발, 양식, 양식, 고객안내, 메뉴개발, 양식, 양식, 카운터, 판매관리, 카운터, 진열관리, 양식, 고객응대, 판매영업, 서빙"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-08 10:06"
-  },
-  {
-   "uid": "jobkorea:50497377",
-   "source": "잡코리아",
-   "title": "[맥커뮤니케이션㈜]경리 회계 직무 신입사원 채용",
-   "company": "맥커뮤니케이션㈜",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50497377",
-   "deadline": "2027-01-07",
-   "posted": "",
-   "tags": [
-    "주5일근무",
-    "결산, 부가세신고, 4대보험, 복리후생, 계산서발행, 문서작성, 문서작성, 자금관리, 계산서발행, 결산, 부가세신고, 전표입력, 4대보험, 더존"
-   ],
-   "categories": [
-    "금융권"
-   ],
-   "intern": false,
-   "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-08 10:06"
-  },
-  {
    "uid": "naver23690164:3333938",
    "source": "네카페·금융권 인턴",
    "title": "[리딩자산운용] 체험형 인턴 채용(3개월) (~12/13)",
@@ -70203,7 +71531,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-07 10:41",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "zighang:6ededf03-ba2c-4229-9af0-b45d4a98e1db",
@@ -70373,50 +71701,6 @@
    "intern": true,
    "first_seen": "2026-12-07 10:41",
    "last_seen": "2026-12-09 09:30"
-  },
-  {
-   "uid": "saramin:55758625",
-   "source": "사람인",
-   "title": "빙그레 김해공장 정규직 전환형 기술직인턴 채용",
-   "company": "(주)빙그레",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55758625",
-   "deadline": "",
-   "posted": "",
-   "tags": [
-    "기계조작원",
-    "단순생산직",
-    "생산관리",
-    "생산자동화",
-    "구매관리"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-07 10:41",
-   "last_seen": "2026-12-08 21:43"
-  },
-  {
-   "uid": "saramin:55755793",
-   "source": "사람인",
-   "title": "2027년 신한은행 동계 체험형 청년인턴 채용",
-   "company": "(주)신한은행",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55755793",
-   "deadline": "",
-   "posted": "",
-   "tags": [
-    "사무직",
-    "문서작성",
-    "사무보조",
-    "전산총무",
-    "Excel"
-   ],
-   "categories": [
-    "금융권"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-07 10:41",
-   "last_seen": "2026-12-08 10:06"
   },
   {
    "uid": "zighang:6198a361-ca7c-4fc3-bca4-4568077def55",
@@ -74732,7 +76016,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-04 16:03",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver23690164:3332822",
@@ -74748,7 +76032,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-04 16:03",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver23690164:3332791",
@@ -74764,7 +76048,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-04 16:03",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver23690164:3332705",
@@ -74780,7 +76064,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-04 16:03",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver23690164:3332676",
@@ -74797,7 +76081,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-04 16:03",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "zighang:c7e1450f-5a17-47e9-ad72-823351f35f5c",
@@ -76722,154 +78006,6 @@
    "last_seen": "2026-12-09 09:30"
   },
   {
-   "uid": "saramin:55756331",
-   "source": "사람인",
-   "title": "2027년 항공정비직 채용(운항정비)",
-   "company": "(주)진에어",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55756331",
-   "deadline": "",
-   "posted": "",
-   "tags": [
-    "항공사",
-    "항공기",
-    "항공정비"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-04 16:03",
-   "last_seen": "2026-12-08 21:43"
-  },
-  {
-   "uid": "saramin:55756071",
-   "source": "사람인",
-   "title": "파라타항공 정비직 신입 수시 채용(운항정비 행정지원)",
-   "company": "(주)파라타항공",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55756071",
-   "deadline": "",
-   "posted": "",
-   "tags": [
-    "문서작성",
-    "사무행정",
-    "서류관리"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-04 16:03",
-   "last_seen": "2026-12-08 21:43"
-  },
-  {
-   "uid": "saramin:55755976",
-   "source": "사람인",
-   "title": "파라타항공 정비직 신입 수시 채용(운항정비)",
-   "company": "(주)파라타항공",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55755976",
-   "deadline": "",
-   "posted": "",
-   "tags": [
-    "객실관리",
-    "항공기",
-    "항공정비"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-04 16:03",
-   "last_seen": "2026-12-08 21:43"
-  },
-  {
-   "uid": "saramin:55755907",
-   "source": "사람인",
-   "title": "파라타항공 정비직 신입 수시 채용(자재지원)",
-   "company": "(주)파라타항공",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55755907",
-   "deadline": "",
-   "posted": "",
-   "tags": [
-    "구매관리",
-    "자재관리",
-    "검품/검수",
-    "조달구매",
-    "구매"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-04 16:03",
-   "last_seen": "2026-12-08 10:06"
-  },
-  {
-   "uid": "saramin:55755813",
-   "source": "사람인",
-   "title": "파라타항공 정비직 신입 수시 채용(품질보증)",
-   "company": "(주)파라타항공",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55755813",
-   "deadline": "",
-   "posted": "",
-   "tags": [
-    "문서작성",
-    "서류관리",
-    "불량분석",
-    "품질분석",
-    "데이터분석"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-04 16:03",
-   "last_seen": "2026-12-08 10:06"
-  },
-  {
-   "uid": "saramin:55755631",
-   "source": "사람인",
-   "title": "파라타항공 정비직 신입 수시 채용(정비기술)",
-   "company": "(주)파라타항공",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55755631",
-   "deadline": "",
-   "posted": "",
-   "tags": [
-    "문서작성",
-    "서류관리",
-    "기술엔지니어",
-    "기술상담",
-    "항공정비"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-04 16:03",
-   "last_seen": "2026-12-08 10:06"
-  },
-  {
-   "uid": "saramin:55755539",
-   "source": "사람인",
-   "title": "파라타항공 정비직 신입 수시 채용(정비기획)",
-   "company": "(주)파라타항공",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=public-recruit&rec_idx=55755539",
-   "deadline": "",
-   "posted": "",
-   "tags": [
-    "HRD",
-    "인력관리",
-    "인사기획",
-    "예산관리",
-    "교육운영"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-04 16:03",
-   "last_seen": "2026-12-08 10:06"
-  },
-  {
    "uid": "naver23690164:3331862",
    "source": "네카페·금융권 인턴",
    "title": "[카카오뱅크] 사내 서비스 백엔드 엔지니어 (채용연계형 인턴) 채용 (~12/16)",
@@ -76883,7 +78019,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-03 18:44",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "zighang:6dd9e847-a907-43c0-a7f8-8301721db3f7",
@@ -78410,7 +79546,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-02 16:29",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "zighang:72556282-333c-4cf8-bf3c-dd310f613747",
@@ -80191,7 +81327,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-02 16:29",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "yonsei:55509",
@@ -80261,7 +81397,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-01 18:12",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver23690164:3330908",
@@ -80277,7 +81413,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-01 18:12",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver23690164:3330901",
@@ -80293,7 +81429,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-01 18:12",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver23690164:3330889",
@@ -80309,7 +81445,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-01 18:12",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver23690164:3330880",
@@ -80325,7 +81461,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-01 18:12",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver18633550:70797",
@@ -80341,7 +81477,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-01 18:12",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver18633550:70795",
@@ -80357,7 +81493,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-01 18:12",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver18633550:70794",
@@ -80373,7 +81509,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-01 18:12",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "zighang:2aa5e124-7816-4c85-8ae9-4090f61ce8dc",
@@ -82309,7 +83445,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-01 03:05",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver18633550:70792",
@@ -82325,7 +83461,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-01 03:05",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "zighang:e8b03de8-2b3f-4d71-b2d3-1b87acd73481",
@@ -83503,7 +84639,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-30 14:45",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver23690164:3330520",
@@ -83519,7 +84655,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-30 14:45",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver18633550:70791",
@@ -83535,7 +84671,7 @@
    ],
    "intern": false,
    "first_seen": "2026-11-30 14:45",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "zighang:e0e524e9-167e-48ea-93b4-4ffb278fb4b6",
@@ -85813,7 +86949,7 @@
    ],
    "intern": false,
    "first_seen": "2026-11-28 14:55",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver18633550:70786",
@@ -85829,7 +86965,7 @@
    ],
    "intern": false,
    "first_seen": "2026-11-28 14:55",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "zighang:d72e9ba4-b9e9-4f54-83b9-d61124573b71",
@@ -87785,7 +88921,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-27 22:25",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver18633550:70785",
@@ -87801,7 +88937,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-27 22:25",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver18633550:70784",
@@ -87817,7 +88953,7 @@
    ],
    "intern": false,
    "first_seen": "2026-11-27 22:25",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "zighang:1cf24b7b-8810-4eca-b94c-87a2b0bcca23",
@@ -89209,7 +90345,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-27 12:54",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver18633550:70782",
@@ -89225,7 +90361,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-27 12:54",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "zighang:49d73df5-af90-49cc-9b28-ada8e2606cd6",
@@ -91558,7 +92694,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-26 19:20",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver23690164:3329381",
@@ -91575,7 +92711,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-26 19:20",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver18633550:70781",
@@ -91591,7 +92727,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-26 19:20",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "zighang:2eacad89-7ad8-4b79-89aa-c93712ecf37c",
@@ -93003,7 +94139,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-26 10:27",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver18633550:70776",
@@ -93019,7 +94155,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-26 10:27",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "zighang:969d0ae7-26a4-421f-b635-8d0483025d16",
@@ -95605,7 +96741,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-25 13:45",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver23690164:3329001",
@@ -95621,7 +96757,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-25 13:45",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver18633550:70774",
@@ -95637,7 +96773,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-25 13:45",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "zighang:e54a1e7c-07d9-4630-8d9b-24e1b47aa7a9",
@@ -97549,7 +98685,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-24 20:55",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver18633550:70771",
@@ -97565,7 +98701,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-24 20:55",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "yonsei:55459",
@@ -97604,22 +98740,6 @@
    "last_seen": "2026-12-24 22:06"
   },
   {
-   "uid": "naver23690164:3327947",
-   "source": "네카페·금융권 인턴",
-   "title": "[로버스트자산운용] 글로벌매크로운용팀 인턴 채용 (~12/09)",
-   "company": "로버스트자산운용",
-   "url": "https://cafe.naver.com/f-e/cafes/23690164/articles/3327947",
-   "deadline": "2026-12-09",
-   "posted": "2026-11-23",
-   "tags": [],
-   "categories": [
-    "금융권"
-   ],
-   "intern": true,
-   "first_seen": "2026-11-23 22:56",
-   "last_seen": "2026-12-29 13:06"
-  },
-  {
    "uid": "naver18633550:70767",
    "source": "네카페·컨설팅 RA",
    "title": "[Kearney Korea] RA(인턴) 모집 공고 (리서치) (#449)",
@@ -97633,7 +98753,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-23 22:56",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver18633550:70766",
@@ -97649,7 +98769,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-23 22:56",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver18633550:70765",
@@ -97665,7 +98785,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-23 22:56",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver18633550:70764",
@@ -97682,7 +98802,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-23 22:56",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver18633550:70763",
@@ -97698,7 +98818,7 @@
    ],
    "intern": false,
    "first_seen": "2026-11-23 22:56",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver18633550:70762",
@@ -97714,7 +98834,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-23 22:56",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver18633550:70761",
@@ -97732,7 +98852,7 @@
    ],
    "intern": false,
    "first_seen": "2026-11-23 22:56",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver18633550:70760",
@@ -97748,7 +98868,7 @@
    ],
    "intern": false,
    "first_seen": "2026-11-23 11:08",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "jobkorea:50412029",
@@ -97770,22 +98890,6 @@
    "last_seen": "2026-12-17 19:44"
   },
   {
-   "uid": "naver23690164:3327341",
-   "source": "네카페·금융권 인턴",
-   "title": "[모아저축은행] 2027년 상반기 채용연계형 인턴 공개 모집 (~11/29)",
-   "company": "모아저축은행",
-   "url": "https://cafe.naver.com/f-e/cafes/23690164/articles/3327341",
-   "deadline": "2026-11-29",
-   "posted": "2026-11-21",
-   "tags": [],
-   "categories": [
-    "금융권"
-   ],
-   "intern": true,
-   "first_seen": "2026-11-21 18:05",
-   "last_seen": "2026-12-29 13:06"
-  },
-  {
    "uid": "naver18633550:70756",
    "source": "네카페·컨설팅 RA",
    "title": "[긴급/PwC] 프로젝트 인턴 채용 (#441)",
@@ -97799,7 +98903,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-21 18:05",
-   "last_seen": "2026-12-29 13:06"
+   "last_seen": "2026-12-29 23:25"
   },
   {
    "uid": "naver18633550:70753",
