@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29 05:32",
+ "updated": "2026-12-29 13:06",
  "sources": {
   "성균관대": {
    "ok": false,
    "count": 0,
-   "fails": 13,
-   "checked": "2026-12-29 05:32",
+   "fails": 14,
+   "checked": "2026-12-29 13:06",
    "last_ok": "2026-12-25 21:56",
    "error": "ConnectTimeout: HTTPSConnectionPool(host='job.skku.edu', port=443): Max retries exceeded with url: /Recruit/RecruitInternList.aspx (Caused by ConnectTimeoutError(<HTTPSConnection(host='job.skku.edu', "
   },
@@ -13,47 +13,47 @@
    "ok": true,
    "count": 1,
    "fails": 0,
-   "checked": "2026-12-29 05:32",
-   "last_ok": "2026-12-29 05:32",
+   "checked": "2026-12-29 13:06",
+   "last_ok": "2026-12-29 13:06",
    "error": ""
   },
   "네카페·금융권 인턴": {
    "ok": true,
    "count": 50,
    "fails": 0,
-   "checked": "2026-12-29 05:32",
-   "last_ok": "2026-12-29 05:32",
+   "checked": "2026-12-29 13:06",
+   "last_ok": "2026-12-29 13:06",
    "error": ""
   },
   "네카페·컨설팅 RA": {
    "ok": true,
    "count": 50,
    "fails": 0,
-   "checked": "2026-12-29 05:32",
-   "last_ok": "2026-12-29 05:32",
+   "checked": "2026-12-29 13:06",
+   "last_ok": "2026-12-29 13:06",
    "error": ""
   },
   "금융투자협회": {
-   "ok": true,
-   "count": 2,
-   "fails": 0,
-   "checked": "2026-12-29 05:32",
+   "ok": false,
+   "count": 0,
+   "fails": 1,
+   "checked": "2026-12-29 13:06",
    "last_ok": "2026-12-29 05:32",
-   "error": ""
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.kofia.or.kr', port=443): Max retries exceeded with url: /brd/m_96/list.do?page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.kofia.or.kr', p"
   },
   "링커리어": {
    "ok": true,
    "count": 44,
    "fails": 0,
-   "checked": "2026-12-29 05:32",
-   "last_ok": "2026-12-29 05:32",
+   "checked": "2026-12-29 13:06",
+   "last_ok": "2026-12-29 13:06",
    "error": ""
   },
   "연세대 MBA": {
    "ok": false,
    "count": 0,
-   "fails": 17,
-   "checked": "2026-12-29 05:32",
+   "fails": 18,
+   "checked": "2026-12-29 13:06",
    "last_ok": "2026-12-24 22:06",
    "error": "ConnectTimeout: HTTPSConnectionPool(host='mba.yonsei.ac.kr', port=443): Max retries exceeded with url: /mba/career/recruitment.do?article.offset=0&articleLimit=30 (Caused by ConnectTimeoutError(<HTTPS"
   },
@@ -61,44 +61,305 @@
    "ok": true,
    "count": 0,
    "fails": 0,
-   "checked": "2026-12-29 05:32",
-   "last_ok": "2026-12-29 05:32",
+   "checked": "2026-12-29 13:06",
+   "last_ok": "2026-12-29 13:06",
    "error": ""
   },
   "인디스워크": {
    "ok": true,
    "count": 50,
    "fails": 0,
-   "checked": "2026-12-29 05:32",
-   "last_ok": "2026-12-29 05:32",
+   "checked": "2026-12-29 13:06",
+   "last_ok": "2026-12-29 13:06",
    "error": ""
   },
   "잡코리아": {
-   "ok": true,
-   "count": 40,
-   "fails": 0,
-   "checked": "2026-12-29 05:32",
+   "ok": false,
+   "count": 0,
+   "fails": 1,
+   "checked": "2026-12-29 13:06",
    "last_ok": "2026-12-29 05:32",
-   "error": ""
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Theme/TemplateMainGnoList/entry-level-internship?rlistTab=0&rOrderTab=1&bpart_no=0&jobFilter=1"
   },
   "사람인": {
-   "ok": true,
-   "count": 20,
-   "fails": 0,
-   "checked": "2026-12-29 05:32",
+   "ok": false,
+   "count": 0,
+   "fails": 1,
+   "checked": "2026-12-29 13:06",
    "last_ok": "2026-12-29 05:32",
-   "error": ""
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.saramin.co.kr', port=443): Max retries exceeded with url: /zf_user/jobs/public/list?page=1&type=intern (Caused by ConnectTimeoutError(<HTTPSConnection(hos"
   },
   "직행": {
    "ok": false,
    "count": 0,
-   "fails": 49,
-   "checked": "2026-12-29 05:32",
+   "fails": 50,
+   "checked": "2026-12-29 13:06",
    "last_ok": "2026-12-16 10:49",
    "error": "RuntimeError: 공고 목록은 한 번에 50건, 1,000번째까지만 조회할 수 있습니다."
   }
  },
  "jobs": [
+  {
+   "uid": "naver23690164:3341630",
+   "source": "네카페·금융권 인턴",
+   "title": "[한국투자증권] 리서치본부 인턴 모집 공고 (~01/05)",
+   "company": "한국투자증권",
+   "url": "https://cafe.naver.com/f-e/cafes/23690164/articles/3341630",
+   "deadline": "2027-01-05",
+   "posted": "2026-12-29",
+   "tags": [],
+   "categories": [
+    "금융권"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 13:06",
+   "last_seen": "2026-12-29 13:06"
+  },
+  {
+   "uid": "naver23690164:3341617",
+   "source": "네카페·금융권 인턴",
+   "title": "[하나자산운용] 펀드오퍼레이션(운용지원) 채용 (인턴, 육아휴직 대체) (~01/10)",
+   "company": "하나자산운용",
+   "url": "https://cafe.naver.com/f-e/cafes/23690164/articles/3341617",
+   "deadline": "2027-01-10",
+   "posted": "2026-12-29",
+   "tags": [],
+   "categories": [
+    "금융권"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 13:06",
+   "last_seen": "2026-12-29 13:06"
+  },
+  {
+   "uid": "linkareer:374203",
+   "source": "링커리어",
+   "title": "[미국] 2006년 설립된 식품 제조 및 유통회사 생산라인 운영 및 관리 모집",
+   "company": "BCD Food, Inc.",
+   "url": "https://linkareer.com/activity/374203",
+   "deadline": "2027-03-29",
+   "posted": "",
+   "tags": [
+    "생산/공정관리"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 13:06",
+   "last_seen": "2026-12-29 13:06"
+  },
+  {
+   "uid": "linkareer:374200",
+   "source": "링커리어",
+   "title": "[미국] 미서부 토렌스 종합 물류 서비스 기업 수출입 오퍼레이션 채용",
+   "company": "TOBICA",
+   "url": "https://linkareer.com/activity/374200",
+   "deadline": "2027-03-29",
+   "posted": "",
+   "tags": [],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 13:06",
+   "last_seen": "2026-12-29 13:06"
+  },
+  {
+   "uid": "linkareer:374193",
+   "source": "링커리어",
+   "title": "[네이버랩스] 극한 환경을 위한 로봇 구동팩/냉각 시스템 개발 (인턴십)",
+   "company": "네이버랩스",
+   "url": "https://linkareer.com/activity/374193",
+   "deadline": "2027-01-17",
+   "posted": "",
+   "tags": [
+    "기계설계/CAD"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 13:06",
+   "last_seen": "2026-12-29 13:06"
+  },
+  {
+   "uid": "linkareer:374192",
+   "source": "링커리어",
+   "title": "[미국] 전기차 충전 인프라 전문기업(롯데이노베이트 자회사) IT프로그래머 모집",
+   "company": "EVSIS America",
+   "url": "https://linkareer.com/activity/374192",
+   "deadline": "2027-03-29",
+   "posted": "",
+   "tags": [],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 13:06",
+   "last_seen": "2026-12-29 13:06"
+  },
+  {
+   "uid": "linkareer:374164",
+   "source": "링커리어",
+   "title": "[네이버웹툰] Marketing Content Design (체험형 인턴)",
+   "company": "네이버웹툰",
+   "url": "https://linkareer.com/activity/374164",
+   "deadline": "2027-01-10",
+   "posted": "",
+   "tags": [],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 13:06",
+   "last_seen": "2026-12-29 13:06"
+  },
+  {
+   "uid": "linkareer:374161",
+   "source": "링커리어",
+   "title": "[네이버웹툰] 소셜 콘텐츠 기획 및 제작 (체험형 인턴)",
+   "company": "네이버웹툰",
+   "url": "https://linkareer.com/activity/374161",
+   "deadline": "2027-01-17",
+   "posted": "",
+   "tags": [
+    "SNS/콘텐츠마케팅"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 13:06",
+   "last_seen": "2026-12-29 13:06"
+  },
+  {
+   "uid": "linkareer:374158",
+   "source": "링커리어",
+   "title": "퍼포먼스 마케터 (인턴)",
+   "company": "팀스파르타",
+   "url": "https://linkareer.com/activity/374158",
+   "deadline": "2027-03-29",
+   "posted": "",
+   "tags": [
+    "디지털/퍼포먼스마케팅",
+    "SNS/콘텐츠마케팅"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 13:06",
+   "last_seen": "2026-12-29 13:06"
+  },
+  {
+   "uid": "linkareer:374150",
+   "source": "링커리어",
+   "title": "글로벌 뷰티 콘텐츠 마케터 (전환형 인턴)",
+   "company": "주식회사 넥스트젠에이아이",
+   "url": "https://linkareer.com/activity/374150",
+   "deadline": "2027-01-08",
+   "posted": "",
+   "tags": [
+    "브랜드마케팅",
+    "SNS/콘텐츠마케팅"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 13:06",
+   "last_seen": "2026-12-29 13:06"
+  },
+  {
+   "uid": "linkareer:374144",
+   "source": "링커리어",
+   "title": "[BGF로지스] 12월 프레시센터 채용연계형 인턴 수시채용",
+   "company": "BGF로지스",
+   "url": "https://linkareer.com/activity/374144",
+   "deadline": "2027-01-05",
+   "posted": "",
+   "tags": [
+    "물류/SCM관리"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 13:06",
+   "last_seen": "2026-12-29 13:06"
+  },
+  {
+   "uid": "linkareer:374137",
+   "source": "링커리어",
+   "title": "[카카오뱅크] 청소년 서비스 기획 어시스턴트 (체험형 인턴)",
+   "company": "카카오뱅크",
+   "url": "https://linkareer.com/activity/374137",
+   "deadline": "2027-01-11",
+   "posted": "",
+   "tags": [
+    "서비스기획/운영"
+   ],
+   "categories": [
+    "금융권"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 13:06",
+   "last_seen": "2026-12-29 13:06"
+  },
+  {
+   "uid": "linkareer:374119",
+   "source": "링커리어",
+   "title": "AML 운영 담당자 - 인턴",
+   "company": "주식회사 트래블월렛",
+   "url": "https://linkareer.com/activity/374119",
+   "deadline": "2027-03-29",
+   "posted": "",
+   "tags": [],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 13:06",
+   "last_seen": "2026-12-29 13:06"
+  },
+  {
+   "uid": "linkareer:374118",
+   "source": "링커리어",
+   "title": "[ANUA] 글로벌 SCM&물류 운영 인턴 (발주·수출)",
+   "company": "주식회사 더파운더즈",
+   "url": "https://linkareer.com/activity/374118",
+   "deadline": "2027-03-29",
+   "posted": "",
+   "tags": [
+    "물류/SCM관리"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 13:06",
+   "last_seen": "2026-12-29 13:06"
+  },
+  {
+   "uid": "linkareer:373967",
+   "source": "링커리어",
+   "title": "[ADO House] AI 엔지니어링 인턴 (AI 에이전트 시스템 및 지속적 학습)",
+   "company": "에이디오하우스",
+   "url": "https://linkareer.com/activity/373967",
+   "deadline": "2027-01-15",
+   "posted": "",
+   "tags": [
+    "백엔드/서버개발",
+    "AI/ML엔지니어"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2026-12-29 13:06",
+   "last_seen": "2026-12-29 13:06"
+  },
   {
    "uid": "naver18633550:70882",
    "source": "네카페·컨설팅 RA",
@@ -113,7 +374,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-29 05:32",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "kofia:43716",
@@ -149,7 +410,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-29 05:32",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "linkareer:374066",
@@ -167,7 +428,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-29 05:32",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "linkareer:374063",
@@ -185,7 +446,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-29 05:32",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "linkareer:374059",
@@ -203,7 +464,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-29 05:32",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "linkareer:374058",
@@ -221,7 +482,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-29 05:32",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "linkareer:374054",
@@ -241,7 +502,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-29 05:32",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "linkareer:374053",
@@ -259,7 +520,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-29 05:32",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "linkareer:374037",
@@ -277,7 +538,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-29 05:32",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "linkareer:374033",
@@ -298,7 +559,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-29 05:32",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "linkareer:374032",
@@ -316,7 +577,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-29 05:32",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "linkareer:374024",
@@ -332,7 +593,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-29 05:32",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "jobkorea:50608087",
@@ -595,7 +856,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-28 18:13",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "linkareer:373985",
@@ -613,7 +874,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-28 18:13",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "linkareer:373956",
@@ -631,7 +892,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-28 18:13",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "linkareer:373916",
@@ -649,7 +910,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-28 18:13",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "linkareer:373905",
@@ -667,7 +928,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-28 18:13",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "linkareer:373895",
@@ -687,7 +948,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-28 18:13",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "linkareer:373894",
@@ -703,7 +964,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-28 18:13",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "linkareer:373893",
@@ -723,7 +984,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-28 18:13",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "linkareer:373890",
@@ -741,7 +1002,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-28 18:13",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "linkareer:373887",
@@ -759,7 +1020,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-28 18:13",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "linkareer:373885",
@@ -775,7 +1036,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-28 18:13",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "linkareer:373857",
@@ -793,7 +1054,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-28 18:13",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "linkareer:373842",
@@ -809,7 +1070,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-28 18:13",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "linkareer:373840",
@@ -833,7 +1094,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-28 18:13",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "linkareer:373837",
@@ -849,7 +1110,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-28 18:13",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "linkareer:373833",
@@ -867,7 +1128,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-28 18:13",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "linkareer:373827",
@@ -2061,7 +2322,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-28 10:54",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver18633550:70880",
@@ -2077,7 +2338,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-28 10:54",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "linkareer:373817",
@@ -2828,7 +3089,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-28 06:48",
-   "last_seen": "2026-12-28 18:13"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:437102",
@@ -2848,7 +3109,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-28 06:48",
-   "last_seen": "2026-12-28 18:13"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:437100",
@@ -2869,7 +3130,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-28 06:48",
-   "last_seen": "2026-12-28 18:13"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:437097",
@@ -2889,7 +3150,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-28 06:48",
-   "last_seen": "2026-12-28 18:13"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:437095",
@@ -2909,7 +3170,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-28 06:48",
-   "last_seen": "2026-12-28 18:13"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:437093",
@@ -2929,7 +3190,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-28 06:48",
-   "last_seen": "2026-12-28 18:13"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:437090",
@@ -2950,7 +3211,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-28 06:48",
-   "last_seen": "2026-12-28 18:13"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:437088",
@@ -2971,7 +3232,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-28 06:48",
-   "last_seen": "2026-12-28 18:13"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:437085",
@@ -2991,7 +3252,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-28 06:48",
-   "last_seen": "2026-12-28 18:13"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:437083",
@@ -3011,7 +3272,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-28 06:48",
-   "last_seen": "2026-12-28 18:13"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:437081",
@@ -3031,7 +3292,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-28 06:48",
-   "last_seen": "2026-12-28 18:13"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:437077",
@@ -3051,7 +3312,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-28 06:48",
-   "last_seen": "2026-12-28 18:13"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "jobkorea:50579313",
@@ -3147,7 +3408,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-27 12:54",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:437073",
@@ -3167,7 +3428,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-27 12:54",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:437070",
@@ -3187,7 +3448,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-27 12:54",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:437068",
@@ -3207,7 +3468,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-27 12:54",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:437065",
@@ -3227,7 +3488,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-27 12:54",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:437063",
@@ -3247,7 +3508,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-27 12:54",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:437060",
@@ -3267,7 +3528,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-27 12:54",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:437058",
@@ -3287,7 +3548,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-27 12:54",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:437056",
@@ -3307,7 +3568,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-27 12:54",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:437054",
@@ -3327,7 +3588,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-27 12:54",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:437052",
@@ -3348,7 +3609,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-27 12:54",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:437050",
@@ -3368,7 +3629,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-27 12:54",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:437048",
@@ -3389,7 +3650,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-27 12:54",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:437045",
@@ -3409,7 +3670,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-27 12:54",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:437041",
@@ -3429,7 +3690,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-27 12:54",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:437039",
@@ -3449,7 +3710,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-27 12:54",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:437037",
@@ -3469,7 +3730,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-27 12:54",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:437035",
@@ -3491,7 +3752,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-27 12:54",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:437033",
@@ -3512,7 +3773,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-27 12:54",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:437031",
@@ -3532,7 +3793,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-27 12:54",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:437028",
@@ -3552,7 +3813,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-27 12:54",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:437026",
@@ -3572,7 +3833,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-27 12:54",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:437024",
@@ -3592,7 +3853,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-27 12:54",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:437022",
@@ -3612,7 +3873,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-27 12:54",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:437020",
@@ -3632,7 +3893,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-27 12:54",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:437017",
@@ -3652,7 +3913,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-27 12:54",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:437015",
@@ -3672,7 +3933,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-27 12:54",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:437013",
@@ -3692,7 +3953,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-27 12:54",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:437011",
@@ -3712,7 +3973,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-27 12:54",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:437009",
@@ -3733,7 +3994,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-27 12:54",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:437006",
@@ -3753,7 +4014,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-27 12:54",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:437001",
@@ -3774,7 +4035,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-27 12:54",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:436998",
@@ -3795,7 +4056,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-27 12:54",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:436995",
@@ -3815,7 +4076,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-27 12:54",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:436993",
@@ -3835,7 +4096,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-27 12:54",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "linkareer:373735",
@@ -3893,7 +4154,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-26 08:39",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:436942",
@@ -3913,7 +4174,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-26 08:39",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:436940",
@@ -3932,7 +4193,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-26 08:39",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:436936",
@@ -4069,7 +4330,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-26 04:31",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:436796",
@@ -5321,7 +5582,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-25 04:44",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:436928",
@@ -6586,7 +6847,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver23690164:3340413",
@@ -6602,7 +6863,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver18633550:70873",
@@ -6619,7 +6880,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "kofia:43690",
@@ -8471,7 +8732,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 13:36",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:436093",
@@ -9468,7 +9729,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 07:29",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "saramin:55915438",
@@ -9658,7 +9919,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 01:59",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "jobkorea:50590156",
@@ -9932,7 +10193,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-23 17:12",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver23690164:3340054",
@@ -9948,7 +10209,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-23 17:12",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver23690164:3340027",
@@ -9964,7 +10225,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-23 17:12",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver23690164:3340014",
@@ -9980,7 +10241,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-23 17:12",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver23690164:3339998",
@@ -9996,7 +10257,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-23 17:12",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "jobkorea:50589854",
@@ -12695,7 +12956,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-23 03:39",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "jobkorea:50574862",
@@ -15582,7 +15843,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-21 20:27",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver23690164:3339350",
@@ -15598,7 +15859,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-21 20:27",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver23690164:3339340",
@@ -15615,7 +15876,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-21 20:27",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver18633550:70865",
@@ -15631,7 +15892,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-21 20:27",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "skku:165816",
@@ -16757,7 +17018,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-21 12:39",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:435609",
@@ -18800,7 +19061,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-19 16:20",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:432261",
@@ -22021,7 +22282,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-18 16:39",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver23690164:3338389",
@@ -22037,7 +22298,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-18 16:39",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:432146",
@@ -22225,7 +22486,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-18 16:39",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "skku:165792",
@@ -24656,7 +24917,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-17 19:44",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver18633550:70854",
@@ -24672,7 +24933,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-17 19:44",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver18633550:70853",
@@ -24688,7 +24949,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-17 19:44",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:430231",
@@ -26062,7 +26323,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-17 11:09",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:431774",
@@ -27459,7 +27720,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-17 06:59",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "linkareer:371695",
@@ -27512,7 +27773,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-16 22:05",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:430040",
@@ -31118,7 +31379,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-16 10:49",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver18633550:70846",
@@ -31134,7 +31395,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-16 10:49",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver18633550:70845",
@@ -31150,7 +31411,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-16 10:49",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "zighang:7d661c66-cb56-4de1-9dff-a748a203949e",
@@ -32806,7 +33067,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-15 13:21",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "zighang:9a54347b-8bab-4ccd-9b3c-8842c410b2e9",
@@ -36500,7 +36761,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-14 15:00",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver18633550:70842",
@@ -36516,7 +36777,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-14 15:00",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:430774",
@@ -43949,7 +44210,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-12 02:30",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "zighang:7b55a001-76cd-4f2f-832f-ca5b11d7b92c",
@@ -49281,7 +49542,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-11 09:59",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "zighang:a970bba5-81de-4b9b-a67b-c029ba7f8310",
@@ -50804,7 +51065,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-10 15:02",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver23690164:3335331",
@@ -50820,7 +51081,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-10 15:02",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver18633550:70832",
@@ -50836,7 +51097,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-10 15:02",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver18633550:70829",
@@ -50852,7 +51113,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-10 15:02",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "inthiswork:429760",
@@ -54321,7 +54582,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-09 23:06",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver23690164:3334826",
@@ -54337,7 +54598,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-09 23:06",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver18633550:70828",
@@ -54353,7 +54614,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-09 23:06",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver18633550:70827",
@@ -54369,7 +54630,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-09 23:06",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "careerjump:334",
@@ -59696,7 +59957,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-08 21:43",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver18633550:70824",
@@ -59712,7 +59973,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-08 21:43",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "zighang:37ae9501-0f90-409b-980b-c79ed241468e",
@@ -67063,7 +67324,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver18633550:70817",
@@ -67079,7 +67340,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver18633550:70814",
@@ -67095,7 +67356,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "zighang:725d2d0d-1134-4acb-9a9e-3529f7e82316",
@@ -69663,426 +69924,6 @@
    "last_seen": "2026-12-08 21:43"
   },
   {
-   "uid": "linkareer:369637",
-   "source": "링커리어",
-   "title": "[우아한청년들/배달의민족] 영상 콘텐츠 제작 인턴 모집(신입)",
-   "company": "주식회사 우아한청년들",
-   "url": "https://linkareer.com/activity/369637",
-   "deadline": "2027-03-07",
-   "posted": "",
-   "tags": [],
-   "categories": [
-    "기타"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-08 10:06"
-  },
-  {
-   "uid": "linkareer:369634",
-   "source": "링커리어",
-   "title": "[피알원] 디지털 PR 인턴 채용",
-   "company": "피알원",
-   "url": "https://linkareer.com/activity/369634",
-   "deadline": "2027-03-07",
-   "posted": "",
-   "tags": [
-    "디지털/퍼포먼스마케팅",
-    "SNS/콘텐츠마케팅",
-    "광고기획/AE",
-    "PR/홍보"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-08 10:06"
-  },
-  {
-   "uid": "linkareer:369626",
-   "source": "링커리어",
-   "title": "[베이직스] CEO Staff 인턴 채용 (6개월)",
-   "company": "베이직스(주)",
-   "url": "https://linkareer.com/activity/369626",
-   "deadline": "2027-03-07",
-   "posted": "",
-   "tags": [
-    "마케팅기획/전략",
-    "SNS/콘텐츠마케팅",
-    "시장조사/리서치"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-08 10:06"
-  },
-  {
-   "uid": "linkareer:369618",
-   "source": "링커리어",
-   "title": "[디노티시아] [Strategy] 전략 (인턴)",
-   "company": "디노티시아",
-   "url": "https://linkareer.com/activity/369618",
-   "deadline": "2027-03-07",
-   "posted": "",
-   "tags": [
-    "경영기획/전략"
-   ],
-   "categories": [
-    "전략기획"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-08 10:06"
-  },
-  {
-   "uid": "linkareer:369616",
-   "source": "링커리어",
-   "title": "2027 동계 체험형 인턴 채용",
-   "company": "고레로보틱스 주식회사",
-   "url": "https://linkareer.com/activity/369616",
-   "deadline": "2027-03-07",
-   "posted": "",
-   "tags": [],
-   "categories": [
-    "기타"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-08 10:06"
-  },
-  {
-   "uid": "linkareer:369615",
-   "source": "링커리어",
-   "title": "[전략기획실] AI 비즈니스 전략 인턴 (채용 연계형)",
-   "company": "올리브인터내셔널",
-   "url": "https://linkareer.com/activity/369615",
-   "deadline": "2027-03-07",
-   "posted": "",
-   "tags": [
-    "경영기획/전략",
-    "사업기획/신규사업"
-   ],
-   "categories": [
-    "전략기획"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-08 10:06"
-  },
-  {
-   "uid": "linkareer:369602",
-   "source": "링커리어",
-   "title": "[마카롱팩토리/마이클] 비즈니스 매니저 (전환형 인턴)",
-   "company": "주식회사 마카롱팩토리",
-   "url": "https://linkareer.com/activity/369602",
-   "deadline": "2027-03-07",
-   "posted": "",
-   "tags": [
-    "경영기획/전략",
-    "사업기획/신규사업",
-    "서비스기획/운영"
-   ],
-   "categories": [
-    "전략기획"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-08 10:06"
-  },
-  {
-   "uid": "linkareer:369586",
-   "source": "링커리어",
-   "title": "[위버케어] [인턴] 중화권 마케터",
-   "company": "위버케어",
-   "url": "https://linkareer.com/activity/369586",
-   "deadline": "2027-03-07",
-   "posted": "",
-   "tags": [],
-   "categories": [
-    "기타"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-08 10:06"
-  },
-  {
-   "uid": "linkareer:369582",
-   "source": "링커리어",
-   "title": "[미국] 에어프레미아 항공사 샌프란시스코 국제공항 공항지상직 인턴 모집",
-   "company": "Air Premia, Inc.",
-   "url": "https://linkareer.com/activity/369582",
-   "deadline": "2027-03-07",
-   "posted": "",
-   "tags": [],
-   "categories": [
-    "기타"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-08 10:06"
-  },
-  {
-   "uid": "linkareer:369540",
-   "source": "링커리어",
-   "title": "[카카오페이] [어시스턴트] 상생사업 업무 지원",
-   "company": "카카오페이",
-   "url": "https://linkareer.com/activity/369540",
-   "deadline": "2027-03-07",
-   "posted": "",
-   "tags": [
-    "경영기획/전략"
-   ],
-   "categories": [
-    "금융권",
-    "전략기획"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-08 10:06"
-  },
-  {
-   "uid": "linkareer:369537",
-   "source": "링커리어",
-   "title": "[코브코리아] Business Development & Operations Intern",
-   "company": "코브코리아",
-   "url": "https://linkareer.com/activity/369537",
-   "deadline": "2027-03-07",
-   "posted": "",
-   "tags": [
-    "경영기획/전략"
-   ],
-   "categories": [
-    "전략기획"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-08 10:06"
-  },
-  {
-   "uid": "linkareer:369535",
-   "source": "링커리어",
-   "title": "[카카오페이] [어시스턴트] 오프라인결제 마케팅 업무 지원",
-   "company": "카카오페이",
-   "url": "https://linkareer.com/activity/369535",
-   "deadline": "2027-03-07",
-   "posted": "",
-   "tags": [],
-   "categories": [
-    "금융권"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-08 10:06"
-  },
-  {
-   "uid": "linkareer:369531",
-   "source": "링커리어",
-   "title": "[카카오페이] [어시스턴트] 서비스 마케팅 업무 지원",
-   "company": "카카오페이",
-   "url": "https://linkareer.com/activity/369531",
-   "deadline": "2027-03-07",
-   "posted": "",
-   "tags": [],
-   "categories": [
-    "금융권"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-08 10:06"
-  },
-  {
-   "uid": "linkareer:369517",
-   "source": "링커리어",
-   "title": "[로크웰오토메이션코리아] EIT (Engineer-in-Training)",
-   "company": "로크웰오토메이션코리아",
-   "url": "https://linkareer.com/activity/369517",
-   "deadline": "2027-01-05",
-   "posted": "",
-   "tags": [],
-   "categories": [
-    "기타"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-08 10:06"
-  },
-  {
-   "uid": "linkareer:369513",
-   "source": "링커리어",
-   "title": "기술영업 신입 채용합니다.",
-   "company": "주식회사 코로보",
-   "url": "https://linkareer.com/activity/369513",
-   "deadline": "2026-12-31",
-   "posted": "",
-   "tags": [
-    "B2B영업",
-    "기술영업"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-08 10:06"
-  },
-  {
-   "uid": "linkareer:369506",
-   "source": "링커리어",
-   "title": "세무법인 B2B 세무 컨설턴트 1기 인턴 모집 (삼성동)",
-   "company": "세무법인 셜록택스",
-   "url": "https://linkareer.com/activity/369506",
-   "deadline": "2027-03-07",
-   "posted": "",
-   "tags": [
-    "경영분석/컨설팅"
-   ],
-   "categories": [
-    "전략기획"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-08 10:06"
-  },
-  {
-   "uid": "linkareer:369490",
-   "source": "링커리어",
-   "title": "[BAT(비에이티)] 콘텐츠 매니저",
-   "company": "BAT(비에이티)",
-   "url": "https://linkareer.com/activity/369490",
-   "deadline": "2027-03-07",
-   "posted": "",
-   "tags": [],
-   "categories": [
-    "기타"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-08 10:06"
-  },
-  {
-   "uid": "linkareer:369481",
-   "source": "링커리어",
-   "title": "[비즈테크아이] 경영관리실 재무/지원팀 신입 인턴(정규직 전환형) 채용",
-   "company": "비즈테크아이",
-   "url": "https://linkareer.com/activity/369481",
-   "deadline": "2026-12-31",
-   "posted": "",
-   "tags": [
-    "재무/IR"
-   ],
-   "categories": [
-    "전략기획"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-08 10:06"
-  },
-  {
-   "uid": "linkareer:369477",
-   "source": "링커리어",
-   "title": "[미국인턴/조지아주] 자동차 내·외장재 부품 제조사 - 영업지원/구매관리 인턴 각각 채용 (숙소 제공)",
-   "company": "Daeha America Corp",
-   "url": "https://linkareer.com/activity/369477",
-   "deadline": "2027-03-07",
-   "posted": "",
-   "tags": [],
-   "categories": [
-    "기타"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-08 10:06"
-  },
-  {
-   "uid": "linkareer:369472",
-   "source": "링커리어",
-   "title": "미 동부에 위치한 스시 전문 식품 제조&유통회사 비서 / 세일즈 / 마케팅 / 사무직 모집",
-   "company": "Sushi Maru",
-   "url": "https://linkareer.com/activity/369472",
-   "deadline": "2027-03-07",
-   "posted": "",
-   "tags": [],
-   "categories": [
-    "기타"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-08 10:06"
-  },
-  {
-   "uid": "linkareer:369468",
-   "source": "링커리어",
-   "title": "[미국인턴/오리건주] 신세계푸드 미국현지법인 - 식품생산관리/R&D 인턴 각각 채용",
-   "company": "Shinsegae Foods, Inc",
-   "url": "https://linkareer.com/activity/369468",
-   "deadline": "2027-03-07",
-   "posted": "",
-   "tags": [],
-   "categories": [
-    "기타"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-08 10:06"
-  },
-  {
-   "uid": "linkareer:369463",
-   "source": "링커리어",
-   "title": "[미국] 1998년 설립된 수산물 전문 유통회사 물류 오퍼레이션 모집",
-   "company": "Komolo",
-   "url": "https://linkareer.com/activity/369463",
-   "deadline": "2027-03-07",
-   "posted": "",
-   "tags": [],
-   "categories": [
-    "기타"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-08 10:06"
-  },
-  {
-   "uid": "linkareer:369453",
-   "source": "링커리어",
-   "title": "[조지피존슨코리아] 이벤트 마케팅 인턴 채용 (재학생, 졸업 예정자 가능)",
-   "company": "George P. Johnson Korea LLC.",
-   "url": "https://linkareer.com/activity/369453",
-   "deadline": "2026-12-31",
-   "posted": "",
-   "tags": [
-    "마케팅기획/전략",
-    "브랜드마케팅",
-    "전시/컨벤션"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-08 10:06"
-  },
-  {
-   "uid": "linkareer:369414",
-   "source": "링커리어",
-   "title": "[미국] 조지아주 여행사 Operation 채용",
-   "company": "JC TOUR&TRAVEL",
-   "url": "https://linkareer.com/activity/369414",
-   "deadline": "2027-03-07",
-   "posted": "",
-   "tags": [
-    "고객상담/CS"
-   ],
-   "categories": [
-    "기타"
-   ],
-   "intern": true,
-   "first_seen": "2026-12-07 19:52",
-   "last_seen": "2026-12-08 10:06"
-  },
-  {
    "uid": "jobkorea:50499406",
    "source": "잡코리아",
    "title": "(주)세스코 전문영업직 신입 채용 - 목포지역",
@@ -70362,7 +70203,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-07 10:41",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "zighang:6ededf03-ba2c-4229-9af0-b45d4a98e1db",
@@ -74891,7 +74732,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-04 16:03",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver23690164:3332822",
@@ -74907,7 +74748,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-04 16:03",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver23690164:3332791",
@@ -74923,7 +74764,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-04 16:03",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver23690164:3332705",
@@ -74939,7 +74780,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-04 16:03",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver23690164:3332676",
@@ -74956,7 +74797,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-04 16:03",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "zighang:c7e1450f-5a17-47e9-ad72-823351f35f5c",
@@ -77042,7 +76883,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-03 18:44",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "zighang:6dd9e847-a907-43c0-a7f8-8301721db3f7",
@@ -78569,7 +78410,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-02 16:29",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "zighang:72556282-333c-4cf8-bf3c-dd310f613747",
@@ -80350,7 +80191,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-02 16:29",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "yonsei:55509",
@@ -80420,7 +80261,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-01 18:12",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver23690164:3330908",
@@ -80436,7 +80277,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-01 18:12",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver23690164:3330901",
@@ -80452,7 +80293,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-01 18:12",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver23690164:3330889",
@@ -80468,7 +80309,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-01 18:12",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver23690164:3330880",
@@ -80484,7 +80325,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-01 18:12",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver18633550:70797",
@@ -80500,7 +80341,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-01 18:12",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver18633550:70795",
@@ -80516,7 +80357,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-01 18:12",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver18633550:70794",
@@ -80532,7 +80373,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-01 18:12",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "zighang:2aa5e124-7816-4c85-8ae9-4090f61ce8dc",
@@ -82468,7 +82309,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-01 03:05",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver18633550:70792",
@@ -82484,7 +82325,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-01 03:05",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "zighang:e8b03de8-2b3f-4d71-b2d3-1b87acd73481",
@@ -83662,7 +83503,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-30 14:45",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver23690164:3330520",
@@ -83678,7 +83519,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-30 14:45",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver18633550:70791",
@@ -83694,7 +83535,7 @@
    ],
    "intern": false,
    "first_seen": "2026-11-30 14:45",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "zighang:e0e524e9-167e-48ea-93b4-4ffb278fb4b6",
@@ -85972,7 +85813,7 @@
    ],
    "intern": false,
    "first_seen": "2026-11-28 14:55",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver18633550:70786",
@@ -85988,7 +85829,7 @@
    ],
    "intern": false,
    "first_seen": "2026-11-28 14:55",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "zighang:d72e9ba4-b9e9-4f54-83b9-d61124573b71",
@@ -87944,7 +87785,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-27 22:25",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver18633550:70785",
@@ -87960,7 +87801,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-27 22:25",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver18633550:70784",
@@ -87976,7 +87817,7 @@
    ],
    "intern": false,
    "first_seen": "2026-11-27 22:25",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "zighang:1cf24b7b-8810-4eca-b94c-87a2b0bcca23",
@@ -89368,7 +89209,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-27 12:54",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver18633550:70782",
@@ -89384,7 +89225,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-27 12:54",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "zighang:49d73df5-af90-49cc-9b28-ada8e2606cd6",
@@ -91717,7 +91558,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-26 19:20",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver23690164:3329381",
@@ -91734,7 +91575,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-26 19:20",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver18633550:70781",
@@ -91750,7 +91591,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-26 19:20",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "zighang:2eacad89-7ad8-4b79-89aa-c93712ecf37c",
@@ -93162,7 +93003,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-26 10:27",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver18633550:70776",
@@ -93178,7 +93019,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-26 10:27",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "zighang:969d0ae7-26a4-421f-b635-8d0483025d16",
@@ -95764,7 +95605,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-25 13:45",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver23690164:3329001",
@@ -95780,7 +95621,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-25 13:45",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver18633550:70774",
@@ -95796,7 +95637,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-25 13:45",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "zighang:e54a1e7c-07d9-4630-8d9b-24e1b47aa7a9",
@@ -97708,7 +97549,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-24 20:55",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver18633550:70771",
@@ -97724,7 +97565,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-24 20:55",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "yonsei:55459",
@@ -97776,7 +97617,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-23 22:56",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver18633550:70767",
@@ -97792,7 +97633,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-23 22:56",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver18633550:70766",
@@ -97808,7 +97649,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-23 22:56",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver18633550:70765",
@@ -97824,7 +97665,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-23 22:56",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver18633550:70764",
@@ -97841,7 +97682,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-23 22:56",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver18633550:70763",
@@ -97857,7 +97698,7 @@
    ],
    "intern": false,
    "first_seen": "2026-11-23 22:56",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver18633550:70762",
@@ -97873,7 +97714,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-23 22:56",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver18633550:70761",
@@ -97891,7 +97732,7 @@
    ],
    "intern": false,
    "first_seen": "2026-11-23 22:56",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver18633550:70760",
@@ -97907,7 +97748,7 @@
    ],
    "intern": false,
    "first_seen": "2026-11-23 11:08",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "jobkorea:50412029",
@@ -97942,39 +97783,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-21 18:05",
-   "last_seen": "2026-12-29 05:32"
-  },
-  {
-   "uid": "naver23690164:3327326",
-   "source": "네카페·금융권 인턴",
-   "title": "[카카오뱅크] AI 프로덕트 디자이너 (채용연계형 인턴) 채용 (~12/04)",
-   "company": "카카오뱅크",
-   "url": "https://cafe.naver.com/f-e/cafes/23690164/articles/3327326",
-   "deadline": "2026-12-04",
-   "posted": "2026-11-21",
-   "tags": [],
-   "categories": [
-    "금융권"
-   ],
-   "intern": true,
-   "first_seen": "2026-11-21 18:05",
-   "last_seen": "2026-12-29 05:32"
-  },
-  {
-   "uid": "naver23690164:3327325",
-   "source": "네카페·금융권 인턴",
-   "title": "[카카오뱅크] AI Native 인증 서비스 기획자 (채용연계형 인턴) 채용 (~12/07)",
-   "company": "카카오뱅크",
-   "url": "https://cafe.naver.com/f-e/cafes/23690164/articles/3327325",
-   "deadline": "2026-12-07",
-   "posted": "2026-11-21",
-   "tags": [],
-   "categories": [
-    "금융권"
-   ],
-   "intern": true,
-   "first_seen": "2026-11-21 18:05",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver18633550:70756",
@@ -97990,7 +97799,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-21 18:05",
-   "last_seen": "2026-12-29 05:32"
+   "last_seen": "2026-12-29 13:06"
   },
   {
    "uid": "naver18633550:70753",
@@ -98352,23 +98161,6 @@
    "intern": true,
    "first_seen": "2026-11-16 23:32",
    "last_seen": "2026-12-09 09:30"
-  },
-  {
-   "uid": "naver18633550:70725",
-   "source": "네카페·컨설팅 RA",
-   "title": "[Roland Berger] RA 채용 공고 (~ASAP, 영어 Fluent, 컨설팅 M&A 및 CDD 관련 유관 경험 우대) (#401)",
-   "company": "Roland Berger",
-   "url": "https://cafe.naver.com/f-e/cafes/18633550/articles/70725",
-   "deadline": "",
-   "posted": "2026-11-16",
-   "tags": [],
-   "categories": [
-    "금융권",
-    "전략기획"
-   ],
-   "intern": true,
-   "first_seen": "2026-11-16 23:32",
-   "last_seen": "2026-12-08 10:06"
   },
   {
    "uid": "naver23690164:3321424",
