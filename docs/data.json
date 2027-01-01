@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01 13:59",
+ "updated": "2027-01-01 23:22",
  "sources": {
   "성균관대": {
    "ok": false,
    "count": 0,
-   "fails": 24,
-   "checked": "2027-01-01 13:59",
+   "fails": 25,
+   "checked": "2027-01-01 23:22",
    "last_ok": "2026-12-25 21:56",
    "error": "ConnectTimeout: HTTPSConnectionPool(host='job.skku.edu', port=443): Max retries exceeded with url: /Recruit/RecruitInternList.aspx (Caused by ConnectTimeoutError(<HTTPSConnection(host='job.skku.edu', "
   },
@@ -13,31 +13,31 @@
    "ok": true,
    "count": 1,
    "fails": 0,
-   "checked": "2027-01-01 13:59",
-   "last_ok": "2027-01-01 13:59",
+   "checked": "2027-01-01 23:22",
+   "last_ok": "2027-01-01 23:22",
    "error": ""
   },
   "네카페·금융권 인턴": {
    "ok": true,
    "count": 50,
    "fails": 0,
-   "checked": "2027-01-01 13:59",
-   "last_ok": "2027-01-01 13:59",
+   "checked": "2027-01-01 23:22",
+   "last_ok": "2027-01-01 23:22",
    "error": ""
   },
   "네카페·컨설팅 RA": {
    "ok": true,
    "count": 50,
    "fails": 0,
-   "checked": "2027-01-01 13:59",
-   "last_ok": "2027-01-01 13:59",
+   "checked": "2027-01-01 23:22",
+   "last_ok": "2027-01-01 23:22",
    "error": ""
   },
   "금융투자협회": {
    "ok": false,
    "count": 0,
-   "fails": 1,
-   "checked": "2027-01-01 13:59",
+   "fails": 2,
+   "checked": "2027-01-01 23:22",
    "last_ok": "2027-01-01 08:03",
    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.kofia.or.kr', port=443): Max retries exceeded with url: /brd/m_96/list.do?page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.kofia.or.kr', p"
   },
@@ -45,15 +45,15 @@
    "ok": true,
    "count": 44,
    "fails": 0,
-   "checked": "2027-01-01 13:59",
-   "last_ok": "2027-01-01 13:59",
+   "checked": "2027-01-01 23:22",
+   "last_ok": "2027-01-01 23:22",
    "error": ""
   },
   "연세대 MBA": {
    "ok": false,
    "count": 0,
-   "fails": 28,
-   "checked": "2027-01-01 13:59",
+   "fails": 29,
+   "checked": "2027-01-01 23:22",
    "last_ok": "2026-12-24 22:06",
    "error": "ConnectTimeout: HTTPSConnectionPool(host='mba.yonsei.ac.kr', port=443): Max retries exceeded with url: /mba/career/recruitment.do?article.offset=0&articleLimit=30 (Caused by ConnectTimeoutError(<HTTPS"
   },
@@ -61,44 +61,187 @@
    "ok": true,
    "count": 0,
    "fails": 0,
-   "checked": "2027-01-01 13:59",
-   "last_ok": "2027-01-01 13:59",
+   "checked": "2027-01-01 23:22",
+   "last_ok": "2027-01-01 23:22",
    "error": ""
   },
   "인디스워크": {
    "ok": true,
    "count": 50,
    "fails": 0,
-   "checked": "2027-01-01 13:59",
-   "last_ok": "2027-01-01 13:59",
+   "checked": "2027-01-01 23:22",
+   "last_ok": "2027-01-01 23:22",
    "error": ""
   },
   "잡코리아": {
    "ok": true,
    "count": 40,
    "fails": 0,
-   "checked": "2027-01-01 13:59",
-   "last_ok": "2027-01-01 13:59",
+   "checked": "2027-01-01 23:22",
+   "last_ok": "2027-01-01 23:22",
    "error": ""
   },
   "사람인": {
    "ok": true,
    "count": 20,
    "fails": 0,
-   "checked": "2027-01-01 13:59",
-   "last_ok": "2027-01-01 13:59",
+   "checked": "2027-01-01 23:22",
+   "last_ok": "2027-01-01 23:22",
    "error": ""
   },
   "직행": {
    "ok": false,
    "count": 0,
-   "fails": 60,
-   "checked": "2027-01-01 13:59",
+   "fails": 61,
+   "checked": "2027-01-01 23:22",
    "last_ok": "2026-12-16 10:49",
    "error": "RuntimeError: 공고 목록은 한 번에 50건, 1,000번째까지만 조회할 수 있습니다."
   }
  },
  "jobs": [
+  {
+   "uid": "inthiswork:438272",
+   "source": "인디스워크",
+   "title": "팀스파르타｜Growth Manager (체험형 인턴)",
+   "company": "팀스파르타",
+   "url": "https://inthiswork.com/archives/438272",
+   "deadline": "",
+   "posted": "2026-12-31",
+   "tags": [
+    "스타트업",
+    "영업",
+    "채용시마감"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2027-01-01 23:22",
+   "last_seen": "2027-01-01 23:22"
+  },
+  {
+   "uid": "inthiswork:438270",
+   "source": "인디스워크",
+   "title": "올리브인터내셔널｜[SCM본부] 물류 운영 지원 인턴 (채용연계형)",
+   "company": "올리브인터내셔널",
+   "url": "https://inthiswork.com/archives/438270",
+   "deadline": "",
+   "posted": "2026-12-31",
+   "tags": [
+    "물류무역구매",
+    "스타트업",
+    "채용시마감"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2027-01-01 23:22",
+   "last_seen": "2027-01-01 23:22"
+  },
+  {
+   "uid": "inthiswork:438268",
+   "source": "인디스워크",
+   "title": "트루엔｜IoT 서버 개발(신입/경력)",
+   "company": "트루엔",
+   "url": "https://inthiswork.com/archives/438268",
+   "deadline": "",
+   "posted": "2026-12-31",
+   "tags": [
+    "IT개발"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": false,
+   "first_seen": "2027-01-01 23:22",
+   "last_seen": "2027-01-01 23:22"
+  },
+  {
+   "uid": "inthiswork:438264",
+   "source": "인디스워크",
+   "title": "더퓨어랩｜일본 이커머스 AMD 인턴(전환형)/경력",
+   "company": "더퓨어랩",
+   "url": "https://inthiswork.com/archives/438264",
+   "deadline": "",
+   "posted": "2026-12-31",
+   "tags": [
+    "스타트업",
+    "해외사업",
+    "채용시마감",
+    "MD커머스"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2027-01-01 23:22",
+   "last_seen": "2027-01-01 23:22"
+  },
+  {
+   "uid": "inthiswork:438262",
+   "source": "인디스워크",
+   "title": "더그로스｜[글로우엠] 품질관리 인턴",
+   "company": "더그로스",
+   "url": "https://inthiswork.com/archives/438262",
+   "deadline": "",
+   "posted": "2026-12-31",
+   "tags": [
+    "기계",
+    "스타트업",
+    "화학재료",
+    "전기전자",
+    "채용시마감"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2027-01-01 23:22",
+   "last_seen": "2027-01-01 23:22"
+  },
+  {
+   "uid": "inthiswork:438260",
+   "source": "인디스워크",
+   "title": "에이피알｜[마케팅] 글로벌 틱톡샵 마케팅 채용연계형 인턴사원 모집 (스페인/독일/이탈리아 등)",
+   "company": "에이피알",
+   "url": "https://inthiswork.com/archives/438260",
+   "deadline": "",
+   "posted": "2026-12-31",
+   "tags": [
+    "마케팅홍보",
+    "스타트업",
+    "해외사업",
+    "채용시마감"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "intern": true,
+   "first_seen": "2027-01-01 23:22",
+   "last_seen": "2027-01-01 23:22"
+  },
+  {
+   "uid": "inthiswork:438257",
+   "source": "인디스워크",
+   "title": "태웅로직스｜AX전략팀 신입/경력 채용",
+   "company": "태웅로직스",
+   "url": "https://inthiswork.com/archives/438257",
+   "deadline": "",
+   "posted": "2026-12-31",
+   "tags": [
+    "데이터분석",
+    "물류무역구매",
+    "IT개발",
+    "전략기획"
+   ],
+   "categories": [
+    "전략기획"
+   ],
+   "intern": false,
+   "first_seen": "2027-01-01 23:22",
+   "last_seen": "2027-01-01 23:22"
+  },
   {
    "uid": "inthiswork:438253",
    "source": "인디스워크",
@@ -116,7 +259,7 @@
    ],
    "intern": true,
    "first_seen": "2027-01-01 08:03",
-   "last_seen": "2027-01-01 08:03"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:438249",
@@ -139,7 +282,7 @@
    ],
    "intern": false,
    "first_seen": "2027-01-01 08:03",
-   "last_seen": "2027-01-01 08:03"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:438246",
@@ -158,7 +301,7 @@
    ],
    "intern": false,
    "first_seen": "2027-01-01 08:03",
-   "last_seen": "2027-01-01 08:03"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:438238",
@@ -182,7 +325,7 @@
    ],
    "intern": false,
    "first_seen": "2027-01-01 08:03",
-   "last_seen": "2027-01-01 08:03"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:438236",
@@ -204,7 +347,7 @@
    ],
    "intern": false,
    "first_seen": "2027-01-01 08:03",
-   "last_seen": "2027-01-01 08:03"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:438232",
@@ -223,7 +366,7 @@
    ],
    "intern": true,
    "first_seen": "2027-01-01 08:03",
-   "last_seen": "2027-01-01 08:03"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:438226",
@@ -248,7 +391,7 @@
    ],
    "intern": false,
    "first_seen": "2027-01-01 08:03",
-   "last_seen": "2027-01-01 08:03"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:438224",
@@ -268,7 +411,7 @@
    ],
    "intern": false,
    "first_seen": "2027-01-01 08:03",
-   "last_seen": "2027-01-01 08:03"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:438221",
@@ -288,7 +431,7 @@
    ],
    "intern": true,
    "first_seen": "2027-01-01 08:03",
-   "last_seen": "2027-01-01 08:03"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:438217",
@@ -311,7 +454,7 @@
    ],
    "intern": false,
    "first_seen": "2027-01-01 08:03",
-   "last_seen": "2027-01-01 08:03"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:438215",
@@ -331,7 +474,7 @@
    ],
    "intern": false,
    "first_seen": "2027-01-01 08:03",
-   "last_seen": "2027-01-01 08:03"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:438213",
@@ -350,7 +493,7 @@
    ],
    "intern": true,
    "first_seen": "2027-01-01 08:03",
-   "last_seen": "2027-01-01 08:03"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:438203",
@@ -371,7 +514,7 @@
    ],
    "intern": false,
    "first_seen": "2027-01-01 08:03",
-   "last_seen": "2027-01-01 08:03"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:438199",
@@ -389,7 +532,7 @@
    ],
    "intern": false,
    "first_seen": "2027-01-01 08:03",
-   "last_seen": "2027-01-01 08:03"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:438195",
@@ -408,7 +551,7 @@
    ],
    "intern": false,
    "first_seen": "2027-01-01 08:03",
-   "last_seen": "2027-01-01 08:03"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:438193",
@@ -428,7 +571,7 @@
    ],
    "intern": false,
    "first_seen": "2027-01-01 08:03",
-   "last_seen": "2027-01-01 08:03"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:438172",
@@ -447,7 +590,7 @@
    ],
    "intern": false,
    "first_seen": "2027-01-01 08:03",
-   "last_seen": "2027-01-01 08:03"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:438190",
@@ -466,7 +609,7 @@
    ],
    "intern": false,
    "first_seen": "2027-01-01 08:03",
-   "last_seen": "2027-01-01 08:03"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:438188",
@@ -485,7 +628,7 @@
    ],
    "intern": false,
    "first_seen": "2027-01-01 08:03",
-   "last_seen": "2027-01-01 08:03"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:438186",
@@ -504,7 +647,7 @@
    ],
    "intern": false,
    "first_seen": "2027-01-01 08:03",
-   "last_seen": "2027-01-01 08:03"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:438184",
@@ -524,7 +667,7 @@
    ],
    "intern": false,
    "first_seen": "2027-01-01 08:03",
-   "last_seen": "2027-01-01 08:03"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:438182",
@@ -544,7 +687,7 @@
    ],
    "intern": false,
    "first_seen": "2027-01-01 08:03",
-   "last_seen": "2027-01-01 08:03"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:438178",
@@ -564,7 +707,7 @@
    ],
    "intern": false,
    "first_seen": "2027-01-01 08:03",
-   "last_seen": "2027-01-01 08:03"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:438176",
@@ -584,7 +727,7 @@
    ],
    "intern": false,
    "first_seen": "2027-01-01 08:03",
-   "last_seen": "2027-01-01 08:03"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:438174",
@@ -604,7 +747,7 @@
    ],
    "intern": false,
    "first_seen": "2027-01-01 08:03",
-   "last_seen": "2027-01-01 08:03"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:438170",
@@ -624,7 +767,7 @@
    ],
    "intern": false,
    "first_seen": "2027-01-01 08:03",
-   "last_seen": "2027-01-01 08:03"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:438168",
@@ -642,7 +785,7 @@
    ],
    "intern": false,
    "first_seen": "2027-01-01 08:03",
-   "last_seen": "2027-01-01 08:03"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:438164",
@@ -661,7 +804,7 @@
    ],
    "intern": false,
    "first_seen": "2027-01-01 08:03",
-   "last_seen": "2027-01-01 08:03"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:438162",
@@ -681,7 +824,7 @@
    ],
    "intern": false,
    "first_seen": "2027-01-01 08:03",
-   "last_seen": "2027-01-01 08:03"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:438160",
@@ -701,7 +844,7 @@
    ],
    "intern": false,
    "first_seen": "2027-01-01 08:03",
-   "last_seen": "2027-01-01 08:03"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:438153",
@@ -723,7 +866,7 @@
    ],
    "intern": false,
    "first_seen": "2027-01-01 08:03",
-   "last_seen": "2027-01-01 08:03"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:438149",
@@ -744,7 +887,7 @@
    ],
    "intern": false,
    "first_seen": "2027-01-01 08:03",
-   "last_seen": "2027-01-01 08:03"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:438145",
@@ -765,7 +908,7 @@
    ],
    "intern": true,
    "first_seen": "2027-01-01 08:03",
-   "last_seen": "2027-01-01 08:03"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:438143",
@@ -789,7 +932,7 @@
    ],
    "intern": false,
    "first_seen": "2027-01-01 08:03",
-   "last_seen": "2027-01-01 08:03"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:438135",
@@ -811,7 +954,7 @@
    ],
    "intern": false,
    "first_seen": "2027-01-01 08:03",
-   "last_seen": "2027-01-01 08:03"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:438133",
@@ -829,7 +972,7 @@
    ],
    "intern": false,
    "first_seen": "2027-01-01 08:03",
-   "last_seen": "2027-01-01 08:03"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:438131",
@@ -851,7 +994,7 @@
    ],
    "intern": false,
    "first_seen": "2027-01-01 08:03",
-   "last_seen": "2027-01-01 08:03"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:438128",
@@ -873,7 +1016,7 @@
    ],
    "intern": true,
    "first_seen": "2027-01-01 08:03",
-   "last_seen": "2027-01-01 08:03"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:438125",
@@ -892,7 +1035,7 @@
    ],
    "intern": false,
    "first_seen": "2027-01-01 08:03",
-   "last_seen": "2027-01-01 08:03"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:438123",
@@ -911,7 +1054,7 @@
    ],
    "intern": false,
    "first_seen": "2027-01-01 08:03",
-   "last_seen": "2027-01-01 08:03"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:438120",
@@ -930,7 +1073,7 @@
    ],
    "intern": false,
    "first_seen": "2027-01-01 08:03",
-   "last_seen": "2027-01-01 08:03"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:438115",
@@ -948,7 +1091,7 @@
    ],
    "intern": false,
    "first_seen": "2027-01-01 08:03",
-   "last_seen": "2027-01-01 08:03"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:438110",
@@ -967,7 +1110,7 @@
    ],
    "intern": false,
    "first_seen": "2027-01-01 08:03",
-   "last_seen": "2027-01-01 08:03"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:438106",
@@ -1321,7 +1464,7 @@
    ],
    "intern": true,
    "first_seen": "2027-01-01 02:40",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "linkareer:374931",
@@ -1339,7 +1482,7 @@
    ],
    "intern": true,
    "first_seen": "2027-01-01 02:40",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "linkareer:374930",
@@ -1361,7 +1504,7 @@
    ],
    "intern": true,
    "first_seen": "2027-01-01 02:40",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "linkareer:374929",
@@ -1379,7 +1522,7 @@
    ],
    "intern": true,
    "first_seen": "2027-01-01 02:40",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "linkareer:374928",
@@ -1397,7 +1540,7 @@
    ],
    "intern": true,
    "first_seen": "2027-01-01 02:40",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "linkareer:374927",
@@ -1415,7 +1558,7 @@
    ],
    "intern": true,
    "first_seen": "2027-01-01 02:40",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "linkareer:374926",
@@ -1431,7 +1574,7 @@
    ],
    "intern": true,
    "first_seen": "2027-01-01 02:40",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "linkareer:374919",
@@ -1449,7 +1592,7 @@
    ],
    "intern": true,
    "first_seen": "2027-01-01 02:40",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "linkareer:374918",
@@ -1467,7 +1610,7 @@
    ],
    "intern": true,
    "first_seen": "2027-01-01 02:40",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "linkareer:374917",
@@ -1491,7 +1634,7 @@
    ],
    "intern": true,
    "first_seen": "2027-01-01 02:40",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "linkareer:374915",
@@ -1509,7 +1652,7 @@
    ],
    "intern": true,
    "first_seen": "2027-01-01 02:40",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "jobkorea:50618792",
@@ -1528,7 +1671,7 @@
    ],
    "intern": false,
    "first_seen": "2027-01-01 02:40",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "jobkorea:50625061",
@@ -1547,7 +1690,7 @@
    ],
    "intern": true,
    "first_seen": "2027-01-01 02:40",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "jobkorea:50618706",
@@ -1566,7 +1709,7 @@
    ],
    "intern": true,
    "first_seen": "2027-01-01 02:40",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "jobkorea:50618211",
@@ -1585,7 +1728,7 @@
    ],
    "intern": false,
    "first_seen": "2027-01-01 02:40",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "jobkorea:50602463",
@@ -1604,7 +1747,7 @@
    ],
    "intern": false,
    "first_seen": "2027-01-01 02:40",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "jobkorea:50624873",
@@ -1623,7 +1766,7 @@
    ],
    "intern": false,
    "first_seen": "2027-01-01 02:40",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "jobkorea:50626812",
@@ -1642,7 +1785,7 @@
    ],
    "intern": false,
    "first_seen": "2027-01-01 02:40",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "jobkorea:50626293",
@@ -1661,7 +1804,7 @@
    ],
    "intern": false,
    "first_seen": "2027-01-01 02:40",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "jobkorea:50626237",
@@ -1680,7 +1823,7 @@
    ],
    "intern": false,
    "first_seen": "2027-01-01 02:40",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "jobkorea:50626099",
@@ -1699,7 +1842,7 @@
    ],
    "intern": false,
    "first_seen": "2027-01-01 02:40",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "jobkorea:50626093",
@@ -1718,7 +1861,7 @@
    ],
    "intern": false,
    "first_seen": "2027-01-01 02:40",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "saramin:55972610",
@@ -1740,7 +1883,7 @@
    ],
    "intern": true,
    "first_seen": "2027-01-01 02:40",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "saramin:55972522",
@@ -1762,7 +1905,7 @@
    ],
    "intern": true,
    "first_seen": "2027-01-01 02:40",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "saramin:55972099",
@@ -1784,7 +1927,7 @@
    ],
    "intern": true,
    "first_seen": "2027-01-01 02:40",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "saramin:55971620",
@@ -1806,7 +1949,7 @@
    ],
    "intern": true,
    "first_seen": "2027-01-01 02:40",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "saramin:55971551",
@@ -1828,7 +1971,7 @@
    ],
    "intern": true,
    "first_seen": "2027-01-01 02:40",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "saramin:55971486",
@@ -1849,7 +1992,7 @@
    ],
    "intern": true,
    "first_seen": "2027-01-01 02:40",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "saramin:55971305",
@@ -1871,7 +2014,7 @@
    ],
    "intern": true,
    "first_seen": "2027-01-01 02:40",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "saramin:55971210",
@@ -1893,7 +2036,7 @@
    ],
    "intern": true,
    "first_seen": "2027-01-01 02:40",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "saramin:55971169",
@@ -1915,7 +2058,7 @@
    ],
    "intern": true,
    "first_seen": "2027-01-01 02:40",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "saramin:55971141",
@@ -1937,7 +2080,7 @@
    ],
    "intern": true,
    "first_seen": "2027-01-01 02:40",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "saramin:55971062",
@@ -1959,7 +2102,7 @@
    ],
    "intern": true,
    "first_seen": "2027-01-01 02:40",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "saramin:55970988",
@@ -1980,7 +2123,7 @@
    ],
    "intern": true,
    "first_seen": "2027-01-01 02:40",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "saramin:55970721",
@@ -2002,7 +2145,7 @@
    ],
    "intern": true,
    "first_seen": "2027-01-01 02:40",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "saramin:55970590",
@@ -2024,7 +2167,7 @@
    ],
    "intern": true,
    "first_seen": "2027-01-01 02:40",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "saramin:55970445",
@@ -2045,7 +2188,7 @@
    ],
    "intern": true,
    "first_seen": "2027-01-01 02:40",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "saramin:55970348",
@@ -2065,7 +2208,7 @@
    ],
    "intern": true,
    "first_seen": "2027-01-01 02:40",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "saramin:55970284",
@@ -2085,7 +2228,7 @@
    ],
    "intern": true,
    "first_seen": "2027-01-01 02:40",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "saramin:55970211",
@@ -2105,7 +2248,7 @@
    ],
    "intern": true,
    "first_seen": "2027-01-01 02:40",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "saramin:55970172",
@@ -2127,7 +2270,7 @@
    ],
    "intern": true,
    "first_seen": "2027-01-01 02:40",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "saramin:55970140",
@@ -2147,7 +2290,7 @@
    ],
    "intern": true,
    "first_seen": "2027-01-01 02:40",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver23690164:3342418",
@@ -2163,7 +2306,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-31 17:53",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver23690164:3342410",
@@ -2179,7 +2322,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-31 17:53",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "linkareer:374912",
@@ -2198,7 +2341,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-31 17:53",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "linkareer:374901",
@@ -2214,7 +2357,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-31 17:53",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "linkareer:374898",
@@ -2230,7 +2373,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-31 17:53",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "linkareer:374893",
@@ -2246,7 +2389,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-31 17:53",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "linkareer:374878",
@@ -2262,7 +2405,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-31 17:53",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "linkareer:374833",
@@ -2280,7 +2423,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-31 17:53",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "linkareer:374826",
@@ -2300,7 +2443,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-31 17:53",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "linkareer:374813",
@@ -2318,7 +2461,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-31 17:53",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "linkareer:374811",
@@ -2334,7 +2477,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-31 17:53",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "linkareer:374802",
@@ -2352,7 +2495,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-31 17:53",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "linkareer:374799",
@@ -2371,7 +2514,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-31 17:53",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "linkareer:374766",
@@ -2390,7 +2533,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-31 17:53",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "linkareer:374761",
@@ -2408,7 +2551,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-31 17:53",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "linkareer:374760",
@@ -2424,7 +2567,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-31 17:53",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "linkareer:374758",
@@ -2442,7 +2585,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-31 17:53",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "jobkorea:50625981",
@@ -2461,7 +2604,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-31 17:53",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "jobkorea:50625815",
@@ -2480,7 +2623,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-31 17:53",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "jobkorea:50624264",
@@ -2499,7 +2642,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-31 17:53",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "jobkorea:50623113",
@@ -2518,7 +2661,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-31 17:53",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "jobkorea:50625201",
@@ -2537,7 +2680,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-31 17:53",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "jobkorea:50625130",
@@ -2556,7 +2699,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-31 17:53",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "jobkorea:50625069",
@@ -2575,7 +2718,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-31 17:53",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "jobkorea:50624939",
@@ -2594,7 +2737,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-31 17:53",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "jobkorea:50624612",
@@ -2613,7 +2756,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-31 17:53",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "jobkorea:50622924",
@@ -2632,7 +2775,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-31 17:53",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "jobkorea:50624258",
@@ -2651,7 +2794,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-31 17:53",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "jobkorea:50624185",
@@ -2670,7 +2813,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-31 17:53",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "jobkorea:50617197",
@@ -2689,7 +2832,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-31 17:53",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "jobkorea:50624174",
@@ -2708,7 +2851,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-31 17:53",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "jobkorea:50624084",
@@ -2727,7 +2870,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-31 17:53",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "jobkorea:50623933",
@@ -2746,7 +2889,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-31 17:53",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "jobkorea:50623282",
@@ -2765,7 +2908,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-31 17:53",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "jobkorea:50623320",
@@ -2784,7 +2927,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-31 17:53",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "jobkorea:50623346",
@@ -2803,7 +2946,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-31 17:53",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "jobkorea:50623257",
@@ -2822,7 +2965,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-31 17:53",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "linkareer:374633",
@@ -3957,7 +4100,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-31 09:49",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "linkareer:374736",
@@ -3981,7 +4124,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-31 09:49",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "linkareer:374733",
@@ -3997,7 +4140,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-31 09:49",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "linkareer:374661",
@@ -4015,7 +4158,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-31 09:49",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "jobkorea:50620481",
@@ -4034,7 +4177,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-31 09:49",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "jobkorea:50621774",
@@ -5086,7 +5229,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-31 08:43",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "linkareer:374697",
@@ -5104,7 +5247,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-31 08:43",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "linkareer:374695",
@@ -5122,7 +5265,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-31 08:43",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "linkareer:374690",
@@ -5141,7 +5284,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-31 08:43",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "linkareer:374686",
@@ -5159,7 +5302,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-31 08:43",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "linkareer:374685",
@@ -5181,7 +5324,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-31 08:43",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "linkareer:374684",
@@ -5204,7 +5347,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-31 08:43",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "jobkorea:50611437",
@@ -5239,7 +5382,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-30 20:29",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "kofia:43741",
@@ -5350,7 +5493,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-30 20:29",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "linkareer:374655",
@@ -5369,7 +5512,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-30 20:29",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "linkareer:374650",
@@ -5385,7 +5528,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-30 20:29",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "jobkorea:50592059",
@@ -5404,7 +5547,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-30 20:29",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "jobkorea:50576768",
@@ -5423,7 +5566,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-30 20:29",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "linkareer:374649",
@@ -6627,7 +6770,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-30 11:33",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver23690164:3342004",
@@ -6644,7 +6787,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-30 11:33",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:437501",
@@ -7647,7 +7790,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-30 11:33",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "jobkorea:50609373",
@@ -7666,7 +7809,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-30 11:33",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "jobkorea:50610687",
@@ -7685,7 +7828,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-30 11:33",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "linkareer:374479",
@@ -8027,7 +8170,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-29 23:25",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver23690164:3341691",
@@ -8043,7 +8186,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-29 23:25",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:437299",
@@ -8881,7 +9024,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-29 23:25",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "jobkorea:50606653",
@@ -8900,7 +9043,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-29 23:25",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "jobkorea:50606148",
@@ -10177,7 +10320,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-29 13:06",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver23690164:3341617",
@@ -10193,7 +10336,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-29 13:06",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "linkareer:374203",
@@ -10438,7 +10581,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-29 05:32",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "kofia:43716",
@@ -12350,7 +12493,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-28 10:54",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver18633550:70880",
@@ -12366,7 +12509,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-28 10:54",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "jobkorea:50602623",
@@ -12385,7 +12528,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-28 10:54",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "jobkorea:50602563",
@@ -14358,7 +14501,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-26 04:31",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:436796",
@@ -15610,7 +15753,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-25 04:44",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:436928",
@@ -16642,7 +16785,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-25 04:44",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "linkareer:373655",
@@ -16821,7 +16964,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver23690164:3340413",
@@ -16837,7 +16980,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver18633550:70873",
@@ -16854,7 +16997,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 22:06",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "kofia:43690",
@@ -18612,7 +18755,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 13:36",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:436093",
@@ -19519,7 +19662,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 07:29",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "saramin:55915438",
@@ -19709,7 +19852,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-24 01:59",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "jobkorea:50590156",
@@ -19908,7 +20051,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-23 17:12",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver23690164:3340054",
@@ -19924,7 +20067,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-23 17:12",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver23690164:3340027",
@@ -19940,7 +20083,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-23 17:12",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver23690164:3340014",
@@ -19956,7 +20099,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-23 17:12",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver23690164:3339998",
@@ -19972,7 +20115,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-23 17:12",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "linkareer:373096",
@@ -19990,7 +20133,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-23 17:12",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "jobkorea:50589854",
@@ -25024,7 +25167,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-21 20:27",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver23690164:3339350",
@@ -25040,7 +25183,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-21 20:27",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver23690164:3339340",
@@ -25057,7 +25200,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-21 20:27",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver18633550:70865",
@@ -25073,7 +25216,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-21 20:27",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "skku:165816",
@@ -26011,7 +26154,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-21 12:39",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:435609",
@@ -27972,7 +28115,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-19 16:20",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:432261",
@@ -31193,7 +31336,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-18 16:39",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver23690164:3338389",
@@ -31209,7 +31352,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-18 16:39",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:432146",
@@ -33670,7 +33813,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-17 19:44",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver18633550:70854",
@@ -33686,7 +33829,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-17 19:44",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver18633550:70853",
@@ -33702,7 +33845,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-17 19:44",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:430231",
@@ -35019,7 +35162,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-17 11:09",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:431774",
@@ -36360,7 +36503,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-16 22:05",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:430040",
@@ -39731,7 +39874,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-16 10:49",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver18633550:70846",
@@ -39747,7 +39890,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-16 10:49",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver18633550:70845",
@@ -39763,7 +39906,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-16 10:49",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "zighang:7d661c66-cb56-4de1-9dff-a748a203949e",
@@ -41288,7 +41431,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-15 13:21",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "zighang:9a54347b-8bab-4ccd-9b3c-8842c410b2e9",
@@ -44869,7 +45012,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-14 15:00",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver18633550:70842",
@@ -44885,7 +45028,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-14 15:00",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "inthiswork:430774",
@@ -52150,7 +52293,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-12 02:30",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "zighang:7b55a001-76cd-4f2f-832f-ca5b11d7b92c",
@@ -57365,7 +57508,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-11 09:59",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "zighang:a970bba5-81de-4b9b-a67b-c029ba7f8310",
@@ -58501,7 +58644,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-10 15:02",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver23690164:3335331",
@@ -58517,7 +58660,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-10 15:02",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver18633550:70832",
@@ -58533,7 +58676,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-10 15:02",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver18633550:70829",
@@ -58549,7 +58692,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-10 15:02",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "zighang:14dbdfba-6ffa-408e-9e15-0e4e397af42a",
@@ -60873,7 +61016,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-09 23:06",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver23690164:3334826",
@@ -60889,7 +61032,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-09 23:06",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver18633550:70828",
@@ -60905,7 +61048,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-09 23:06",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver18633550:70827",
@@ -60921,7 +61064,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-09 23:06",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "careerjump:334",
@@ -62984,7 +63127,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-09 23:06",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "yonsei:55533",
@@ -65369,7 +65512,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-08 21:43",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver18633550:70824",
@@ -65385,7 +65528,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-08 21:43",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "zighang:37ae9501-0f90-409b-980b-c79ed241468e",
@@ -70734,7 +70877,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-07 19:52",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver18633550:70817",
@@ -70750,7 +70893,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-07 19:52",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver18633550:70814",
@@ -70766,7 +70909,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-07 19:52",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "zighang:725d2d0d-1134-4acb-9a9e-3529f7e82316",
@@ -73094,7 +73237,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-07 10:41",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "zighang:6ededf03-ba2c-4229-9af0-b45d4a98e1db",
@@ -77541,7 +77684,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-04 16:03",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver23690164:3332822",
@@ -77557,7 +77700,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-04 16:03",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver23690164:3332791",
@@ -77573,7 +77716,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-04 16:03",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver23690164:3332705",
@@ -77589,7 +77732,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-04 16:03",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver23690164:3332676",
@@ -77606,7 +77749,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-04 16:03",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "zighang:c7e1450f-5a17-47e9-ad72-823351f35f5c",
@@ -79544,7 +79687,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-03 18:44",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "zighang:6dd9e847-a907-43c0-a7f8-8301721db3f7",
@@ -81071,7 +81214,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-02 16:29",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "zighang:72556282-333c-4cf8-bf3c-dd310f613747",
@@ -82852,7 +82995,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-02 16:29",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "yonsei:55509",
@@ -82922,7 +83065,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-01 18:12",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver23690164:3330908",
@@ -82938,7 +83081,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-01 18:12",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver23690164:3330901",
@@ -82954,7 +83097,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-01 18:12",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver23690164:3330889",
@@ -82970,7 +83113,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-01 18:12",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver23690164:3330880",
@@ -82986,7 +83129,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-01 18:12",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver18633550:70797",
@@ -83002,7 +83145,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-01 18:12",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver18633550:70795",
@@ -83018,7 +83161,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-01 18:12",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver18633550:70794",
@@ -83034,7 +83177,7 @@
    ],
    "intern": false,
    "first_seen": "2026-12-01 18:12",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "zighang:2aa5e124-7816-4c85-8ae9-4090f61ce8dc",
@@ -84970,7 +85113,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-01 03:05",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver18633550:70792",
@@ -84986,7 +85129,7 @@
    ],
    "intern": true,
    "first_seen": "2026-12-01 03:05",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "zighang:e8b03de8-2b3f-4d71-b2d3-1b87acd73481",
@@ -86164,7 +86307,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-30 14:45",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver23690164:3330520",
@@ -86180,7 +86323,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-30 14:45",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver18633550:70791",
@@ -86196,7 +86339,7 @@
    ],
    "intern": false,
    "first_seen": "2026-11-30 14:45",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "zighang:e0e524e9-167e-48ea-93b4-4ffb278fb4b6",
@@ -88474,7 +88617,7 @@
    ],
    "intern": false,
    "first_seen": "2026-11-28 14:55",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver18633550:70786",
@@ -88490,7 +88633,7 @@
    ],
    "intern": false,
    "first_seen": "2026-11-28 14:55",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "zighang:d72e9ba4-b9e9-4f54-83b9-d61124573b71",
@@ -90446,7 +90589,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-27 22:25",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver18633550:70785",
@@ -90462,7 +90605,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-27 22:25",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver18633550:70784",
@@ -90478,7 +90621,7 @@
    ],
    "intern": false,
    "first_seen": "2026-11-27 22:25",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "zighang:1cf24b7b-8810-4eca-b94c-87a2b0bcca23",
@@ -91870,7 +92013,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-27 12:54",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver18633550:70782",
@@ -91886,7 +92029,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-27 12:54",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "zighang:49d73df5-af90-49cc-9b28-ada8e2606cd6",
@@ -94219,7 +94362,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-26 19:20",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver18633550:70781",
@@ -94235,7 +94378,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-26 19:20",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "zighang:2eacad89-7ad8-4b79-89aa-c93712ecf37c",
@@ -95647,7 +95790,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-26 10:27",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "zighang:969d0ae7-26a4-421f-b635-8d0483025d16",
@@ -98233,7 +98376,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-25 13:45",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "zighang:e54a1e7c-07d9-4630-8d9b-24e1b47aa7a9",
@@ -100145,7 +100288,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-24 20:55",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver18633550:70771",
@@ -100161,7 +100304,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-24 20:55",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "yonsei:55459",
@@ -100213,7 +100356,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-23 22:56",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver18633550:70766",
@@ -100229,7 +100372,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-23 22:56",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver18633550:70765",
@@ -100245,7 +100388,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-23 22:56",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver18633550:70764",
@@ -100262,7 +100405,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-23 22:56",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver18633550:70763",
@@ -100278,7 +100421,7 @@
    ],
    "intern": false,
    "first_seen": "2026-11-23 22:56",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver18633550:70762",
@@ -100294,7 +100437,7 @@
    ],
    "intern": true,
    "first_seen": "2026-11-23 22:56",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver18633550:70761",
@@ -100312,7 +100455,7 @@
    ],
    "intern": false,
    "first_seen": "2026-11-23 22:56",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "naver18633550:70760",
@@ -100328,7 +100471,7 @@
    ],
    "intern": false,
    "first_seen": "2026-11-23 11:08",
-   "last_seen": "2027-01-01 13:59"
+   "last_seen": "2027-01-01 23:22"
   },
   {
    "uid": "jobkorea:50412029",
